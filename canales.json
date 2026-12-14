@@ -1,0 +1,102 @@
+{
+  "_ayuda": "Un canal por entrada. 'secreto' = nombre del secreto de GitHub con el refresh token de ese canal. 'tts' = piper (offline) o edge (Microsoft, gratis). 'voz' = voz de edge-tts o carpeta de modelo piper. 'prioridad' = orden de subida cuando la cuota diaria de YouTube no alcanza (1 = primero); lo que sale en las próximas 12 h siempre va primero, por hora.",
+  "escuela-sabatica-es": {
+    "nombre": "Maestro DD Escuela Sabática (ES)",
+    "youtube_id": "UC7rcEMLVmx0uqdFupJMwvEA",
+    "secreto": "REFRESH_TOKEN_ES_SABATICA",
+    "tts": "edge",
+    "voz": "es-MX-JorgeNeural",
+    "skill": "youtube-agent-skill",
+    "activo": true,
+    "nicho": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "maestro escuela sabática"
+    ],
+    "listas": {
+      "intro": "Escuela Sabática · Estudio diario de la lección",
+      "diario": "Escuela Sabática · Estudio diario de la lección",
+      "resumen_viernes": "Escuela Sabática · Estudio diario de la lección",
+      "repaso_sabado": "Escuela Sabática · Estudio diario de la lección",
+      "short": "Escuela Sabática en 1 minuto"
+    },
+    "meta": {
+      "secreto": "META_PAGE_TOKEN_ES_SABATICA",
+      "tipos": [
+        "short"
+      ],
+      "extra": [
+        {
+          "clave": "META_PAGE_TOKEN_IASD_SANLUIS",
+          "secreto": "META_PAGE_TOKEN_ES_SABATICA",
+          "pagina": "947670215326110",
+          "nombre": "Iglesia Adventista San Luis (solo Facebook)"
+        },
+        {
+          "clave": "CLUB_JOSUE",
+          "secreto": "META_PAGE_TOKEN_ES_SABATICA",
+          "pagina": "595880837242385",
+          "nombre": "Club de Aventureros y Conquistadores Josué (solo Facebook)"
+        }
+      ],
+      "pagina": "Maestro DD Escuela Sab"
+    },
+    "listas_desc": {
+      "Escuela Sabática en 1 minuto": "Ideas cortas de la lección de Escuela Sabática de cada día."
+    },
+    "prioridad": 1,
+    "ventana_horas": 72
+  },
+  "escola-sabatina-pt": {
+    "nombre": "A Escola Sabatina (PT)",
+    "youtube_id": "UCX7N45Ze-EmzguLhnrYD82g",
+    "secreto": "REFRESH_TOKEN_PT_SABATINA",
+    "tts": "edge",
+    "voz": "pt-BR-AntonioNeural",
+    "skill": "youtube-agent-skill",
+    "activo": true,
+    "nicho": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "comentário escola sabatina"
+    ],
+    "idioma": "pt",
+    "listas": {
+      "intro": "Escola Sabatina · Estudo diário da lição",
+      "diario": "Escola Sabatina · Estudo diário da lição",
+      "resumen_viernes": "Escola Sabatina · Estudo diário da lição",
+      "repaso_sabado": "Escola Sabatina · Estudo diário da lição",
+      "short": "Escola Sabatina em 1 minuto"
+    },
+    "meta": {
+      "secreto": "META_PAGE_TOKEN_PT_SABATINA",
+      "tipos": [
+        "short"
+      ],
+      "pagina": "A Escola Sabatina"
+    },
+    "listas_desc": {
+      "Escola Sabatina em 1 minuto": "Ideias curtas da lição da Escola Sabatina de cada dia."
+    },
+    "prioridad": 1,
+    "ventana_horas": 72
+  },
+  "_idiomas_extra": {
+    "nota": "Orden del Fundador 23-nov-2026: todos los videos y Shorts con idiomas extra desde el audio (texto narrado). traducir.py → seo.localizaciones + pistas audio_<idioma>.m4a/subtítulos en la release «audios-extra» (YouTube Studio → Idiomas; la API no sube pistas). Doblaje automático de YouTube (ES→EN/PT/AR) se activa en Studio. Un canal puede fijar su propia lista con \"idiomas_extra\".",
+    "idiomas": [
+      "en",
+      "pt",
+      "ar",
+      "zh",
+      "ko"
+    ],
+    "voces": {
+      "en": "en-US-AndrewNeural",
+      "pt": "pt-BR-AntonioNeural",
+      "ar": "ar-SA-HamedNeural",
+      "zh": "zh-CN-YunxiNeural",
+      "ko": "ko-KR-InJoonNeural",
+      "es": "es-MX-JorgeNeural"
+    }
+  }
+}
