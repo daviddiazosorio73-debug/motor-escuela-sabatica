@@ -34,7 +34,7 @@
 | 2026-12-05-es-short2-aviso-antes-del-dil | nrhPnEv9oFM | public |  | processed  | 9 | True |
 | 2026-12-05-es-short3-mensajero-que-prepa | fYhyQJ3r-jc | public |  | processed  | 13 | True |
 | 2026-12-06-es-short1-siete-vacas-y-un-av | zglVgVxV9_Q | public |  | processed  | 0 | True |
-| 2026-12-06-es-short2-cuando-veais-jerusa | BjTaeyirFxU | public |  | processed  | 1191 | True |
+| 2026-12-06-es-short2-cuando-veais-jerusa | BjTaeyirFxU | public |  | processed  | 1192 | True |
 | 2026-12-06-es-short3-el-atalaya | aC9Fwy7Ag1c | public |  | processed  | 267 | True |
 | 2026-12-07-es-short1-debora-madre-en-isr | NHxLl5xLSTU | public |  | processed  | 93 | True |
 | 2026-12-07-es-short2-debora-y-barac | mQdjkJ_FCQE | public |  | processed  | 496 | True |
@@ -57,8 +57,8 @@
 | 2026-12-13-es-short1-lluvia-temprana-y-t | eLeamvoAt2U | public |  | processed  | 35 | True |
 | 2026-12-13-es-short2-todo-aquel-que-invo | 4Go-3SH_vzA | public |  | processed  | 45 | True |
 | 2026-12-13-es-short3-os-restituire-los-a | K21eqxNqKwA | public |  | processed  | 42 | True |
-| 2026-12-14-es-short1-lenguas-como-de-fue | n6DLgYVemrk | public |  | processed  | 5 | True |
-| 2026-12-14-es-short2-cada-uno-en-su-leng | x4QOdZac0P4 | public |  | processed  | 15 | True |
+| 2026-12-14-es-short1-lenguas-como-de-fue | n6DLgYVemrk | public |  | processed  | 4 | True |
+| 2026-12-14-es-short2-cada-uno-en-su-leng | x4QOdZac0P4 | public |  | processed  | 2 | True |
 | 2026-12-14-es-short3-que-haremos | O_f5Gbdv7FU | private | 2026-12-15T01:30:00Z | processed  | 0 | True |
 | 2026-12-15-es-short2-para-edificacion | T_whAW0kNEY | private | 2026-12-15T18:00:00Z | processed  | 0 | True |
 | 2026-12-15-es-short3-buenos-administrado | d9PE7M7e71s | private | 2026-12-16T01:30:00Z | processed  | 0 | True |
