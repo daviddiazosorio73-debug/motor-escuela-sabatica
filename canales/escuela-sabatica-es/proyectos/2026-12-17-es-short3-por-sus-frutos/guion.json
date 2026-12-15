@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-18T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Jesus gave a test that anyone can use 🍎 #shorts",
+        "description": "In Matthew 7:15–20, Jesus teaches how to recognize false prophets by their fruits, and in Matthew 24:24, He warns that in the end they will perform great signs. Matthew 7:15–20; Matthew 24:24 Subscribe for more Sabbath School in 1 Minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Jesus deu um teste que qualquer pessoa pode usar 🍎 #shorts",
+        "description": "Em Mateus 7:15-20, Jesus ensina a reconhecer os falsos profetas por seus frutos, e em Mateus 24:24 Ele adverte que, no fim, eles fariam grandes sinais. Mateus 7:15-20; Mateus 24:24 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "قدم يسوع اختبارًا يمكن لأي شخص استخدامه 🍎 #shorts",
+        "description": "في متى 7: 15-20، يعلمنا يسوع أن نتعرف على الأنبياء الكذبة من ثمارهم، وفي متى 24: 24 يحذر من أنهم سيصنعون آيات عظيمة في النهاية. متى 7: 15-20؛ متى 24: 24 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "耶稣提供了一个人人都可以使用的检验方法 🍎 #shorts",
+        "description": "在《马太福音》7:15-20中，耶稣教导人们要从假先知的果子来辨别他们；在《马太福音》24:24中，他警告说，在末世，假先知将行大异能和大神迹。马太福音 7:15-20；马太福音 24:24 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "예수님께서는 누구나 사용할 수 있는 시험을 주셨습니다 🍎 #shorts",
+        "description": "마태복음 7장 15~20절에서 예수님께서는 거짓 선지자들을 그 열매로 알아보라고 가르치시고, 마태복음 24장 24절에서는 마지막 때에 그들이 큰 이적을 행할 것이라고 경고하십니다. 마태복음 7:15-20; 마태복음 24:24 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "apple tree with ripe fruit"
-      }
+      },
+      "texto_en": "Jesus warned of false prophets in disguise. And he gave a test that anyone can apply.",
+      "texto_pt": "Jesus advertiu sobre falsos profetas disfarçados. E deu um teste que qualquer um pode aplicar.",
+      "texto_ar": "حذر يسوع من الأنبياء الكذبة المتنكرين. وأعطى اختبارًا يمكن لأي شخص تطبيقه.",
+      "texto_zh": "耶稣警告人们要提防伪装的假先知。他还提供了一个人人都可以运用的检验方法。",
+      "texto_ko": "예수님께서는 위장한 거짓 선지자들에 대해 경고하셨습니다. 그리고 누구나 적용할 수 있는 테스트를 제시하셨습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "sheep in green field"
-      }
+      },
+      "texto_en": "Today's topic in Lesson Twelve is “Modern Manifestations.” In Matthew 7:15–16, Jesus says: Beware of false prophets, who come to you in sheep's clothing, but inwardly they are ravenous wolves. By their fruits you will recognize them. And in Matthew 24, He warns that in the end times, false prophets would arise with great signs. That is why signs are not enough. The proof is the fruit: a life that resembles Christ and a message that leads to obedience to God. Comment on “By their fruits.”",
+      "texto_pt": "O tema de hoje na lição doze é \"Manifestações modernas\". Em Mateus 7:15 e 16, Jesus diz: \"Acautelai-vos dos falsos profetas, que vêm a vós com vestes de ovelhas, mas por dentro são lobos vorazes.\" Pelos seus frutos os conhecereis. E em Mateus 24, Ele adverte que, no tempo do fim, surgirão falsos profetas com grandes sinais. É por isso que os sinais não são suficientes. A prova é o fruto: uma vida que se assemelha a Cristo e uma mensagem que leva à obediência a Deus. Comente \"Pelos seus frutos\".",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"المظاهر الحديثة\". في إنجيل متى الإصحاح السابع، الآيتان الخامسة عشر والسادسة عشر، يقول يسوع: \"احترزوا من الأنبياء الكذبة الذين يأتون إليكم بثياب الحملان، ولكنهم من الداخل ذئاب خاطفة\". من ثمارهم تعرفونهم. وفي إنجيل متى الإصحاح الرابع والعشرين، يحذر من أنه في زمن النهاية سيقوم أنبياء كذبة بآيات عظيمة. لهذا السبب، فإن الآيات وحدها لا تكفي. الدليل هو الثمرة: حياة تشبه حياة المسيح ورسالة تؤدي إلى طاعة الله. علّق على \"من ثمارهم\".",
+      "texto_zh": "今天第十二课的主题是“现代表现形式”。在《马太福音》第七章第十五节和第十六节中，耶稣说：“你们要防备假先知；他们到你们这里来，外面披着羊皮，里面却是残暴的狼。你们凭着他们的果子就可以认出他们来。在马太福音第二十四章中，祂警告说，在末世的时候，假先知会起来行大神迹。因此，神迹是不够的。 证据就是果子：一种像基督一样的生活，以及一种引导人顺服上帝的信息。请评论“凭着他们的果子”。",
+      "texto_ko": "오늘 12과에서 다룰 주제는 '현대의 현상'입니다. 마태복음 7장 15절과 16절에서 예수님께서는 이렇게 말씀하십니다. \"거짓 선지자들을 조심하라 그들은 양의 옷을 입고 너희에게 나아오나 속은 노략질하는 이리니 그들의 열매를 보고 그들을 알게 될 것입니다. 그리고 마태복음 24장에서는 종말의 때에 거짓 선지자들이 큰 표적을 가지고 일어날 것이라고 경고합니다. 그러므로 표적만으로는 충분하지 않습니다. 그 증거는 열매입니다. 그리스도를 닮은 삶과 하나님께 순종하도록 이끄는 메시지입니다. \"그 열매로\"에 대해 설명해 주십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
