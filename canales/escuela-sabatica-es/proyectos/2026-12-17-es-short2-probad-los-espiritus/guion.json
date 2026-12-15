@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-17T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Two biblical tests for a prophet 🔍 #shorts",
+        "description": "1 John 4:1–2 commands us to test the spirits, and Deuteronomy 18:22 teaches that the word of a true prophet comes to pass. 1 John 4:1–2; Deuteronomy 18:22 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Dois testes bíblicos para um profeta 🔍 #shorts",
+        "description": "1 João 4:1-2 ordena que se ponham à prova os espíritos, e Deuteronômio 18:22 ensina que a palavra de um verdadeiro profeta se cumpre. 1 João 4:1-2; Deuteronômio 18:22 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "دليلان من الكتاب المقدس على وجود نبي 🔍 #shorts",
+        "description": "تأمر رسالة يوحنا الأولى 4: 1-2 باختبار الأرواح، ويعلم سفر التثنية 18: 22 أن كلمة النبي الحقيقي تتحقق. 1 يوحنا 4: 1-2؛ سفر التثنية 18: 22 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "检验先知的两项圣经标准 🔍 #shorts",
+        "description": "约翰一书 4:1-2 吩咐我们要检验诸灵，申命记 18:22 则教导我们，真先知的话必应验。约翰一书 4:1-2；申命记 18:22 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "선지자를 위한 두 가지 성경적 증거 🔍 #shorts",
+        "description": "요한일서 4장 1~2절은 영들을 분별하라고 명하고, 신명기 18장 22절은 참 선지자의 말씀은 이루어진다고 가르칩니다. 요한일서 4:1~2; 신명기 18:22 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "magnifying glass over old map"
-      }
+      },
+      "texto_en": "The Bible does not ask us to believe anyone who speaks in the name of God. It asks us to examine.",
+      "texto_pt": "A Bíblia não pede que acreditemos em qualquer pessoa que fale em nome de Deus. Ela pede que examinemos.",
+      "texto_ar": "لا يطلب الكتاب المقدس الإيمان بكل من يتكلم باسم الله. بل يطلب الفحص.",
+      "texto_zh": "圣经并不要求我们相信任何自称代表上帝说话的人。它要求我们进行检验。",
+      "texto_ko": "성경은 하나님의 이름으로 말하는 모든 사람을 믿으라고 하지 않습니다. 성경은 검증하라고 합니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "cross on hill at sunrise"
-      }
+      },
+      "texto_en": "Today's topic in Lesson Twelve is \"Modern Manifestations.\" 1 John 4:1 says: Beloved, do not believe every spirit, but test the spirits to see whether they are from God, for many false prophets have gone out into the world. And verse two gives a test: Every spirit that confesses that Jesus Christ has come in the flesh is from God. Furthermore, Deuteronomy 18:22 teaches that if what the prophet announces does not come to pass, it is not the word of the Lord. A true prophet exalts Jesus, and his word comes true. Comment on \"I Test.\"",
+      "texto_pt": "O tema de hoje na lição doze é \"Manifestações modernas\". Primeira João 4:1 diz: \"Amados, não creiais em todo espírito, mas provai os espíritos para ver se são de Deus, porque muitos falsos profetas têm saído pelo mundo.\" E o versículo dois dá uma prova: todo espírito que confessa que Jesus Cristo veio em carne é de Deus. Além disso, Deuteronômio 18:22 ensina que, se o que o profeta anuncia não se cumpre, não é a palavra do Senhor. Um verdadeiro profeta exalta a Jesus e sua palavra se cumpre. Comente \"Eu testo\".",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"المظاهر الحديثة\". تقول الرسالة الأولى ليوحنا الأصحاح الرابع الآية الأولى: أيها الأحباء، لا تصدقوا كل روح، بل امتحنوا الأرواح هل هي من الله، لأن أنبياء كذبة كثيرين قد خرجوا إلى العالم. والآية الثانية تقدم دليلًا: كل روح يعترف بأن يسوع المسيح قد جاء في الجسد، فهو من الله. بالإضافة إلى ذلك، يعلمنا سفر التثنية الإصحاح الثامن عشر، الآية الثانية والعشرين، أنه إذا لم يتحقق ما يعلنه النبي، فإنه ليس كلمة الرب. النبي الحقيقي يمجد يسوع وتتحقق كلمته. علق على \"أجرب\".",
+      "texto_zh": "今天第十二课的主题是“现代显现”。约翰一书第四章第一节说：“亲爱的弟兄啊，一切的灵，你们不可都信；总要试验那些灵是出于神的不是，因为世上有许多假先知已经出来了。” 第 2 节提供了一个检验标准：凡灵承认耶稣基督是成了肉身来的，就是出于神的。 此外，《申命记》第十八章第二十二节教导我们，如果先知所宣告的话没有应验，那就不属于耶和华的话。真正的先知会尊崇耶稣，他的话语会应验。请评论“我来检验”。",
+      "texto_ko": "오늘 12과에서 다룰 주제는 '현대의 현현'입니다. 요한일서 4장 1절은 이렇게 말합니다. 사랑하는 자들아, 영을 다 믿지 말고 그 영들이 하나님께 속하였나 시험하라 많은 거짓 선지자들이 세상에 나왔음이라. 그리고 2절은 증거를 제시합니다. 예수 그리스도께서 육신으로 오셨음을 시인하는 영은 다 하나님께 속한 것이라. 또한 신명기 18장 22절은 선지자가 예언한 일이 이루어지지 않으면 그것은 주님의 말씀이 아니라고 가르칩니다. 참된 선지자는 예수를 높이며 그의 말씀은 성취됩니다. \"시험해 본다\"에 대해 의견을 나눠 보세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
