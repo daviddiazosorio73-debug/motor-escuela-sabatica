@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-18T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The power of the Spirit has a purpose ⚡ #shorts",
+        "description": "In Acts 1:8, Jesus promises the power of the Holy Spirit so that his disciples may be witnesses from Jerusalem to the ends of the earth. Acts 1:8 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "O poder do Espírito tem um propósito ⚡ #shorts",
+        "description": "Em Atos 1:8, Jesus promete o poder do Espírito Santo para que Seus discípulos sejam testemunhas de Jerusalém até os confins da Terra. Atos 1:8 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "لقوة الروح هدف ⚡ #shorts",
+        "description": "في سفر أعمال الرسل 1: 8، يعد يسوع بقوة الروح القدس لكي يكون تلاميذه شهودًا من أورشليم إلى أقاصي الأرض. أعمال الرسل 1: 8 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "圣灵的大能有其目的 ⚡ #shorts",
+        "description": "在《使徒行传》1:8中，耶稣应许赐下圣灵的大能，使祂的门徒从耶路撒冷直到地极作祂的见证。使徒行传 1:8 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "성령의 능력에는 목적이 있습니다 ⚡ #shorts",
+        "description": "사도행전 1장 8절에서 예수님께서는 제자들이 예루살렘에서부터 땅 끝까지 증인이 되도록 성령의 권능을 약속하십니다. 사도행전 1:8 1분 안식일학교를 더 보려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "lightning over mountains at night"
-      }
+      },
+      "texto_en": "Jesus promised power to his disciples. But not for what many imagine.",
+      "texto_pt": "Jesus prometeu poder aos Seus discípulos. Mas não para o que muitos imaginam.",
+      "texto_ar": "وعد يسوع تلاميذه بالقوة. لكن ليس لما يتخيله الكثيرون.",
+      "texto_zh": "耶稣应许祂的门徒大能。但不是为了许多人所想象的目的。",
+      "texto_ko": "예수님께서는 제자들에게 능력을 약속하셨습니다. 하지만 많은 사람들이 상상하는 것과는 다릅니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "city lights at dusk aerial"
-      }
+      },
+      "texto_en": "Today's topic in Lesson Twelve is \"It's All About the Mission.\" In Acts 1:8, before ascending to heaven, Jesus says: \"But you will receive power when the Holy Spirit has come upon you, and you will be my witnesses in Jerusalem and in all Judea and Samaria, and to the end of the earth.\" The power was not to impress or to feel special. It was to be witnesses. First at home, then in the region, then in difficult places, and finally all over the world. Where does your mission begin today? Comment on \"Witness.\"",
+      "texto_pt": "O tema de hoje na lição doze é \"Tudo gira em torno da missão\". Em Atos 1:8, antes de subir ao céu, Jesus diz: \"Mas recebereis poder, ao descer sobre vós o Espírito Santo, e sereis minhas testemunhas, tanto em Jerusalém como em toda a Judeia e Samaria, e até os confins da terra.\" O poder não era para impressionar ou para se sentir especial. Era para serem testemunhas. Primeiro em casa, depois na região, depois em lugares difíceis e, por fim, no mundo inteiro. Onde começa a sua missão hoje? Comente \"Testemunha\".",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"كل شيء يتعلق بالرسالة\". في سفر أعمال الرسل الإصحاح الأول، الآية الثامنة، قبل صعوده إلى السماء، يقول يسوع: \"ولكنكم ستنالون قوة متى حل الروح القدس عليكم، وتكونون لي شهودًا في أورشليم وفي كل اليهودية والسامرة وإلى أقصى الأرض\". لم تكن القوة لإثارة الإعجاب أو للشعور بالتميز. كان الأمر ليكونوا شهودًا. أولاً في المنزل، ثم في المنطقة، ثم في الأماكن الصعبة، وأخيرًا في جميع أنحاء العالم. أين تبدأ مهمتك اليوم؟ علّق على \"الشاهد\".",
+      "texto_zh": "第十二课的今天主题是“一切都与使命有关”。在《使徒行传》第一章第八节中，耶稣在升天之前说：“但圣灵降临在你们身上，你们就必得着能力，并要在耶路撒冷、犹太全地和撒玛利亚，直到地极，作我的见证。” 这能力不是为了给人留下深刻印象，也不是为了让自己感觉特别。而是为了作见证。 首先在家中，然后在本地区，接着在艰苦的地方，最后是在全世界。今天，您的使命从哪里开始？请评论“见证者”。",
+      "texto_ko": "오늘 열두 번째 수업의 주제는 '모든 것은 선교에 관한 것'입니다. 사도행전 1장 8절에서 예수님께서는 하늘로 올라가시기 전에 이렇게 말씀하십니다. \"오직 성령이 너희에게 임하시면 너희가 권능을 받고 예루살렘과 온 유대와 사마리아와 땅 끝까지 이르러 내 증인이 되리라.\" 이 능력은 남에게 잘 보이기 위한 것도, 특별한 느낌을 받기 위한 것도 아니었습니다. 그것은 증인이 되기 위한 것이었습니다. 먼저 집에서, 그다음 지역에서, 그다음 어려운 곳에서, 그리고 마지막으로 전 세계에서. 오늘 여러분의 사명은 어디에서 시작되나요? '증인'에 대해 댓글을 달아주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
