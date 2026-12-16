@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-15 20:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-15 21:25 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Para qué sirve el don de profecía, según Pablo 🧱 #shorts](https://youtube.com/shorts/T_whAW0kNEY)
+**Escuchar:** [Short: Tu don es algo que administras, no que posees 🗝️ #shorts](https://youtube.com/shorts/d9PE7M7e71s)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Para que serve o dom de profecia, segundo Paulo 🧱 #shorts](https://youtube.com/shorts/3MtW6tW8aDE)
+**Escuchar:** [Short: Seu dom é algo que você administra, não que possui 🗝️ #short](https://youtube.com/shorts/PqIB6YIDLPU)
 
