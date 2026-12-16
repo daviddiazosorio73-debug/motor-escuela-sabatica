@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-16 06:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-16 07:26 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Tu don es algo que administras, no que posees 🗝️ #shorts](https://youtube.com/shorts/d9PE7M7e71s)
+**Escuchar:** [Short: Elías pensó que estaba solo. No lo estaba 🔥 #shorts](https://youtube.com/shorts/8_iRpgfWkhM)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Seu dom é algo que você administra, não que possui 🗝️ #short](https://youtube.com/shorts/PqIB6YIDLPU)
+**Escuchar:** [Short: Elias pensou que estava sozinho. Não estava 🔥 #shorts](https://youtube.com/shorts/5Yiigp7SMvM)
 
