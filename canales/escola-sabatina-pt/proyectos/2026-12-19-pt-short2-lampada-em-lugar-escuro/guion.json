@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-19T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A light for the darkest place 🔦 #shorts",
+        "description": "2 Peter 1:19 compares the prophetic word to a lamp shining in a dark place. 2 Peter 1:16-19 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "ضوء للمكان الأكثر ظلمة 🔦 #shorts",
+        "description": "تقارن رسالة بطرس الثانية 1: 19 الكلمة النبوية بمصباح يضيء في مكان مظلم. 2 بطرس 1: 16-19 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "照亮最黑暗的地方 🔦 #shorts",
+        "description": "彼得后书 1:19 将先知的话比作在黑暗之处照耀的灯。彼得后书 1:16-19 订阅，1 分钟内即可观看更多安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "가장 어두운 곳을 비추는 빛 🔦 #shorts",
+        "description": "베드로후서 1장 19절은 예언의 말씀을 어두운 곳에서 비추는 등불에 비유합니다. 베드로후서 1:16-19 1분 안식일학교 더 보기를 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "single torch flame in dark cave"
-      }
+      },
+      "texto_en": "Peter saw the glory of Jesus with his own eyes, and yet he said there was something more solid.",
+      "texto_ar": "رأى بطرس مجد يسوع بأم عينيه، ومع ذلك قال إن هناك شيئًا أكثر ثباتًا.",
+      "texto_zh": "彼得亲眼目睹了耶稣的荣耀，但他仍然说还有更稳固的东西。",
+      "texto_ko": "베드로는 자신의 눈으로 예수님의 영광을 보았지만, 그럼에도 불구하고 더 확실한 것이 있다고 말했습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "path lit by lantern at night in forest"
-      }
+      },
+      "texto_en": "Lesson thirteen is called Blessings of the Prophetic Word. In 2 Peter 1, the apostle recalls that he was on the mountain and saw the majesty of Christ. But in verse nineteen he says: We have the prophetic word even more surely; and you do well to heed it, as a lamp shining in a dark place, until the day dawns. This is a blessing of prophecy: it doesn't leave you walking in the dark. When everything seems confusing, the Word of God illuminates the next step. Comment “Light.”",
+      "texto_ar": "الدرس الثالث عشر بعنوان \"بركات الكلمة النبوية\". في رسالة بطرس الثانية الأولى، يتذكر الرسول أنه كان على الجبل ورأى جلالة المسيح. لكن في الآية التاسعة عشرة يقول: ولدينا كلمة النبوة أثبت، وأنتم تفعلون حسنًا إذا انتبهتم إليها كمسراج مضيء في مكان مظلم، إلى أن ينفجر الفجر. هذه نعمة النبوة: إنها لا تدعك تسير كالأعمى. عندما يبدو كل شيء مربكًا، فإن كلمة الله تنير الخطوة التالية. علّق على كلمة \"النور\".",
+      "texto_zh": "第十三课的标题是“先知话语的祝福”。在《彼得后书》第一章中，使徒彼得回忆起自己曾上过山，并见证了基督的尊荣。但在第十九节中，他说：我们有先知的话更确信。你们正如那照在暗处的光，等到天亮，晨星在你们心里出现的时候，你们做得很好。这就是预言的祝福：它不会让您盲目行事。 当一切都显得混乱时，上帝的话语会照亮下一步。请评论“光”。",
+      "texto_ko": "열세 번째 강의의 제목은 '예언의 말씀이 주는 축복'입니다. 베드로후서 1장에서는 사도가 산에 올라가 그리스도의 위엄을 보았다고 회상합니다. 그러나 19절에서 그는 이렇게 말합니다. \"우리가 더욱 굳건한 예언의 말씀을 가지므로 어두운 데 비치는 등불과 같은 그 말씀을 너희가 주의하여 들음이 잘되느니라. 낮이 밝아 오기까지, 새벽 별이 너희 마음 속에 돋을 때까지 그러하리라.\" 이것이 예언의 축복입니다. 예언은 여러분이 눈먼 채로 걷지 않도록 해 줍니다. 모든 것이 혼란스러워 보일 때, 하나님의 말씀이 다음 단계를 비춰 줍니다. «빛»에 대해 말씀해 주십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
