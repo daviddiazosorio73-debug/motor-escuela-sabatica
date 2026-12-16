@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-19T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The Bible says what the Bible is for 📖 #shorts",
+        "description": "2 Timothy 3:16–17: All Scripture is inspired by God and is useful to teach us what is true and to make us realize what is wrong in our lives; it corrects us and teaches us how to do what is right. 2 Timothy 3:16–17 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "A Bíblia diz para que serve a Bíblia 📖 #shorts",
+        "description": "2 Timóteo 3:16-17: Toda a Escritura é inspirada por Deus e útil para ensinar, repreender, corrigir e instruir em justiça. 2 Timóteo 3:16-17 Inscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "يخبرنا الكتاب المقدس عن فائدته 📖 #shorts",
+        "description": "2 تيموثاوس 3: 16-17: كل الكتاب هو موحى به من الله، ونافع للتعليم والتوبيخ والتصويب والتدريب على البر. 2 تيموثاوس 3: 16-17 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "圣经告诉我们圣经的用途📖 #shorts",
+        "description": "提摩太后书 3:16-17：圣经都是神所默示的，于教训、督责、使人归正、教导人学义都是有益的。提摩太后书 3:16-17 订阅，即可在 1 分钟内观看更多安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "성경은 성경이 무엇에 유용한지 말해 줍니다 📖 #shorts",
+        "description": "디모데후서 3:16-17: 모든 성경은 하나님의 감동으로 된 것으로 교훈과 책망과 바르게 함과 의로 훈련하기에 유익하니 디모데후서 3:16-17 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "open old book with sunlight on pages"
-      }
+      },
+      "texto_en": "The Bible itself explains what it is for. And there are four things.",
+      "texto_pt": "A própria Bíblia explica para que ela serve. E são quatro coisas.",
+      "texto_ar": "يشرح الكتاب المقدس نفسه الغرض منه. وهي أربعة أشياء.",
+      "texto_zh": "圣经本身就解释了它的用途。总共有四点。",
+      "texto_ko": "성경 자체에서 성경의 목적을 설명합니다. 그것은 네 가지입니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "hands turning pages of a book near window"
-      }
+      },
+      "texto_en": "Today, Lesson 13 begins: Blessings of the Prophetic Word. Your verse to memorize is 2 Timothy 3:16–17. Paul says that all Scripture is inspired by God and profitable for teaching, for reproof, for correction, and for instruction in righteousness. The purpose? That the man of God may be thoroughly equipped for every good work. The Bible is not just information: it teaches you, shows you where you're wrong, sets you straight, and trains you to live well. Opening it every day is letting God prepare you. Memorize 2 Timothy 3:16, and comment “Inspired.”",
+      "texto_pt": "Hoje começa a lição treze, Bênçãos da palavra profética. Seu versículo para memorizar é 2 Timóteo 3:16 e 17. Paulo diz que toda a Escritura é inspirada por Deus e útil para ensinar, repreender, corrigir e instruir na justiça. Qual é o propósito? Que a pessoa de Deus esteja plenamente capacitada para toda boa obra. A Bíblia não é apenas informação: ela te ensina, te mostra o erro, te corrige e te prepara para viver bem. Abrir a Bíblia todos os dias é deixar que Deus o prepare. Memorize 2 Timóteo 3:16 e comente \"Inspirada\".",
+      "texto_ar": "يبدأ اليوم الدرس الثالث عشر، بركات الكلمة النبوية. الآية التي يجب حفظها هي رسالة تيموثاوس الثانية الإصحاح الثالث، الآيتان السادسة عشرة والسابعة عشرة. يقول بولس إن كل الكتاب المقدس موحى به من الله ومفيد للتعليم والتوبيخ والتصحيح والتدريب على البر. ما هو الهدف؟ أن يكون إنسان الله مجهزًا تمامًا لكل عمل صالح. الكتاب المقدس ليس مجرد معلومات: إنه يعلمك، ويوضح لك الخطأ، ويصححك ويدربك على العيش بشكل جيد. فتحها كل يوم يعني السماح لله بإعدادك. احفظ رسالة تيموثاوس الثانية الإصحاح الثالث الآية السادسة عشر، وعلق على كلمة \"مُوحى بها\".",
+      "texto_zh": "今天开始第十三课，先知话语的祝福。本课的背诵经文是提摩太后书3章16节和17节。保罗说，圣经都是神所默示的，于教训、督责、使人归正、教导人学义都是有益的。目的是什么？使属神的人得以完全，预备行各样的善事。 圣经不仅仅是信息：它教导你，指出你的错误，纠正你，并训练你过好生活。每天翻开圣经就是让上帝为你做好准备。请背诵提摩太后书第三章第十六节，并评论“受默示”。",
+      "texto_ko": "오늘 13과, 예언의 말씀이 주는 축복이 시작됩니다. 암기할 성구는 디모데후서 3장 16절과 17절입니다. 바울은 모든 성경이 하나님의 감동으로 된 것으로 가르치고 책망하고 바르게 하고 의로 훈련하기에 유익하다고 말합니다. 그 목적은 무엇일까요? 하나님의 사람이 모든 선한 일을 행할 준비를 온전히 갖추게 하는 것입니다. 성경은 단순한 정보가 아닙니다. 성경은 우리에게 가르침을 주고, 잘못을 보여주며, 우리를 바로잡고, 올바르게 살도록 훈련시킵니다. 매일 성경을 펼치는 것은 하나님께서 여러분을 준비하시도록 내버려 두는 것입니다. 디모데후서 3장 16절을 암기하고 \"영감\"에 대해 이야기해 보세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
