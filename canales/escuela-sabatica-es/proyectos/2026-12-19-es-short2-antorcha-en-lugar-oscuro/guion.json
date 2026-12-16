@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-19T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A light for the darkest places 🔦 #shorts",
+        "description": "2 Peter 1:19 compares the prophetic word to a lamp shining in a dark place. 2 Peter 1:16–19 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Uma luz para o lugar mais escuro 🔦 #shorts",
+        "description": "2 Pedro 1:19 compara a palavra profética a uma lâmpada que brilha em lugar escuro. 2 Pedro 1:16-19 Inscreva-se para mais Lições da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "ضوء لأظلم مكان 🔦 #shorts",
+        "description": "تقارن رسالة بطرس الثانية 1: 19 الكلمة النبوية بمصباح يضيء في مكان مظلم. 2 بطرس 1: 16-19 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "照亮最黑暗角落的灯光 🔦 #shorts",
+        "description": "彼得后书 1:19 将先知的话比作照在黑暗之处的明灯。彼得后书 1:16-19 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "가장 어두운 곳을 비추는 빛 🔦 #shorts",
+        "description": "베드로후서 1장 19절은 예언의 말씀을 어두운 곳을 비추는 등불에 비유합니다. 베드로후서 1:16-19 1분 안식일학교를 더 보려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "single torch flame in dark cave"
-      }
+      },
+      "texto_en": "Peter saw the glory of Jesus with his own eyes, and yet he said that there was something even more certain.",
+      "texto_pt": "Pedro viu a glória de Jesus com seus próprios olhos e, mesmo assim, disse que havia algo mais seguro.",
+      "texto_ar": "رأى بطرس مجد يسوع بأم عينيه، ومع ذلك قال إن هناك شيئًا أكثر يقينًا.",
+      "texto_zh": "彼得亲眼目睹了耶稣的荣耀，但他仍说还有更确凿的事。",
+      "texto_ko": "베드로는 자신의 눈으로 예수님의 영광을 보았지만, 그래도 더 확실한 것이 있다고 말했습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "path lit by lantern at night in forest"
-      }
+      },
+      "texto_en": "Lesson thirteen is called Blessings of the Prophetic Word. In 2 Peter 1, the apostle recalls that he was on the mountain and saw the majesty of Christ. But in verse nineteen, it says: We also have the prophetic word confirmed more abundantly, and we do well to heed it, as a light that shines in a dark place, until the day dawns. That is a blessing of prophecy: It doesn't leave you walking in the dark. When everything seems confusing, the Word of God illuminates the next step. Comment on “Light.”",
+      "texto_pt": "A lição treze se chama Bênçãos da palavra profética. Em 2 Pedro 1, o apóstolo lembra que esteve no monte e viu a majestade de Cristo. Mas no versículo dezenove, ele diz: Temos também a palavra profética mais segura, à qual fazeis bem em estar atentos, como a uma candeia que brilha em lugar escuro, até que o dia clareie. Essa é uma bênção da profecia: ela não deixa você andar às cegas. Quando tudo parece confuso, a Palavra de Deus ilumina o próximo passo. Comente \"Luz\".",
+      "texto_ar": "الدرس الثالث عشر بعنوان \"بركات الكلمة النبوية\". في رسالة بطرس الثانية الإصحاح الأول، يتذكر الرسول أنه كان على الجبل ورأى جلال المسيح. ولكن في الآية التاسعة عشرة يقول: \"ولدينا كلمة النبوة الأوثق، وأنتم تفعلون حسنًا إذا انتبهتم إليها كمسراج منير في موضع مظلم، إلى أن ينفجر الفجر ويطلع كوكب الصبح في قلوبكم\". هذه نعمة من النبوة: إنها لا تدعك تسير بعمى. عندما يبدو كل شيء مربكًا، فإن كلمة الله تنير الخطوة التالية. علق على \"النور\".",
+      "texto_zh": "第十三课的标题是“先知话语的祝福”。在《彼得后书》第一章中，使徒回忆起他曾上过山，看到了基督的尊荣。但在第十九节中，他说：我们并有先知更确的预言，如同灯照在暗处。你们在这预言上留意，好像留意照在暗处的灯，直到天亮，晨星在你们心里出现，就更稳妥。这就是预言的祝福：它不会让你盲目行事。 当一切都显得混乱时，上帝的话语会照亮下一步。请评论“光”。",
+      "texto_ko": "13과 제목은 '예언의 말씀이 주는 축복'입니다. 베드로후서 1장에서는 사도가 산에 올라가 그리스도의 위엄을 보았음을 상기시킵니다. 그러나 19절에서는 이렇게 말씀하십니다. \"우리가 더욱 굳건한 예언의 말씀을 가졌으니 너희가 밤중까지 비취는 등불같이 어두운 데에서 비취는 그 말씀을 주의하여 보기가 잘하느니라. 곧 날이 새고 샛별이 너희 마음 속에 비칠 때까지 하리라.\" 이것이 예언의 축복입니다. 예언은 여러분이 눈먼 채로 걷지 않도록 해줍니다. 모든 것이 혼란스러워 보일 때, 하나님의 말씀이 다음 단계를 비춰줍니다. '빛'에 대해 이야기해 보세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
