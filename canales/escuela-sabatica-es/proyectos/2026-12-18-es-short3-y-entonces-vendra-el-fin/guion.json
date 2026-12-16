@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-19T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A sign of the end that depends on us 🔔 #shorts",
+        "description": "Matthew 24:14 announces that the gospel will be preached throughout the whole world, as a testimony to all nations, and then the end will come. Matthew 24:14 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Um sinal do fim que depende de nós 🔔 #shorts",
+        "description": "Mateus 24:14 anuncia que o evangelho será pregado em todo o mundo, para testemunho a todas as nações, e então virá o fim. Mateus 24:14 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "علامة على النهاق التي تعتمد علينا 🔔 #shorts",
+        "description": "يعلن إنجيل متى 24: 14 أنه سيُكرَزُ بِبِشارَةِ المَلَكُوتِ هذِهِ فِي كُلِّ المَسْكُونَةِ شَهادَةً لِجَمِيعِ الأُمَمِ، وحِينَئِذٍ يَأْتِي الانْتِهاءُ. متى 24: 14 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一个取决于我们的末世征兆 🔔 #shorts",
+        "description": "马太福音 24:14 宣告，这天国的福音将传遍天下，对万民作见证，然后末日就要来到。马太福音 24:14 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "우리에게 달려 있는 종말의 징조 🔔 #shorts",
+        "description": "마태복음 24장 14절은 복음이 모든 민족에게 증거되기 위하여 온 세상에 전파될 것이며, 그 후에야 끝이 올 것이라고 예고합니다. 마태복음 24:14 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "bell tower at sunrise"
-      }
+      },
+      "texto_en": "Among all the signs of the end, Jesus mentioned one in which you participate.",
+      "texto_pt": "Entre todos os sinais do fim, Jesus mencionou um no qual você participa.",
+      "texto_ar": "من بين جميع علامات النهاية، ذكر يسوع علامة واحدة تشارك فيها أنت.",
+      "texto_zh": "在末世的所有征兆中，耶稣提到了一种您正在参与的征兆。",
+      "texto_ko": "세상의 종말을 가리키는 모든 징조 중에서 예수님께서는 여러분이 참여하는 한 가지 징조를 언급하셨습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "people walking on road toward city"
-      }
+      },
+      "texto_en": "Today's topic in Lesson Twelve is \"It's All About the Mission.\" In Matthew 24, Jesus speaks of wars, famines, earthquakes, and deception. But in verse fourteen, He says something different: And this gospel of the kingdom will be preached in the whole world as a testimony to all nations, and then the end will come. We only observe the other signs. We fulfill this one. Prophecy is not about staring at the calendar, but about going out to share hope. And you can start today. Comment \"I share.\"",
+      "texto_pt": "O tema de hoje na lição doze é \"Tudo gira em torno da missão\". Em Mateus 24, Jesus fala de guerras, fomes, terremotos e enganos. Mas, no versículo catorze, Ele diz algo diferente: E este evangelho do reino será pregado em todo o mundo, em testemunho a todas as nações, e então virá o fim. Os outros sinais nós apenas observamos. Este nós cumprimos. A profecia não é para ficarmos olhando para o calendário, mas para sairmos e compartilharmos a esperança. E você pode começar hoje. Comente \"Compartilho\".",
+      "texto_ar": "موضوع اليوم في الدرس الثاني عشر هو \"كل شيء يتعلق بالرسالة\". في إنجيل متى الإصحاح الرابع والعشرين، يتحدث يسوع عن الحروب والمجاعات والزلازل والخداع. لكن في الآية الرابعة عشرة يقول شيئًا مختلفًا: وسيُكرَزُ ببشارةِ الملكوتِ هذه في جميعِ المسكونةِ شهادةً لجميعِ الأُمَمِ، وحينئذٍ يأتي المنتهى. نحن نلاحظ العلامات الأخرى فقط. أما هذه فنحن نحققها. النبوءة ليست لكي نبقى نحدق في التقويم، بل لكي نخرج لنشارك الأمل. ويمكنك أن تبدأ اليوم. اكتب في التعليقات \"أشارك\".",
+      "texto_zh": "第十二课的今天主题是“一切都与使命有关”。在马太福音第二十四章中，耶稣谈到了战争、饥荒、地震和欺骗。但在第十四节中，祂说了一些不同的内容：这天国的福音要传遍天下，对万民作见证，然后末期才来到。其他的征兆我们只能观察，而这个征兆我们必须去实现。 预言不是让我们盯着日历看，而是让我们走出去分享希望。您可以从今天开始。请在评论中写下“我愿意分享”。",
+      "texto_ko": "오늘 12과에서 다룰 주제는 \"모든 것은 선교에 관한 것\"입니다. 마태복음 24장에서 예수님은 전쟁, 기근, 지진, 속임수에 대해 말씀하십니다. 그러나 14절에서는 다른 말씀을 하십니다. 이 천국 복음이 모든 민족에게 증거되기 위하여 온 세상에 전파되리니 그제야 끝이 오리라. 다른 징조들은 우리가 단지 관찰하는 것들이지만, 이 징조는 우리가 실천하는 것입니다. 예언은 달력을 바라보며 가만히 있는 것이 아니라 나가서 소망을 나누기 위한 것입니다. 그리고 오늘부터 시작하실 수 있습니다. \"나눕니다\"라고 댓글을 달아주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
