@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-20T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The book of the Bible that promises a blessing for reading it ✨ #shorts",
+        "description": "Revelation 1:3 promises a blessing to those who read, hear, and keep the words of the prophecy. Revelation 1:3; 2 Timothy 3:16–17 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "O livro da Bíblia que promete uma bênção por lê-lo ✨ #shorts",
+        "description": "Apocalipse 1:3 promete uma bênção àquele que lê, ouve e guarda as palavras da profecia. Apocalipse 1:3; 2 Timóteo 3:16-17 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "سفر الكتاب المقدس الذي يعد بالبركة عند قراءته ✨ #shorts",
+        "description": "يعد سفر الرؤيا 1: 3 ببركة لمن يقرأ ويسمع ويحفظ كلمات النبوة. رؤيا يوحنا 1: 3؛ 2 تيموثاوس 3: 16-17 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一本承诺阅读即可获得祝福的圣经书 ✨ #shorts",
+        "description": "启示录 1:3 应许，凡读这书上预言的，和听见并遵守其中所记载的，就蒙福了。启示录 1:3；提摩太后书 3:16-17 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "읽으면 축복을 약속하는 성경책 ✨ #shorts",
+        "description": "요한계시록 1장 3절은 예언의 말씀을 읽고 듣고 지키는 자에게 복이 있을 것이라고 약속합니다. 요한계시록 1:3; 디모데후서 3:16-17 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "sunrise over mountains with golden light"
-      }
+      },
+      "texto_en": "There is a book of the Bible that begins by promising a blessing to those who read it.",
+      "texto_pt": "Há um livro da Bíblia que começa prometendo uma bênção a quem o lê.",
+      "texto_ar": "هناك سفر في الكتاب المقدس يبدأ بوعد ببركة لمن يقرأه.",
+      "texto_zh": "圣经中有一卷书，开头就应许要赐福给阅读它的人。",
+      "texto_ko": "성경에는 이 책을 읽는 사람에게 축복을 약속하는 것으로 시작하는 책이 있습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "person reading book outdoors at golden hour"
-      }
+      },
+      "texto_en": "Lesson thirteen discusses the blessings of the prophetic word. And Revelation says it from the beginning. In Revelation 1:3, we read: Blessed is the one who reads aloud the words of this prophecy, and blessed are those who hear it and keep what is written in it, for the time is near. Notice the three steps: read, hear, and keep. The blessing is not only for those who know about prophecy, but for those who put it into practice. And the reason is urgent: the time is near. This week, read a chapter of Revelation. Comment on “Blessed.”",
+      "texto_pt": "A lição treze fala sobre as bênçãos da palavra profética. E o Apocalipse diz isso desde o início. Em Apocalipse 1:3, lemos: \"Bem-aventurado aquele que lê e os que ouvem as palavras desta profecia e guardam as coisas nela escritas, porque o tempo está próximo.\" Observe os três passos: ler, ouvir e guardar. A bênção não é apenas para quem conhece a profecia, mas para quem a coloca em prática. E o motivo é urgente: o tempo está próximo. Esta semana, leia um capítulo do Apocalipse. Comente \"Bem-aventurado\".",
+      "texto_ar": "يتحدث الدرس الثالث عشر عن بركات الكلمة النبوية. ويذكر سفر الرؤيا ذلك منذ البداية. في سفر الرؤيا الإصحاح الأول، الآية الثالثة، نقرأ: \"طُوبَى لِلَّذِي يَقْرَأُ وَلِلَّذِينَ يَسْمَعُونَ أَقْوَالَ هَذِهِ النُّبُوَّةِ وَيَحْفَظُونَ مَا كُتِبَ فِيهَا لأَنَّ الْوَقْتَ قَرِيبٌ\". لاحظ الخطوات الثلاث: القراءة والسماع والالتزام. البركة ليست فقط لمن يعرف النبوءة، بل لمن يطبقها. والسبب عاجل: الوقت قد اقترب. هذا الأسبوع، اقرأ فصلًا من سفر الرؤيا. علّق على كلمة \"طوبى\".",
+      "texto_zh": "第十三课谈到了先知之言所带来的祝福。《启示录》从一开始就提到了这一点。在启示录第一章第三节，我们读到：“念这书上预言的，和听见又遵守其中所记载的，都是有福的；因为日期近了。” 请注意这三个步骤：读、听和遵守。祝福不仅是给那些了解预言的人，也是给那些将预言付诸实践的人。 原因很紧迫：时候近了。本周，请阅读《启示录》的一章。请评论“有福了”。",
+      "texto_ko": "13과에서는 예언의 말씀이 주는 축복에 대해 다룹니다. 그리고 요한계시록은 처음부터 그것을 말합니다. 요한계시록 1장 3절에서 우리는 이렇게 읽습니다. 이 예언의 말씀을 읽는 자와 듣는 자들과 그 안에 기록된 것을 지키는 자는 복이 있나니 때가 가까움이라. 세 단계를 살펴보십시오. 읽고, 듣고, 지키는 것입니다. 축복은 예언을 아는 사람뿐만 아니라 예언을 실천하는 사람에게도 주어집니다. 그리고 그 이유는 시급합니다. 때가 가까웠기 때문입니다. 이번 주에는 요한계시록의 한 장을 읽어보세요. \"복이 있도다\"에 대해 이야기해 보세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
