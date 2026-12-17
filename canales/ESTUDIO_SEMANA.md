@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-17 12:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-17 13:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: La regla bíblica para probar a un profeta 📏 #shorts](https://youtube.com/shorts/aWQ5nFUfzE0)
+**Escuchar:** [Short: Dos pruebas bíblicas para un profeta 🔍 #shorts](https://youtube.com/shorts/AljuDD1uEXw)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: A regra bíblica para provar um profeta 📏 #shorts](https://youtube.com/shorts/8NM2a8ksK6E)
+**Escuchar:** [Short: Duas provas bíblicas para um profeta 🔍 #shorts](https://youtube.com/shorts/zktE49R8cJc)
 
