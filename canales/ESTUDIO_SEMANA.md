@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-18 06:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-18 07:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Jesús dio una prueba que cualquiera puede usar 🍎 #shorts](https://youtube.com/shorts/aZxAgeFHJh8)
+**Escuchar:** [Short: La última orden de Jesús antes de irse 🌍 #shorts](https://youtube.com/shorts/BmevqhWHlHw)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Jesus deu uma prova que qualquer um pode usar 🍎 #shorts](https://youtube.com/shorts/1DA_be4xPcU)
+**Escuchar:** [Short: A última ordem de Jesus antes de partir 🌍 #shorts](https://youtube.com/shorts/snnQLfuTvpk)
 
