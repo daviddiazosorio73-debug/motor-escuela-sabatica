@@ -104,7 +104,7 @@ platformdirs==4.15.0
 preshed==3.0.16
 propcache==0.5.4
 proto-plus==1.29.0
-protobuf==7.37.0
+protobuf==7.37.1
 ptyprocess==0.7.0
 pyOpenSSL==25.3.0
 pyasn1==0.6.3
