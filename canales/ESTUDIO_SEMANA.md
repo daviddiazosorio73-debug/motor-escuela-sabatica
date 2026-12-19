@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-19 12:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-19 13:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: La Biblia dice para qué sirve la Biblia 📖 #shorts](https://youtube.com/shorts/Ju442_fYY_g)
+**Escuchar:** [Short: Una luz para el lugar más oscuro 🔦 #shorts](https://youtube.com/shorts/jLvFwTNJARA)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: A Bíblia diz para que serve a Bíblia 📖 #shorts](https://youtube.com/shorts/e1ghwwDQWkY)
+**Escuchar:** [Short: Uma luz para o lugar mais escuro 🔦 #shorts](https://youtube.com/shorts/uTcYU2yycAM)
 
