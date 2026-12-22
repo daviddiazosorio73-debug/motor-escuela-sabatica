@@ -49,7 +49,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-23T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "What Paul said to a church mourning its dead 🕯️ #shorts",
+        "description": "In 1 Thessalonians 4:13–18, Paul comforts grieving believers: At the Lord's coming, those who have died in Christ will rise, and we will be with him forever. 1 Thessalonians 4:13–18 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "O que Paulo disse a uma igreja que chorava por seus mortos 🕯️ #shorts",
+        "description": "Em 1 Tessalonicenses 4:13-18, Paulo consola os crentes em luto: na vinda do Senhor, os mortos em Cristo ressuscitarão e estaremos para sempre com Ele. 1 Tessalonicenses 4:13-18 Inscreva-se para ver mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "ما قاله بولس لكنيسة كانت تبكي على موتاها 🕯️ #shorts",
+        "description": "في رسالة بولس الرسول الأولى إلى أهل تسالونيكي 4: 13-18، يعزي بولس المؤمنين الثكلى: عند مجيء الرب، سيقوم الأموات في المسيح وسنكون معه إلى الأبد. رسالة بولس الرسول الأولى إلى أهل تسالونيكي 4: 13-18 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "保罗对一间为死者哀悼的教会说的话 🕯️ #shorts",
+        "description": "在《帖撒罗尼迦前书》4:13-18中，保罗安慰哀悼中的信徒：在主再来时，在基督里睡了的人将先复活，我们将永远与祂同在。帖撒罗尼迦前书 4:13-18 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "바울이 죽은 자들을 애도하는 교회에 전한 말 🕯️ #shorts",
+        "description": "데살로니가전서 4장 13~18절에서 바울은 슬퍼하는 신자들을 위로합니다. 주님께서 오실 때 그리스도 안에서 죽은 자들이 부활할 것이며 우리는 영원히 그분과 함께 있을 것입니다. 데살로니가전서 4:13-18 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -60,7 +82,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "candles memorial soft light"
-      }
+      },
+      "texto_en": "A church was mourning its dead. Paul responded to them with a prophecy.",
+      "texto_pt": "Uma igreja chorava por seus mortos. Paulo lhes respondeu com uma profecia.",
+      "texto_ar": "كانت كنيسة تبكي على موتاها. أجابهم بولس بنبوءة.",
+      "texto_zh": "一个教会正在为死者哀悼。保罗以一句预言回应他们。",
+      "texto_ko": "한 교회가 죽은 자들을 애도하고 있었습니다. 바울은 예언으로 그들에게 응답했습니다."
     },
     {
       "id": "mensaje",
@@ -70,7 +97,19 @@
       "emocion": "agil",
       "visual": {
         "query": "sunrise breaking through clouds"
-      }
+      },
+      "texto_en": "In Thessalonica, some believers had died, and the others were sad. Paul writes that he does not want them to grieve as those who have no hope. For the Lord himself will descend from heaven with a cry of command, and the dead in Christ will rise first. Then we who are alive, who are left, will be caught up together with them in the clouds to meet the Lord in the air, and so we will always be with the Lord. And he concludes: Encourage one another with these words. The Second Coming is not a threat: it is a reunion. If you're missing someone today, this promise is for you. Comment \"Hope.\"",
+      "texto_pt": "Em Tessalônica, alguns crentes haviam morrido e os demais estavam tristes. Paulo escreve que não quer que eles fiquem tristes como aqueles que não têm esperança. O próprio Senhor descerá do céu com um grito de comando, e os mortos em Cristo ressuscitarão primeiro. Depois, nós, os que estivermos vivos, seremos arrebatados juntamente com eles, para encontrar o Senhor nos ares. E assim estaremos para sempre com o Senhor. E termina: confortai-vos uns aos outros com estas palavras. A segunda vinda não é uma ameaça: é um reencontro. Se você sente falta de alguém hoje, esta promessa é para você. Comente \"Esperança\".",
+      "texto_ar": "في تسالونيكي، مات بعض المؤمنين وكان الآخرون حزينين. يكتب بولس أنه لا يريدهم أن يحزنوا مثل الذين ليس لهم رجاء. الرب نفسه سينزل من السماء بصوت آمر، والموتى في المسيح سيقومون أولًا. ثم سنُختَطَفُ نحنُ الأحياءُ الباقونَ مَعَهُم في السُّحُبِ لمُلاقاةِ الرَّبِّ في الهَواءِ، وهكذا نكونُ معَ الرَّبِّ دائمًا. ويختتم قائلاً: شجعوا بعضكم بعضًا بهذه الكلمات. المجيء الثاني ليس تهديدًا: إنه لقاء من جديد. إذا كنت تفتقد شخصًا ما اليوم، فهذا الوعد لك. اكتب في التعليقات \"الأمل\".",
+      "texto_zh": "在帖撒罗尼迦，一些信徒已经去世，其他人感到悲伤。保罗写道，他不希望他们像没有盼望的人那样悲伤。因为主必亲自从天降临，有呼叫的声音和天使长的声音，又有神的号吹响；那在基督里死了的人必先复活。此后，我们这活着还存留的人必和他们一同被提到云里，在空中与主相遇。这样，我们就要和主永远同在。最后他说：所以你们当用这些话彼此劝慰。 第二次降临不是一种威胁，而是一次重逢。如果您今天想念某人，这个应许就是给您的。请评论“希望”。",
+      "texto_ko": "데살로니가에서 일부 신자들이 죽었고 다른 신자들은 슬퍼했습니다. 바울은 그들이 소망이 없는 자들처럼 슬퍼하지 않기를 바란다고 씁니다. 주께서 친히 하늘로부터 나팔 소리와 함께, 그리고 대천사의 음성과 함께 강림하시리니, 그리스도 안에서 죽은 자들이 먼저 살아나리라. 그 후에 우리가 살아 남은 자들도 그들과 함께 구름 속으로 들리워 공중에서 주를 영접하게 될 것이요 그리하여 우리가 항상 주와 함께 있으리라. 그리고 이렇게 마무리합니다. 그러므로 이 말씀으로 서로 위로하십시오. 재림은 위협이 아닙니다. 재회입니다. 오늘 누군가가 그리우시다면, 이 약속은 여러분을 위한 것입니다. \"소망\"이라고 댓글을 달아 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
