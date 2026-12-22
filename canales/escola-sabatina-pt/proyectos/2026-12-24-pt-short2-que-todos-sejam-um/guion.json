@@ -49,7 +49,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-24T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Jesus' prayer for you who are still waiting for an answer 🙏 #shorts",
+        "description": "In John 17:17-21, Jesus prays for all future believers to be one, sanctified in the truth of the Word, so that the world may believe. John 17:17, 20-21 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "صلاة يسوع من أجلك أنت الذي لا تزال تنتظر الإجابة 🙏 #shorts",
+        "description": "في إنجيل يوحنا 17: 17-21، يصلي يسوع من أجل جميع المؤمنين المستقبليين ليكونوا واحدًا، مقدسين في حق كلمة الله، وبهذه الطريقة يؤمن العالم. يوحنا 17: 17، 20-21 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "耶稣为您祈祷，而您仍在等待回应 🙏 #shorts",
+        "description": "在约翰福音 17:17-21 中，耶稣为所有未来的信徒祷告，愿他们合而为一，在真理之道中成圣，从而使世人相信。约翰福音 17:17、20-21 订阅，1 分钟内即可观看更多安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "아직 응답을 기다리고 계신 여러분을 위한 예수님의 기도 🙏 #shorts",
+        "description": "요한복음 17장 17~21절에서 예수님께서는 모든 미래의 신자들이 하나가 되어 말씀의 진리로 거룩해짐으로써 세상이 믿게 해 달라고 기도하십니다. 요한복음 17:17, 20-21 1분 안식일학교 더 보기를 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -60,7 +78,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "hands praying soft light"
-      }
+      },
+      "texto_en": "Before the cross, Jesus prayed for you. And He asked for one thing.",
+      "texto_ar": "قبل الصليب، صلى يسوع من أجلك. وطلب شيئًا واحدًا فقط.",
+      "texto_zh": "在十字架前，耶稣为您祈祷。祂只祈求了一件事。",
+      "texto_ko": "십자가에 달리시기 전에 예수님께서는 여러분을 위해 기도하셨습니다. 그리고 한 가지를 청하셨습니다."
     },
     {
       "id": "mensaje",
@@ -70,7 +92,17 @@
       "emocion": "agil",
       "visual": {
         "query": "people gathered candlelight evening"
-      }
+      },
+      "texto_en": "John 17. Jesus prays not only for the disciples, but also for those who would believe through their word. That is, for us. And he asks that all may be one, just as the Father is in him and he is in the Father, so that the world may believe that the Father sent him. The unity of believers is a testimony to the world. And this unity is not built on opinions, but on the Word: Jesus asked, Sanctify them in the truth; your word is truth. When the church unites around the Word, the world sees Jesus. Comment “One.”",
+      "texto_ar": "يوحنا الإصحاح السابع عشر. لا يصلي يسوع من أجل التلاميذ فحسب، بل أيضًا من أجل الذين سيؤمنون بكلمتهم. بمعنى آخر، من أجلنا. ويطلب أن يكون الجميع واحدًا، كما أن الآب فيه وهو في الآب، لكي يؤمن العالم بأن الآب أرسله. وحدة المؤمنين هي شهادة للعالم. وهذه الوحدة لا تُبنى على الآراء، بل على الكلمة: طلب يسوع، قدّسهم بالحق؛ كلمتك هي الحق. عندما تتحد الكنيسة حول الكلمة، يرى العالم يسوع. علّق على \"واحد\".",
+      "texto_zh": "约翰福音第十七章。耶稣不仅为门徒祷告，也为那些因他们的言语而信的人祷告。也就是说，为我们祈祷。祂祈求所有人都合而为一，正如父在祂里面，祂在父里面一样，使世人相信是父差遣了祂。信徒的合一是向世人作出的见证。这种合一不是建立在意见之上，而是建立在圣言之上：耶稣祈求说，求你以真理使他们成圣；你的话就是真理。 当教会围绕着圣言团结起来时，世人就能看到耶稣。请评论“一”。",
+      "texto_ko": "요한복음 17장. 예수님께서는 제자들뿐만 아니라 그들의 말을 듣고 믿게 될 사람들을 위해서도 기도하십니다. 즉, 우리를 위해서입니다. 그리고 아버지께서 그분 안에 계시고 그분께서 아버지 안에 계시듯이 모든 사람이 하나가 되게 해 달라고 간구하시니, 이는 세상이 아버지께서 그분을 보내신 것을 믿게 하려는 것입니다. 믿는 자들의 일치는 세상에 대한 증거입니다. 그리고 이 일치는 의견에 기반한 것이 아니라 말씀에 기반한 것입니다. 예수님께서는 \"아버지, 그들을 진리로 거룩하게 해주십시오. 아버지의 말씀은 진리입니다.\"라고 청하셨습니다. 교회가 말씀 안에서 하나가 될 때 세상은 예수를 봅니다. «하나»에 대해 의견을 남겨 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
