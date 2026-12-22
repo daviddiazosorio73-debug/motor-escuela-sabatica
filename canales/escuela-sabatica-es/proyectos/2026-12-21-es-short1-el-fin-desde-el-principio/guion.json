@@ -47,9 +47,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-21T12:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The only book that foretells the future before it happens 📖 #shorts",
+        "description": "In Isaiah 46:9–10, God states that He declares the end from the beginning; fulfilled prophecies confirm the reliability of the Bible (John 14:29). Isaiah 46:9–10; John 14:29 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "O único livro que anuncia o futuro antes que ele aconteça 📖 #shorts",
+        "description": "Em Isaías 46:9-10, Deus afirma que anuncia o fim desde o princípio; as profecias cumpridas confirmam a confiabilidade da Bíblia (João 14:29). Isaías 46:9-10; João 14:29 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "الكتاب الوحيد الذي يتنبأ بالمستقبل قبل حدوثه 📖 #shorts",
+        "description": "في إشعياء 46: 9-10، يؤكد الله أنه يعلن النهاية منذ البداية؛ وتؤكد النبوءات التي تحققت موثوقية الكتاب المقدس (يوحنا 14: 29). إشعياء 46: 9-10؛ يوحنا 14: 29 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "唯一一本在未来发生之前就预告未来的书📖 #shorts",
+        "description": "在以赛亚书 46:9-10 中，神宣告祂从起初就预言了结局；应验的预言证实了圣经的可靠性（约翰福音 14:29）。以赛亚书 46:9-10；约翰福音 14:29 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "미래가 오기 전에 미래를 예고하는 유일한 책 📖 #shorts",
+        "description": "이사야 46장 9~10절에서 하나님께서는 처음부터 끝을 알리신다고 말씀하십니다. 성취된 예언들은 성경의 신뢰성을 확인해 줍니다(요한복음 14:29). 이사야 46:9-10; 요한복음 14:29 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -60,7 +82,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "old map and compass on wooden table"
-      }
+      },
+      "texto_en": "God issues a challenge in Isaiah. No one else can do this.",
+      "texto_pt": "Deus lança um desafio em Isaías. Ninguém mais pode fazer isso.",
+      "texto_ar": "الله يطلق تحديًا في سفر إشعياء. لا أحد غيره يستطيع فعل هذا.",
+      "texto_zh": "神在以赛亚书中提出了一个挑战。没有其他人能做到这一点。",
+      "texto_ko": "하나님께서는 이사야서에서 도전 과제를 제시하십니다. 다른 사람은 이것을 할 수 없습니다."
     },
     {
       "id": "mensaje",
@@ -70,7 +97,19 @@
       "emocion": "agil",
       "visual": {
         "query": "sunrise over horizon clouds"
-      }
+      },
+      "texto_en": "In Isaiah 46, God says that he is God and there is no other like him, who announces what is to come from the beginning, and from ancient times what has not yet been done. Today's lesson says: Prophecy confirms the Bible. When a prediction written centuries earlier comes true in history, it gives us a solid reason to trust the rest of the Word. Jesus explained it in John 14: I am telling you now before it happens, so that when it does happen, you will believe. The fulfilled prophecy is an invitation to trust. Comment with “I believe.”",
+      "texto_pt": "Em Isaías 46, Deus diz que Ele é Deus e não há outro semelhante a Ele, que anuncia o que está por vir desde o princípio e, desde a antiguidade, o que ainda não havia sido feito. A lição de hoje diz: a profecia confirma a Bíblia. Quando uma profecia escrita séculos antes se cumpre na história, isso nos dá um motivo sólido para confiar no restante da Palavra. Jesus explicou isso em João 14: \"Eu lhes digo isso agora, antes que aconteça, para que, quando acontecer, vocês creiam.\" A profecia cumprida é um convite à confiança. Comente \"Eu creio\".",
+      "texto_ar": "في إشعياء الإصحاح السادس والأربعين، يقول الله إنه هو الله وليس هناك آخر مثله، إنه يعلن ما سيأتي منذ البدء، ومنذ القدم ما لم يكن قد حدث بعد. يقول درس اليوم: النبوءة تؤكد صحة الكتاب المقدس. عندما تتحقق نبوءة مكتوبة قبل قرون في التاريخ، فإنها تعطينا سببًا قويًا للثقة ببقية الكلمة. أوضح يسوع ذلك في إنجيل يوحنا الإصحاح الرابع عشر: أقول لكم ذلك قبل أن يحدث، لكي تؤمنوا عندما يحدث. النبوءة التي تحققت هي دعوة للثقة. علّق بكلمة \"أؤمن\".",
+      "texto_zh": "在以赛亚书第四十六章，神说他是神，没有神像他，他从起初就宣告将要发生的事，从古时就宣告尚未成就的事。今天的课程是：预言证实了圣经。当一个几个世纪前写下的预言在历史上应验时，它就为我们提供了充分的理由来相信圣言的其余部分。 耶稣在《约翰福音》第十四章中解释说：我如今将这事告诉你们，还未成就，好叫它成就的时候，你们就信。应验的预言是对信心的邀请。请发表评论“我相信”。",
+      "texto_ko": "이사야 46장에서 하나님께서는 자신이 하나님이시며 자신과 같은 분은 없다고 말씀하십니다. 하나님께서는 처음부터 장래 일을 예고하시고, 아직 이루어지지 않은 일을 옛적부터 말씀하십니다. 오늘의 교훈은 다음과 같습니다. 예언은 성경을 확증합니다. 수세기 전에 기록된 예언이 역사 속에서 성취될 때, 우리는 말씀의 나머지 부분도 신뢰할 수 있는 확실한 근거를 얻게 됩니다. 예수님께서는 요한복음 14장에서 이렇게 설명하셨습니다. \"일이 일어날 때에 너희가 믿게 하려고 미리 너희에게 말하노라.\" 성취된 예언은 신뢰하라는 권면입니다. \"믿습니다\"라고 댓글을 달아주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
