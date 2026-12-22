@@ -47,9 +47,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-21T01:30:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "They studied the Bible all day long… and they didn't recognize Jesus 🔎 #shorts",
+        "description": "In John 5:39–40, Jesus teaches that the Scriptures bear witness to him, and that studying them without coming to him does not give life. John 5:39–40 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Eles estudavam a Bíblia o dia todo... e não reconheceram Jesus 🔎 #shorts",
+        "description": "Em João 5:39-40, Jesus ensina que as Escrituras dão testemunho dEle e que estudá-las sem vir a Ele não dá vida. João 5:39-40 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "كانوا يدرسون الكتاب المقدس طوال اليوم... ولم يتعرفوا على يسوع 🔎 #shorts",
+        "description": "في إنجيل يوحنا 5: 39-40، يعلّم يسوع أن الكتب المقدسة تشهد له، وأن دراستها دون القدوم إليه لا تمنح الحياة. يوحنا 5: 39-40 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "他们整天研读圣经……却不认识耶稣 🔎 #shorts",
+        "description": "在约翰福音 5:39-40 中，耶稣教导说，圣经为他作见证，不归向他而研读圣经是得不着生命的。约翰福音 5:39-40 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "그들은 온종일 성경을 공부했지만... 예수님을 알아보지 못했습니다 🔎 #shorts",
+        "description": "요한복음 5장 39~40절에서 예수님께서는 성경이 그분에 대해 증언하며, 그분께 나아오지 않고 성경을 공부하는 것은 생명을 주지 않는다고 가르치십니다. 요한복음 5:39-40 1분 안식일학교를 더 보려면 구독하세요. 인공 음성으로 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -60,7 +82,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "stack of old books library dim light"
-      }
+      },
+      "texto_en": "They studied the Bible all day long. And yet they did not recognize Jesus.",
+      "texto_pt": "Eles estudavam a Bíblia o dia todo. E, mesmo assim, não reconheceram Jesus.",
+      "texto_ar": "كانوا يدرسون الكتاب المقدس طوال اليوم. ومع ذلك لم يتعرفوا على يسوع.",
+      "texto_zh": "他们整天都在研读圣经。但他们仍然没有认出耶稣。",
+      "texto_ko": "그들은 하루 종일 성경을 공부했습니다. 그럼에도 불구하고 그들은 예수님을 알아보지 못했습니다."
     },
     {
       "id": "mensaje",
@@ -70,7 +97,19 @@
       "emocion": "agil",
       "visual": {
         "query": "person reading bible by window morning"
-      }
+      },
+      "texto_en": "In John 5, Jesus speaks to leaders who knew the Scriptures by heart. He says to them: You search the Scriptures because you think that in them you have eternal life; and it is they that bear witness about me, yet you refuse to come to me that you may have life. You can read the Bible a lot and not find Christ. The goal of study is not to accumulate facts, but to know Him. Before opening the Bible tomorrow, ask: Lord, show me Jesus in this text. Say, “Show me.”",
+      "texto_pt": "Em João 5, Jesus fala com líderes que conheciam as Escrituras de cor. Ele lhes diz: \"Vós esquadrinhais as Escrituras, porque julgais ter nelas a vida eterna; e são elas que dão testemunho de mim; mas não quereis vir a mim para terdes vida.\" É possível ler muito a Bíblia e não encontrar Cristo. O objetivo do estudo não é acumular informações, mas conhecê-lo. Antes de abrir a Bíblia amanhã, peça: Senhor, mostre-me Jesus neste texto. Comente \"Mostre-me\".",
+      "texto_ar": "في إنجيل يوحنا الإصحاح الخامس، يتحدث يسوع مع القادة الذين كانوا يعرفون الكتاب المقدس عن ظهر قلب. يقول لهم: أنتم تفتشون الكتب لأنكم تظنون أن لكم فيها حياة أبدية، وهي التي تشهد لي؛ ولكنكم لستم تريدون أن تأتوا إليّ لتكون لكم حياة. يمكنك قراءة الكثير من الكتاب المقدس وعدم العثور على المسيح. الهدف من الدراسة ليس جمع المعلومات، بل معرفته. قبل أن تفتح الكتاب المقدس غدًا، اطلب: يا رب، أرني يسوع في هذا النص. علق قائلًا \"أرني\".",
+      "texto_zh": "在约翰福音第五章中，耶稣与一些能背诵圣经的领袖交谈。祂对他们说：“你们查考圣经，因你们以为里面有永生；正是为我作见证的。你们不肯到我这里来，得生命。” 人可以大量阅读圣经，却找不到基督。研读的目的不是积累知识，而是认识祂。 明天打开圣经之前，请祈祷：“主啊，请在这段经文中向我显明耶稣。”请评论“向我显明”。",
+      "texto_ko": "요한복음 5장에서 예수님께서는 성경을 외울 정도로 잘 아는 지도자들과 대화하십니다. 예수님께서 그들에게 말씀하시기를, 너희가 성경을 상고하는 것은 성경이 너희에게 영생을 준다고 생각하기 때문이며, 성경이 나에 대해 증언하기 때문이지만, 너희는 생명을 얻기 위해 내게 오려고 하지 않는다. 성경을 많이 읽어도 그리스도를 찾지 못할 수 있습니다. 공부의 목적은 정보를 축적하는 것이 아니라 그분을 아는 것입니다. 내일 성경을 펼치기 전에 이렇게 기도하십시오. \"주님, 이 성경 말씀에서 예수님을 보여주십시오.\" \"보여주십시오\"라고 말하십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
