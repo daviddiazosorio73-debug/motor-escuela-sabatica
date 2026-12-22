@@ -49,7 +49,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-25T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Different backgrounds, one voice: Paul's prayer for the church 🎶 #shorts",
+        "description": "In Romans 15:5–7, Paul prays that believers from different backgrounds may be of the same mind according to Christ and glorify God with one voice, accepting one another. Romans 15:5–7 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Origens diferentes, uma só voz: a oração de Paulo pela Igreja 🎶 #shorts",
+        "description": "Em Romanos 15:5-7, Paulo ora para que os crentes de diferentes origens tenham um só sentimento em Cristo e glorifiquem a Deus com uma só voz, acolhendo-se uns aos outros. Romanos 15:5-7 Inscreva-se para ver mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "خلفيات مختلفة، صوت واحد: صلاة بولس من أجل الكنيسة 🎶 #shorts",
+        "description": "في رسالة بولس الرسول إلى أهل رومية 15: 5-7، يصلي بولس الرسول من أجل أن يكون للمؤمنين من خلفيات مختلفة نفس الشعور وفقًا للمسيح وأن يمجدوا الله بصوت واحد، ويقبلوا بعضهم بعضًا. رومية 15: 5-7 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "不同的背景，同一个声音：保罗为教会的祷告 🎶 #shorts",
+        "description": "在罗马书 15:5-7 中，保罗祈祷来自不同背景的信徒能照着基督的心意同心合意，同口尊神为大，彼此接纳。罗马书 15:5-7 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "다양한 배경, 하나의 목소리: 교회를 위한 바울의 기도 🎶 #shorts",
+        "description": "로마서 15장 5~7절에서 바울은 서로 다른 배경을 가진 신자들이 그리스도 안에서 한마음이 되어 서로를 받아들이고 한 입으로 하나님을 영화롭게 하도록 기도합니다. 로마서 15:5-7 1분 안식일학교를 더 보려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -60,7 +82,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "choir singing silhouette warm light"
-      }
+      },
+      "texto_en": "In the church in Rome, there were Jews and Gentiles, different customs, and friction. Paul prayed like this.",
+      "texto_pt": "Na igreja de Roma havia judeus e gentios, costumes diferentes e atritos. Paulo orou assim.",
+      "texto_ar": "كان في كنيسة روما يهود وأمم، وعادات مختلفة واحتكاكات. صلى بولس هكذا.",
+      "texto_zh": "在罗马的教会里，有犹太人和外邦人，他们有不同的习俗，也会发生摩擦。保罗这样祷告。",
+      "texto_ko": "로마 교회에는 유대인과 이방인이 있었고, 서로 다른 관습과 마찰이 있었습니다. 바울은 이렇게 기도했습니다."
     },
     {
       "id": "mensaje",
@@ -70,7 +97,19 @@
       "emocion": "agil",
       "visual": {
         "query": "christmas candles on table"
-      }
+      },
+      "texto_en": "Romans 15. Paul writes to a church with believers from very different backgrounds. And he prays that the God of patience and encouragement grant them to live in harmony with one another, in accordance with Christ Jesus, so that together they may with one voice glorify the God and Father of our Lord Jesus Christ. And he adds: Accept one another, just as Christ accepted you. Unity does not mean that everyone thinks the same about everything, but that everyone looks to Christ and welcomes one another with love. This Christmas Eve, greet someone from your church with whom you hardly ever speak. Comment on “With one voice.”",
+      "texto_pt": "Romanos 15. Paulo escreve a uma igreja com crentes de origens muito diferentes. E ora para que o Deus da paciência e da consolação lhes conceda ter o mesmo sentimento uns para com os outros, segundo Cristo Jesus, para que, unânimes, a uma só voz, glorifiquem a Deus. E acrescenta: acolhei-vos uns aos outros, como também Cristo nos acolheu. Unidade não significa que todos pensem da mesma forma em tudo, mas que todos olhem para Cristo e se acolham com amor. Nesta véspera de Natal, cumprimente alguém da sua igreja com quem você quase não conversa. Comente \"A uma só voz\".",
+      "texto_ar": "رومية الإصحاح الخامس عشر. يكتب بولس إلى كنيسة تضم مؤمنين من أصول مختلفة جدًا. ويصلي لكي يمنحهم إله الصبر والعزاء أن يكون لهم نفس الشعور وفقًا ليسوع المسيح، لكي يمجِّدوا الله بإجماع، بصوت واحد. ويضيف: اقبلوا بعضكم بعضًا، كما قبلنا المسيح أيضًا. الوحدة لا تعني أن يفكر الجميع بنفس الطريقة في كل شيء، بل أن ينظر الجميع إلى المسيح ويستقبل بعضهم بعضًا بمحبة. في ليلة عيد الميلاد هذه، قم بتحية شخص من كنيستك نادرًا ما تتحدث معه. علق على \"بصوت واحد\".",
+      "texto_zh": "罗马书第十五章。保罗写信给一个由背景迥异的信徒组成的教会。他祈求赐忍耐安慰的神，使他们彼此同心，效法基督耶稣，一心一口荣耀神。他还补充说：你们要彼此接纳，就像基督接纳我们一样。合一并不意味着所有人在所有事情上都持相同的看法，而是意味着所有人都仰望基督，并以爱心接纳彼此。 在这个平安夜，向您所在教会中几乎不怎么交谈的人打个招呼。请在“异口同声”中留言。",
+      "texto_ko": "로마서 15장. 바울은 매우 다양한 배경을 가진 신자들이 있는 교회에 편지를 씁니다. 그리고 인내와 위로의 하나님께서 그리스도 예수 안에서 그들에게 한마음이 되게 하셔서 한 입으로 하나님을 영화롭게 하도록 기도합니다. 그리고 바울은 이렇게 덧붙입니다. 그리스도께서 우리를 받아들이신 것처럼 서로 받아들이십시오. 단합이란 모든 사람이 모든 면에서 똑같이 생각하는 것이 아니라, 모두가 그리스도를 바라보고 사랑으로 서로를 받아들이는 것입니다. 이번 성탄절 전야에는 교회에서 거의 대화를 나눠본 적이 없는 사람에게 인사를 건네 보세요. '한 목소리로'에 댓글을 달아주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
