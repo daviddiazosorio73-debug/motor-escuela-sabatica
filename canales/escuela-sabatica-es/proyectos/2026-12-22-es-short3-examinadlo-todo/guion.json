@@ -49,7 +49,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-23T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Don't despise prophecies… but do this first ✅ #shorts",
+        "description": "In 1 Thessalonians 5:19–22, Paul asks us not to despise prophecies, but to test everything and hold fast to what is good. 1 Thessalonians 5:19–22 Subscribe for more 1-Minute Sabbath School. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Não despreze as profecias… mas faça isso primeiro ✅ #shorts",
+        "description": "Em 1 Tessalonicenses 5:19-22, Paulo pede que não desprezemos as profecias, mas que examinemos tudo e retenhamos o que é bom. 1 Tessalonicenses 5:19-22 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "لا تحتقر النبوءات... ولكن افعل هذا أولاً ✅ #shorts",
+        "description": "في رسالة بولس الرسول الأولى إلى أهل تسالونيكي 5: 19-22، يطلب بولس الرسول عدم ازدراء النبوءات، بل فحص كل شيء والتمسك بما هو صالح. رسالة بولس الرسول الأولى إلى أهل تسالونيكي 5: 19-22 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "不要轻视预言……但请先这样做 ✅ #shorts",
+        "description": "在《帖撒罗尼迦前书》5:19-22 中，保罗要求我们不要藐视先知的话，而是要凡事察验，善者持守。帖撒罗尼迦前书 5:19-22 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "예언을 얕보지 마십시오... 하지만 먼저 이것을 하십시오 ✅ #shorts",
+        "description": "데살로니가전서 5장 19~22절에서 바울은 예언을 멸시하지 말고 모든 것을 시험하여 좋은 것을 취하라고 권면합니다. 데살로니가전서 5:19-22 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -60,7 +82,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "gold sieve filtering sand"
-      }
+      },
+      "texto_en": "Paul asked for two things that seem to be opposites: not to despise prophecies, and to test everything.",
+      "texto_pt": "Paulo pediu duas coisas que parecem opostas: não desprezar as profecias e examinar tudo.",
+      "texto_ar": "طلب بولس أمرين يبدوان متناقضين: عدم ازدراء النبوءات، وفحص كل شيء.",
+      "texto_zh": "保罗提出了两点看似矛盾的要求：不要藐视先知讲道，但要凡事察验。",
+      "texto_ko": "바울은 서로 상반되는 것처럼 보이는 두 가지를 요구했습니다. 예언을 멸시하지 말 것과 모든 것을 시험해 볼 것."
     },
     {
       "id": "mensaje",
@@ -70,7 +97,19 @@
       "emocion": "agil",
       "visual": {
         "query": "hands holding open bible light"
-      }
+      },
+      "texto_en": "First Thessalonians five. Paul writes: Do not quench the Spirit. Do not despise prophecies, but test everything; hold fast to what is good. And abstain from every form of evil. It is neither credulity nor distrust: it is discernment. God continues to speak, but everything must pass through the filter of His Word. How do you test it? With the Bible, with prayer, and by looking at the fruits. What agrees with Scripture, you keep. Let go of what contradicts it, even if it sounds very spiritual. Comment on “Examine.”",
+      "texto_pt": "Primeira carta aos Tessalonicenses, capítulo cinco. Paulo escreve: Não apaguem o Espírito, não desprezem as profecias; examinem tudo e retenham o que é bom. E abstenham-se de toda espécie de mal. Não é credulidade nem desconfiança: é discernimento. Deus continua falando, mas tudo deve passar pelo filtro da Sua Palavra. Como se examina? Com a Bíblia, com a oração e observando os frutos. O que está de acordo com as Escrituras, você retém. O que contradiz isso, você deixa de lado, mesmo que pareça muito espiritual. Comente \"Examinar\".",
+      "texto_ar": "رسالة بولس الرسول الأولى إلى أهل تسالونيكي الإصحاح الخامس. يكتب بولس: لا تطفئوا الروح، ولا تحتقروا النبوءات؛ امتحنوا كل شيء وتمسكوا بما هو صالح. وابتعدوا عن كل نوع من الشر. إنه ليس سذاجة ولا عدم ثقة: إنه تمييز. لا يزال الله يتكلم، ولكن يجب أن يمر كل شيء عبر مرشح كلمته. كيف يتم الفحص؟ بالكتاب المقدس، وبالصلاة، وبالنظر إلى الثمار. ما يتفق مع الكتاب المقدس، تحتفظ به. ما يتعارض معها، تتخلى عنه، حتى لو بدا روحيًا للغاية. علق على \"الفحص\".",
+      "texto_zh": "帖撒罗尼迦前书第五章。保罗写道：不要消灭圣灵的感动，不要藐视先知的讲论；凡事都当察验，善的要持守。要远离各样的恶。这不是轻信，也不是不信任：这是辨别。神仍在说话，但一切都必须经过祂话语的过滤。如何检验？用圣经，通过祷告，并观察果子。与圣经相符的，就保留下来。 如果与此相悖，即使听起来非常灵性，也要放下。请评论“审视”。",
+      "texto_ko": "데살로니가전서 5장입니다. 바울은 이렇게 씁니다. 성령을 소멸하지 말고, 예언을 멸시하지 말고, 모든 것을 시험하여 좋은 것을 가지십시오. 그리고 모든 종류의 악에서 멀어지십시오. 맹신도 불신도 아닙니다. 분별력입니다. 하나님께서는 계속 말씀하시지만, 모든 것은 그분의 말씀이라는 필터를 거쳐야 합니다. 어떻게 시험하나요? 성경으로, 기도로, 그리고 열매를 보면서요. 성경과 일치하는 것은 받아들이십시오. 비록 매우 영적인 것처럼 들리더라도, 그것과 모순되는 것은 버리십시오. '살펴보기'에 댓글을 달아주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
