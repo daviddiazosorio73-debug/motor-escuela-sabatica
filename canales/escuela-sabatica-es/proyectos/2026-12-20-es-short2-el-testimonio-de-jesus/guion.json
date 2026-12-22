@@ -47,9 +47,31 @@
       "shorts",
       "Biblia"
     ],
-    "privacidad": "private",
-    "publicar_en": "2026-12-20T18:00:00Z",
-    "lista_id": null
+    "privacidad": "public",
+    "publicar_en": null,
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "What is the spirit of prophecy according to Revelation 19:10? 🕊️ #shorts",
+        "description": "Revelation 19:10 declares that the testimony of Jesus is the spirit of prophecy: The prophetic gift exists to point to Christ and lead people to worship God alone. Revelation 19:10 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "O que é o espírito de profecia, de acordo com Apocalipse 19:10? 🕊️ #shorts",
+        "description": "Apocalipse 19:10 declara que o testemunho de Jesus é o espírito da profecia: o dom profético existe para apontar para Cristo e levar à adoração somente a Deus. Apocalipse 19:10 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "ما هي روح النبوة حسب سفر الرؤيا 19: 10؟ 🕊️ #shorts",
+        "description": "يقول سفر الرؤيا 19: 10 إن شهادة يسوع هي روح النبوة: توجد موهبة النبوة للإشارة إلى المسيح وقيادة الناس لعبادة الله وحده. رؤيا يوحنا 19: 10 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "根据《启示录》19:10，什么是预言的精神？🕊️ #shorts",
+        "description": "启示录 19:10 指出，对耶稣的见证就是预言的灵：先知恩赐的存在是为了指向基督，并引导人们只敬拜神。启示录 19:10 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "요한계시록 19장 10절에 따르면 예언의 영이란 무엇입니까? 🕊️ #shorts",
+        "description": "요한계시록 19장 10절은 예수님의 증언이 예언의 영이라고 선언합니다. 예언의 은사는 그리스도를 가리키고 오직 하나님만을 예배하도록 인도하기 위해 존재합니다. 요한계시록 19:10 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -60,7 +82,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "bright light rays through clouds"
-      }
+      },
+      "texto_en": "An angel told John what the center of all prophecy is.",
+      "texto_pt": "Um anjo disse a João qual é o centro de toda profecia.",
+      "texto_ar": "أخبر ملاك يوحنا بما هو محور كل النبوءات.",
+      "texto_zh": "一位天使告诉约翰，什么是所有预言的核心。",
+      "texto_ko": "천사가 요한에게 모든 예언의 중심이 무엇인지 알려주었습니다."
     },
     {
       "id": "mensaje",
@@ -70,7 +97,19 @@
       "emocion": "agil",
       "visual": {
         "query": "candle flame in dark room"
-      }
+      },
+      "texto_en": "In Revelation 19, John falls at the feet of an angel to worship him. The angel stops him: “Do not do it! I am a fellow servant with you and with your brothers who hold to the testimony of Jesus. Worship God.” And he adds: For the testimony of Jesus is the spirit of prophecy. In other words, the prophetic gift exists to bear witness to Jesus. That is why a message that claims to come from God but removes Christ from the center does not pass the test. True prophecy never exalts the prophet: it always points to Jesus. Comment on “Testimony.”",
+      "texto_pt": "No Apocalipse 19, João cai aos pés de um anjo para adorá-lo. O anjo o impede: \"Não faças isso! Sou teu companheiro de serviço e dos teus irmãos que têm o testemunho de Jesus; adora a Deus\". E acrescenta: o testemunho de Jesus é o espírito da profecia. Ou seja, o dom profético existe para dar testemunho de Jesus. Por isso, uma mensagem que diz vir de Deus, mas que remove Cristo do centro, não passa no teste. A verdadeira profecia nunca exalta o profeta: ela sempre aponta para Jesus. Comente \"Testemunho\".",
+      "texto_ar": "في سفر الرؤيا التاسع عشر، يسجد يوحنا عند قدمي ملاك ليعبده. فيمنعه الملاك: لا تفعل، فأنا عبد مثلك ومثل إخوتك الذين لديهم شهادة يسوع؛ اسجد لله. ويضيف: شهادة يسوع هي روح النبوة. بمعنى آخر، توجد الموهبة النبوية من أجل الشهادة ليسوع. لهذا السبب، فإن الرسالة التي تدعي أنها تأتي من الله ولكنها تبعد المسيح عن المركز لا تجتاز الاختبار. النبوءة الحقيقية لا تمجد النبي أبدًا: بل تشير دائمًا إلى يسوع. علق على \"الشهادة\".",
+      "texto_zh": "在《启示录》第十九章中，约翰俯伏在天使脚前要拜他。天使制止了他：不要这样作，我与你和你那些为耶稣作见证的弟兄同是仆人；你要敬拜神。他还补充说：对耶稣的见证就是预言的灵。也就是说，先知恩赐的存在是为了为耶稣作见证。因此，一个声称来自上帝但将基督置于次要地位的信息是经不起考验的。 真正的预言绝不会抬高先知，而是始终指向耶稣。请评论“见证”。",
+      "texto_ko": "요한묵시록 19장에서 요한은 천사를 경배하기 위해 그의 발 앞에 엎드립니다. 천사가 그를 말립니다. 그만두시오. 나는 그대와 예수님의 증언을 가진 그대의 형제들과 같은 종이오. 하나님께 경배하시오. 그리고 천사는 이렇게 덧붙입니다. 예수님에 대한 증언은 예언의 영입니다. 즉, 예언의 은사는 예수님을 증거하기 위해 존재합니다. 그러므로 하나님으로부터 온다고 하면서 그리스도를 중심에서 배제하는 메시지는 시험을 통과하지 못합니다. 참된 예언은 결코 예언자를 높이지 않습니다. 항상 예수님을 가리킵니다. \"증언\"에 대해 논평해 주십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
