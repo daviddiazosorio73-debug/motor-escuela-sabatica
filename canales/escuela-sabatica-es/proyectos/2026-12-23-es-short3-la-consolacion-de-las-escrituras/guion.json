@@ -49,7 +49,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-24T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Why did God have the past written down? It has to do with you 📖 #shorts",
+        "description": "Romans 15:4 teaches that what was written in the Bible was for our instruction, so that through the endurance and encouragement of the Scriptures we might have hope. Romans 15:4 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Por que Deus deixou o passado escrito? Tem a ver com você 📖 #shorts",
+        "description": "Romanos 15:4 ensina que o que está escrito na Bíblia foi para nossa instrução, para que, pela paciência e consolação das Escrituras, tenhamos esperança. Romanos 15:4 Inscreva-se para ver mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "لماذا دوّن الله الماضي؟ الأمر يتعلق بك 📖 #shorts",
+        "description": "تعلّمنا رسالة رومية 15: 4 أن ما كُتب في الكتاب المقدس كان من أجل تعليمنا، حتى يكون لدينا رجاء من خلال الصبر والعزاء اللذين يوفرهما الكتاب المقدس. رومية 15: 4 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "为什么上帝将过去记录下来？这与您有关 📖 #shorts",
+        "description": "罗马书 15:4 告诉我们，圣经中记载的一切都是为了教导我们，使我们因圣经所赐的忍耐和安慰而有盼望。罗马书 15:4 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "하나님께서는 왜 과거를 기록하게 하셨을까요? 그것은 여러분과 관련이 있습니다 📖 #shorts",
+        "description": "로마서 15장 4절은 성경에 기록된 것은 우리를 가르치기 위한 것이며, 성경의 인내와 위로를 통해 우리가 소망을 가질 수 있도록 하기 위한 것이라고 가르칩니다. 로마서 15:4 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성으로 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -60,7 +82,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "old letters and pen on desk"
-      }
+      },
+      "texto_en": "Paul explains why God had everything from the past written down. And it has to do with you.",
+      "texto_pt": "Paulo explica por que Deus deixou tudo do passado escrito. E isso tem a ver com você.",
+      "texto_ar": "يشرح بولس لماذا دون الله كل شيء عن الماضي. وهذا يتعلق بك.",
+      "texto_zh": "保罗解释了上帝为何将过去的一切都记录下来。这与你有关。",
+      "texto_ko": "바울은 하나님께서 과거의 모든 것을 기록하신 이유를 설명합니다. 그리고 그것은 여러분과 관련이 있습니다."
     },
     {
       "id": "mensaje",
@@ -70,7 +97,19 @@
       "emocion": "agil",
       "visual": {
         "query": "bedside lamp and open book night"
-      }
+      },
+      "texto_en": "Romans 15:4. Paul says that everything that was written in the past was written to teach us, so that through the endurance taught in the Scriptures and the encouragement they provide we might have hope. The stories, the promises, and the fulfilled prophecies are not old records. They are evidence that God fulfills His promises. And whoever sees that God fulfilled His promises yesterday can patiently wait for what He has promised for tomorrow. Tonight, before going to sleep, read a promise and rest in it. Comment on “Comfort.”",
+      "texto_pt": "Romanos 15:4. Paulo diz que tudo o que foi escrito anteriormente foi escrito para nosso ensino, para que, pela paciência e consolação das Escrituras, tenhamos esperança. As histórias, as promessas e as profecias cumpridas não são arquivos antigos. São evidências de que Deus cumpre. E quem vê que Deus cumpriu ontem pode esperar com paciência o que Ele prometeu para amanhã. Esta noite, antes de dormir, leia uma promessa e descanse nela. Comente \"Consolo\".",
+      "texto_ar": "رومية خمسة عشر، أربعة. يقول بولس إن كل ما كُتب من قبل، كُتب لتعليمنا، لكي يكون لدينا رجاء من خلال الصبر والعزاء من الكتاب المقدس. القصص والوعود والنبوءات التي تحققت ليست مجرد سجلات قديمة. إنها دليل على أن الله يفي بوعوده. ومن يرى أن الله وفى بوعده بالأمس، يمكنه أن ينتظر بصبر ما وعد به للغد. الليلة، قبل النوم، اقرأ وعدًا واسترح فيه. علق على \"التعزية\".",
+      "texto_zh": "罗马书第十五章第四节。保罗说，所有先前写下的经文都是为教导我们而写的，使我们因圣经所赐的忍耐和安慰可以得着盼望。那些故事、应许和已应验的预言并不是陈年旧事。它们是上帝信守诺言的证据。凡看到神昨天所成就的，都可以耐心等待祂对明天的应许。 今晚，在入睡前，请阅读一句应许，并从中得到安息。请评论“安慰”。",
+      "texto_ko": "로마서 15장 4절입니다. 바울은 이전에 기록된 모든 것이 우리를 가르치기 위해 기록되었다고 말합니다. 성경의 인내와 위로를 통해 우리가 소망을 가질 수 있도록 말입니다. 성취된 이야기, 약속, 예언은 오래된 기록이 아닙니다. 그것들은 하나님께서 약속을 지키신다는 증거입니다. 그리고 어제 하나님께서 약속을 이루신 것을 본 사람은 내일을 위해 약속하신 것을 인내하며 기다릴 수 있습니다. 오늘 밤 잠들기 전에 약속 하나를 읽고 그 약속에 의지하며 쉬십시오. '위로'에 대해 이야기해 보세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
