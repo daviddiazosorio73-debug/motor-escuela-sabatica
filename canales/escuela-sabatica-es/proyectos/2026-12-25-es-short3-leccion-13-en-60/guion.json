@@ -49,7 +49,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2026-12-26T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Lesson 13 in 60 seconds: Blessings of the prophetic word ⏱️ #shorts",
+        "description": "Summary of Sabbath School lesson 13 (fourth quarter of 2026), \"Blessings of the Prophetic Word\": Prophecy exalts Christ, confirms the Bible, discerns truth, and comforts and unites the church. 2 Timothy 3:16–17; Luke 24:27; Isaiah 46:9–10; Acts 17:11; John 14:3; Ephesians 4:13; Jonah 3:1 Subscribe for more 1-Minute Sabbath School. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Lição 13 em 60 segundos: Bênçãos da palavra profética ⏱️ #shorts",
+        "description": "Resumo da lição 13 da Escola Sabatina (quarto trimestre de 2026), \"As bênçãos da palavra profética\": a profecia exalta a Cristo, confirma a Bíblia, discerne a verdade, consola e une a igreja. 2 Timóteo 3:16-17; Lucas 24:27; Isaías 46:9-10; Atos 17:11; João 14:3; Efésios 4:13; Jonas 3:1 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "الدرس 13 في 60 ثانية: بركات الكلمة النبوية ⏱️ #shorts",
+        "description": "ملخص الدرس 13 من مدرسة السبت (الربع الأخير من عام 2026)، \"بركات الكلمة النبوية\": النبوة تمجد المسيح، وتؤكد صحة الكتاب المقدس، وتميز الحق، وتعزي الكنيسة وتوحدها. 2 تيموثاوس 3: 16-17؛ لوقا 24: 27؛ إشعياء 46: 9-10؛ أعمال الرسل 17: 11؛ يوحنا 14: 3؛ أفسس 4: 13؛ يونان 3: 1 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "60 秒学完第 13 课：先知话语的祝福 ⏱️ #shorts",
+        "description": "安息日学第 13 课（2026 年第四季度）“先知话语的祝福”摘要：预言尊崇基督，证实圣经，辨明真理，安慰并团结教会。提摩太后书 3:16-17；路加福音 24:27；以赛亚书 46:9-10；使徒行传 17:11；约翰福音 14:3；以弗所书 4:13；约拿书 3:1 订阅以获取更多 1 分钟安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "60초 레슨 13: 예언의 말씀이 주는 축복 ⏱️ #shorts",
+        "description": "안식일학교 13과(2026년 4분기) 요약, \"예언의 말씀이 주는 축복\": 예언은 그리스도를 높이고, 성경을 확증하며, 진리를 분별하고, 교회를 위로하고 하나로 묶어 줍니다. 디모데후서 3:16-17; 누가복음 24:27; 이사야 46:9-10; 사도행전 17:11; 요한복음 14:3; 에베소서 4:13; 요나 3:1 1분 안식일학교를 더 보려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -60,7 +82,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "open bible with sunlight"
-      }
+      },
+      "texto_en": "Sabbath School Lesson Thirteen, in sixty seconds.",
+      "texto_pt": "Lição treze da Escola Sabatina, em sessenta segundos.",
+      "texto_ar": "الدرس الثالث عشر من مدرسة السبت، في ستين ثانية.",
+      "texto_zh": "安息日学第十三课，60 秒速览。",
+      "texto_ko": "안식일학교 13과, 60초에 요약."
     },
     {
       "id": "mensaje",
@@ -70,7 +97,19 @@
       "emocion": "agil",
       "visual": {
         "query": "sunset over calm sea"
-      }
+      },
+      "texto_en": "Title: Blessings of the prophetic word. Sunday: Prophecy exalts Christ; all Scripture speaks of him. Monday: Prophecy confirms the Bible; God announces the end from the beginning. Tuesday: It is a truth detector; like the Bereans, everything is compared with the Word. Wednesday: It brings comfort; Jesus promised to return. Thursday: It unites the church in Christ. Friday: If you failed, try again. And the verse to memorize, 2 Timothy 3: All Scripture is inspired by God and profitable for teaching. Which day helped you the most? Share your thoughts.",
+      "texto_pt": "Título: Bênçãos da palavra profética. Domingo: a profecia exalta a Cristo; todas as Escrituras falam Dele. Segunda-feira: a profecia confirma a Bíblia; Deus anuncia o fim desde o princípio. Terça-feira: é um detector da verdade; como os bereanos, tudo é comparado com a Palavra. Quarta-feira: ela consola; Jesus prometeu voltar. Quinta-feira: une a Igreja em Cristo. Sexta-feira: se você falhou, tente novamente. E o versículo para memorizar, Segunda Carta a Timóteo, capítulo 3: Toda a Escritura é inspirada por Deus e útil para ensinar. Qual dia te ajudou mais? Comente.",
+      "texto_ar": "العنوان: بركات الكلمة النبوية. الأحد: النبوة تمجد المسيح؛ كل الكتب المقدسة تتحدث عنه. الاثنين: النبوءة تؤكد صحة الكتاب المقدس؛ الله يعلن النهاية منذ البداية. الثلاثاء: إنها كاشف للحق؛ مثل أهل بيرية، كل شيء يُقارن بالكلمة. الأربعاء: تعطي العزاء؛ وعد يسوع بالعودة. الخميس: توحّد الكنيسة في المسيح. الجمعة: إذا فشلت، فحاول مرة أخرى. والآية التي يجب حفظها، رسالة تيموثاوس الثانية الإصحاح الثالث: كل الكتاب هو موحى به من الله، وهو نافع للتعليم. ما هو اليوم الذي ساعدك أكثر؟ شاركنا رأيك.",
+      "texto_zh": "标题：先知话语的祝福。星期日：预言尊崇基督；所有经文都提到祂。星期一：预言证实了圣经；神从一开始就宣告了结局。星期二：预言是真理的探测器；像庇哩亚人一样，一切都与圣言相比较。星期三：带来安慰；耶稣应许祂会再来。星期四：使教会合一于基督。星期五：如果失败了，请再试一次。 要背诵的经文是提摩太后书第三章：圣经都是神所默示的，于教训人、督责人、使人归正、教导人学义都是有益的。哪一天对你帮助最大？请谈谈你的看法。",
+      "texto_ko": "제목: 예언의 말씀이 주는 축복. 일요일: 예언은 그리스도를 높입니다. 모든 성경은 그분에 대해 말합니다. 월요일: 예언은 성경을 확증합니다. 하나님께서는 처음부터 끝을 예고하십니다. 화요일: 예언은 진실 탐지기입니다. 베뢰아 사람들처럼 모든 것을 말씀과 비교합니다. 수요일: 예언은 위로합니다. 예수님께서는 다시 오시겠다고 약속하셨습니다. 목요일: 예언은 교회를 그리스도 안에서 하나로 묶습니다. 금요일: 실패했다면 다시 시도하십시오. 그리고 암기할 성경 구절은 디모데후서 3장입니다. 모든 성경은 하나님의 영감으로 된 것으로 가르치기에 유익합니다. 어떤 날이 가장 도움이 되었나요? 의견을 나눠주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
