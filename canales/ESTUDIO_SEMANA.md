@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-23 06:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-23 07:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: No desprecies las profecías… pero haz esto primero ✅ #shorts](https://youtube.com/shorts/o-Ded_grDCA)
+**Escuchar:** [Short: La profecía que Jesús dio para calmar un corazón angustiado ](https://youtube.com/shorts/JApYCKgD1YQ)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Não despreze as profecias… mas faça isto antes ✅ #shorts](https://youtube.com/shorts/RRJk_4vm2qc)
+**Escuchar:** [Short: A profecia que Jesus deu para acalmar um coração aflito ❤️ #](https://youtube.com/shorts/xC7oaW83wMk)
 
