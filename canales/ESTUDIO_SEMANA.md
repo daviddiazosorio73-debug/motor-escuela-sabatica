@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-24 06:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-24 07:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: ¿Por qué Dios dejó escrito el pasado? Tiene que ver contigo ](https://youtube.com/shorts/L2SzcKI8AnA)
+**Escuchar:** [Short: ¿Para qué dio Dios profetas a la iglesia? Efesios 4 responde](https://youtube.com/shorts/PX9QRXm3aBs)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Por que Deus deixou o passado por escrito? Tem a ver com voc](https://youtube.com/shorts/1svko0m4qNQ)
+**Escuchar:** [Short: Para que Deus deu profetas à igreja? Efésios 4 responde 🤝 #s](https://youtube.com/shorts/wfRZMR39rZ8)
 
