@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-24 12:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-24 13:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: ¿Para qué dio Dios profetas a la iglesia? Efesios 4 responde](https://youtube.com/shorts/PX9QRXm3aBs)
+**Escuchar:** [Short: La oración de Jesús por ti que todavía espera respuesta 🙏 #s](https://youtube.com/shorts/OQBQ_zV91Nk)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Para que Deus deu profetas à igreja? Efésios 4 responde 🤝 #s](https://youtube.com/shorts/wfRZMR39rZ8)
+**Escuchar:** [Short: A oração de Jesus por você que ainda espera resposta 🙏 #shor](https://youtube.com/shorts/mooCrWvjBiY)
 
