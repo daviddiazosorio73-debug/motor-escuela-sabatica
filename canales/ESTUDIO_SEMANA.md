@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-24 20:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-24 21:19 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: La oración de Jesús por ti que todavía espera respuesta 🙏 #s](https://youtube.com/shorts/OQBQ_zV91Nk)
+**Escuchar:** [Short: Diferentes orígenes, una sola voz: la oración de Pablo por l](https://youtube.com/shorts/zz5K9HJSO-k)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: A oração de Jesus por você que ainda espera resposta 🙏 #shor](https://youtube.com/shorts/mooCrWvjBiY)
+**Escuchar:** [Short: Origens diferentes, uma só voz: a oração de Paulo pela igrej](https://youtube.com/shorts/FzjdYARiDeQ)
 
