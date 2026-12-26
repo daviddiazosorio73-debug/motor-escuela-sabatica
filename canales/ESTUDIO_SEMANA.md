@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2026-12-25 19:19 (Lima)
+# Rutina semanal en YouTube Studio — 2026-12-25 20:31 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Abandonó a Pablo en pleno viaje… años después Pablo pidió ve](https://youtube.com/shorts/NG_y3rGoBMA)
+**Escuchar:** [Short: Lección 13 en 60 segundos: bendiciones de la palabra proféti](https://youtube.com/shorts/0_bcBqj3Xlo)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Abandonou Paulo no meio da viagem… anos depois Paulo pediu p](https://youtube.com/shorts/3NcO2XDlJ1g)
+**Escuchar:** [Short: Lição 13 em 60 segundos: bênçãos da palavra profética ⏱️ #sh](https://youtube.com/shorts/1DSBiEuTkls)
 
