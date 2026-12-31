@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-02T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "For the year to come: a light in a dark place 🔦 #shorts",
+        "description": "In 2 Peter 1:19, the prophetic word is \"more sure,\" like \"a lamp shining in a dark place\": a guide for the future until the day dawns. 2 Peter 1:19–21 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "Para o ano que começa: uma luz em um lugar escuro 🔦 #shorts",
+        "description": "Em 2 Pedro 1:19, a palavra profética é \"mais segura\", como \"uma lâmpada que brilha em lugar escuro\": um guia para o futuro até que o dia se esclareça. 2 Pedro 1:19-21 Inscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "للسنة التي تبدأ: بصيص أمل في مكان مظلم 🔦 #shorts",
+        "description": "في رسالة بطرس الثانية 1: 19، الكلمة النبوية \"أوثق\"، مثل \"سِراجٍ مُنِيرٍ فِي مَوْضِعٍ مُظْلِمٍ\": دليل للمستقبل حتى يشرق النهار. 2 بطرس 1: 19-21 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "在新的一年里：黑暗中的一盏明灯 🔦 #shorts",
+        "description": "在彼得后书 1:19 中，先知的话“更加确定”，就像“在黑暗之处照耀的灯”：在天亮之前，它是指引未来的灯塔。彼得后书 1:19-21 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "다가오는 새해를 맞아: 어둠 속의 빛 🔦 #shorts",
+        "description": "베드로후서 1장 19절에서 예언의 말씀은 \"어두운 데에서 비추는 등불\"처럼 \"더욱 굳게\" 됩니다. 이는 날이 밝아올 때까지 미래를 위한 인도입니다. 베드로후서 1:19-21 1분 안식교 학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "torch flame in dark cave"
-      }
+      },
+      "texto_en": "The year has begun. No one knows what it will bring. But God left a light.",
+      "texto_pt": "O ano começou. Ninguém sabe o que ele reserva. Mas Deus deixou uma luz.",
+      "texto_ar": "بدأ العام. لا أحد يعرف ما الذي يحمله. لكن الله ترك نورًا.",
+      "texto_zh": "新的一年开始了。没有人知道它会带来什么。但上帝留下了一盏明灯。",
+      "texto_ko": "새해가 시작되었습니다. 어떤 일이 일어날지 아무도 모릅니다. 하지만 하나님께서는 빛을 남기셨습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "path through forest at dawn light"
-      }
+      },
+      "texto_en": "Peter wrote in his second letter, chapter 1, verse 19: We also have the prophetic word confirmed more abundantly, to which you do well to heed as to a light that shines in a dark place, until the day dawns and the morning star rises in your hearts. We don't know every detail of the future, but we have a sure word. Today's topic: to study and meditate. Prophecy is not for those curious about dates; it is a torch to take the next step in faith. Comment on \"Light.\" and share this Short with someone who's starting the year with fear.",
+      "texto_pt": "Pedro escreveu em sua segunda carta, capítulo 1, versículo 19: Temos também a palavra profética mais segura, à qual fazeis bem em estar atentos, como a uma lâmpada que brilha em lugar escuro, até que o dia clareie. Não conhecemos todos os detalhes do futuro, mas temos uma palavra segura. O tema de hoje: para estudar e meditar. A profecia não é para curiosos sobre datas; é uma tocha para dar o próximo passo com fé. Comente \"Luz\" e compartilhe este Short com alguém que está começando o ano com medo.",
+      "texto_ar": "كتب بطرس في رسالته الثانية، الإصحاح 1، الآية 19: \"ولنا الكلمة النبوية أَوْثَقَ، التي إِنْ انْتَبَهْتُمْ إِلَيْهَا كَإِلَى سِرَاجٍ مُنِيرٍ فِي مَوْضِعٍ مُظْلِمٍ، إِلَى أَنْ يَنْفَجِرَ الْفَجْرُ وَيَطْلُعَ كَوْكَبُ الصُّبْحِ فِي قُلُوبِكُمْ\". نحن لا نعرف كل تفاصيل المستقبل، لكن لدينا كلمة مؤكدة. موضوع اليوم: للدراسة والتأمل. النبوءة ليست لأولئك الفضوليين بشأن التواريخ؛ إنها شعلة لاتخاذ الخطوة التالية بإيمان. علّق على \"النور\" وشارك هذا الفيديو القصير مع شخص يبدأ العام بخوف.",
+      "texto_zh": "彼得在他的第二封信第1章第19节中写道：我们并有先知更确的预言，如同灯照在暗处。你们在这预言上留意，直等到天将亮，晨星在你们心里出现，便为甚好。我们不知道未来的每一个细节，但我们有一句可靠的话。今天的主题：学习和默想。预言不是为了满足对日期的好奇心；它是一盏明灯，指引我们怀着信心迈出下一步。请评论“光明”。 并与那些以恐惧开始新的一年的人分享这段短视频。",
+      "texto_ko": "베드로는 자신의 두 번째 서신 1장 19절에서 이렇게 썼습니다. \"우리가 더욱 굳게 되는 예언의 말씀이 있으니 너희가 밤중(밤중: 헬라어로는 '메소뉘크티온', 즉 자정)에 어두운 데 비치는 등불같이 그 말씀을 주의함이 좋으니 곧 새벽이 되어 샛별이 너희 마음 속에 비칠 때까지 하리라.\" 우리는 미래의 모든 세부 사항을 알지는 못하지만 확실한 말씀을 가지고 있습니다. 오늘의 주제: 공부하고 묵상하기. 예언은 날짜에 호기심을 갖는 사람들을 위한 것이 아닙니다. 예언은 믿음으로 다음 단계를 밟기 위한 등불입니다. \"빛\"에 대해 의견을 남겨 주세요. 그리고 두려움으로 새해를 시작하는 사람과 이 쇼츠를 공유하세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
