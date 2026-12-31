@@ -48,7 +48,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-03T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The stone that topples all empires: what does it mean? 🪨 #shorts",
+        "description": "In Daniel 2, a stone cut without human hands strikes the statue and fills the whole earth; Daniel 2:44 explains it as the kingdom that the God of heaven will set up and that will never be destroyed. Daniel 2:34-35, 44 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "الحجر الذي يسقط جميع الإمبراطوريات: ماذا يعني ذلك؟ 🪨 #shorts",
+        "description": "في سفر دانيال 2، تصطدم حجرًا منفصلًا دون مساعدة الأيادي بالتمثال ويملأ الأرض كلها؛ ويوضح سفر دانيال 2: 44 أنه المملكة التي سيقيمها إله السماء والتي لن تُهدم أبدًا. دانيال 2: 34-35، 44 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "推翻所有帝国的石头：它意味着什么？🪨 #shorts",
+        "description": "在《但以理书》第2章中，一块非人手凿成的石头击中那像，并充满全地；《但以理书》2:44解释了这块石头代表天上的神所要建立的国，这个国永不败坏。但以理书 2:34-35、44 订阅，1 分钟内了解更多安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "모든 제국을 무너뜨리는 돌: 이것은 무엇을 의미합니까? 🪨 #shorts",
+        "description": "다니엘 2장에서는 손으로 깎지 않은 돌이 우상을 쳐서 온 땅을 가득 채웁니다. 다니엘 2장 44절은 이를 하늘의 하나님께서 세우실 왕국으로, 결코 멸망하지 않을 것이라고 설명합니다. 다니엘 2:34-35, 44 1분 안식일학교 더 보시려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +77,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "stone rolling down mountain dust"
-      }
+      },
+      "texto_en": "A small stone toppled the most powerful statue in the dream. What does it represent?",
+      "texto_ar": "حجر صغير أسقط أقوى تمثال في الحلم. ما الذي يرمز إليه؟",
+      "texto_zh": "一块小石头推倒了梦中那尊最强大的雕像。它代表着什么？",
+      "texto_ko": "작은 돌이 꿈에서 가장 강력한 동상을 쓰러뜨렸습니다. 그것은 무엇을 상징하나요?"
     },
     {
       "id": "mensaje",
@@ -69,7 +91,17 @@
       "emocion": "agil",
       "visual": {
         "query": "mountain filling the earth golden light"
-      }
+      },
+      "texto_en": "In the dream of Daniel 2, a stone breaks loose without human hands cutting it, strikes the feet of the statue, and everything turns to dust. Then the stone grows and fills the whole earth. Daniel explains in verse 44: In the days of those kings, the God of heaven will set up a kingdom that will never be destroyed. No empire builds it, no army overthrows it. It comes from God. And Daniel 7 confirms the same ending: the kingdom is given to the people of the saints. Lesson 2 begins today. Are you already in this realm? Comment «Stone».",
+      "texto_ar": "في حلم دانيال 2، ينفصل حجر دون أن تنحته يد بشرية، ويصطدم بأقدام التمثال ويتحول كل شيء إلى غبار. ثم ينمو الحجر ويملأ الأرض كلها. يشرح دانيال في الآية 44: في أيام هؤلاء الملوك، سيقيم إله السماء مملكة لن تُهدم أبدًا. لا توجد إمبراطورية تبنيه، ولا جيش يهدمه. إنه من الله. ويؤكد سفر دانيال 7 نفس النهاية: تُعطى المملكة لشعب القديسين. يبدأ الدرس الثاني اليوم. هل أنت بالفعل في هذا العالم؟ اكتب في التعليقات كلمة \"حجر\".",
+      "texto_zh": "在但以理书第2章的梦中，一块石头在没有人手凿的情况下脱落，砸在像的脚上，一切都化为尘埃。然后，这块石头变大，充满全地。但以理在第44节中解释道：在这些君王在世的日子，天上的神必另立一个永不败坏的国。没有哪个帝国能建立它，没有哪支军队能推翻它。它来自上帝。而《但以理书》第7章也证实了同样的结局：国度赐给了圣民。第2课从今天开始。 您是否已经进入了这个领域？请评论“石头”。",
+      "texto_ko": "다니엘 2장의 꿈에서, 사람의 손이 아닌 돌이 떨어져 나와 우상의 발을 치니 모든 것이 가루가 됩니다. 그런 다음 돌이 자라서 온 땅을 뒤덮습니다. 다니엘은 44절에서 이렇게 설명합니다. 이 왕들의 시대에 하늘의 하나님께서 영원히 무너지지 않을 나라를 세우실 것입니다. 어떤 제국도 그것을 세우지 못하고, 어떤 군대도 그것을 무너뜨리지 못합니다. 그것은 하나님으로부터 옵니다. 그리고 다니엘 7장은 같은 결말을 확인합니다. 즉, 왕국이 성도들에게 주어집니다. 오늘 2과를 시작합니다. 이미 이 영역에 계신가요? '돌'이라고 댓글을 달아 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
