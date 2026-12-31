@@ -44,7 +44,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-01T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The only book that promises a blessing to those who read it 📖 #shorts",
+        "description": "Revelation 1:3 promises blessedness to those who read, hear, and keep the words of the prophecy: the study of prophecy seeks a transformed life. Revelation 1:3 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "الكتاب الوحيد الذي يعد بالبركة لمن يقرأه 📖 #shorts",
+        "description": "يعد سفر الرؤيا 1: 3 بالطوبى لمن يقرأ ويسمع ويحفظ كلمات النبوة: يسعى الدرس النبوي إلى حياة متحوّلة. رؤيا يوحنا 1: 3 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "唯一一本承诺为阅读者带来祝福的书籍 📖 #shorts",
+        "description": "启示录 1:3 应许，凡读这书上预言的，并听从其中所记的和遵守的人，有福了：对预言的研究旨在使生活得到转变。启示录 1:3 订阅，1 分钟内了解更多安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "읽는 사람에게 축복을 약속하는 유일한 책 📖 #shorts",
+        "description": "요한계시록 1장 3절은 예언의 말씀을 읽고 듣고 지키는 자에게 복이 있으리라고 약속합니다. 예언 연구는 변화된 삶을 추구합니다. 요한계시록 1:3 1분 안식일학교를 더 보려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -55,7 +73,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "new year sunrise over sea"
-      }
+      },
+      "texto_en": "There is a book in the Bible that promises blessings simply for being read.",
+      "texto_ar": "هناك سفر من أسفار الكتاب المقدس يعد بالبركة لمجرد قراءته.",
+      "texto_zh": "有一本圣经书卷，仅凭阅读即可获得祝福。",
+      "texto_ko": "읽기만 해도 축복을 약속하는 성경의 책이 있습니다."
     },
     {
       "id": "mensaje",
@@ -65,7 +87,17 @@
       "emocion": "agil",
       "visual": {
         "query": "hands holding open bible morning"
-      }
+      },
+      "texto_en": "It is the Book of Revelation. In chapter 1, verse 3, it says: Blessed are those who read and those who hear the words of the prophecy, and keep the things which are written in it; for the time is at hand. Three verbs: read, hear, and keep. Curiosity is not enough; the blessing comes when the prophecy changes the way we live. Today's lesson theme is: to study and meditate. First day of the year: how about starting by reading Revelation with an open heart? Comment “I read.”",
+      "texto_ar": "إنه سفر الرؤيا. في الإصحاح 1، الآية 3، يقول: طوبى للذين يقرؤون وللذين يسمعون أقوال النبوة ويحفظون ما هو مكتوب فيها، لأن الوقت قريب. ثلاثة أفعال: قراءة وسماع وحفظ. الفضول وحده لا يكفي؛ تأتي البركة عندما تغير النبوءة طريقة حياتنا. موضوع الدرس اليوم هو: الدراسة والتأمل. اليوم الأول من العام: ما رأيك في أن تبدأ بقراءة سفر الرؤيا بقلب منفتح؟ علّق بكلمة \"أقرأ\".",
+      "texto_zh": "这是《启示录》。在第1章第3节中，它说：念这书上预言的，和听见又遵守其中所记载的，都是有福的；因为日期近了。三个动词：读、听和遵守。好奇心还不够；当预言改变我们的生活方式时，祝福才会降临。今天课程的主题是：学习和默想。新年的第一天：何不带着一颗敞开的心开始阅读《启示录》呢？ 请评论“我已阅读”。",
+      "texto_ko": "요한계시록입니다. 1장 3절에 이렇게 말씀하십니다. 이 예언의 말씀을 읽는 자와 듣는 자와 그 안에 기록된 것을 지키는 자는 복이 있나니 때가 가까움이라. 세 가지 동사: 읽고, 듣고, 지키다. 호기심만으로는 충분하지 않습니다. 예언이 우리의 삶의 방식을 변화시킬 때 축복이 임합니다. 오늘 공과의 주제는 '공부하고 묵상하기'입니다. 새해 첫날입니다. 기꺼운 마음으로 요한계시록을 읽으며 시작하는 것은 어떨까요? '읽겠습니다'라고 댓글을 다세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
