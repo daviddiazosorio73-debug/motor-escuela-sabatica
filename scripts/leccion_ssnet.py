@@ -53,34 +53,55 @@ def traducir(txt, lang="es"):
     return GoogleTranslator(source="en", target=lang).translate(txt).strip()
 
 
+def trimestre_de(f):
+    """Trimestre al que pertenece la lección de la fecha f (la lección 1 empieza el último sábado del trimestre
+    anterior, así que cuenta el viernes en que termina esa semana de lección)."""
+    d = date.fromisoformat(f)
+    viernes = d + timedelta(days=(4 - d.weekday()) % 7)
+    return viernes.year, (viernes.month - 1) // 3 + 1
+
+
+def urls(anio, q, n):
+    base = f"https://ssnet.org/lessons/{str(anio)[2:]}{'abcd'[q - 1]}/"
+    pre = f"{str(anio)[2:]}{'abcd'[q - 1]}"
+    return [f"{base}{pre}less{n:02d}.html", f"{base}less{n:02d}.html"]  # 2027: 27a/27aless02.html; antes: lessNN.html
+
+
 def main():
     hoy = date.today()
-    trimestre = f"{hoy.year}T{(hoy.month - 1) // 3 + 1}"
-    p = ROOT / "investigacion" / f"leccion_{trimestre}.json"
-    if not p.exists():
-        print("sin índice", p.name)
+    # Todos los índices: una lección 1 que empieza en diciembre vive en el índice del trimestre anterior.
+    indices = {p: json.loads(p.read_text()) for p in sorted((ROOT / "investigacion").glob("leccion_*.json"))}
+    if not indices:
+        print("sin índice")
         return
-    idx = json.loads(p.read_text())
-    faltan = sorted(f for f, v in idx["fechas"].items()
+    faltan = sorted((p, f) for p, idx in indices.items() for f, v in idx["fechas"].items()
                     if not v.get("dia") and str(hoy) <= f <= str(hoy + timedelta(days=10)))
     if not faltan:
         print("OK: no faltan temas en los próximos 10 días")
         return
-    lecciones = sorted({idx["fechas"][f]["leccion"] for f in faltan})
-    letra = "abcd"[int(trimestre[-1]) - 1]
-    cambios = 0
-    for n in lecciones:
-        url = f"https://ssnet.org/lessons/{str(hoy.year)[2:]}{letra}/less{n:02d}.html"
-        try:
-            dias = parsear(bajar(url), hoy.year)
-        except Exception as ex:
-            print("no se pudo leer", url, str(ex)[:100])
+    grupos = {}
+    for p, f in faltan:
+        n = indices[p]["fechas"][f]["leccion"]
+        grupos.setdefault((trimestre_de(f), n), []).append((p, f))
+    cambios = set()
+    for ((anio, q), n), items in sorted(grupos.items()):
+        dias, url = None, None
+        for u in urls(anio, q, n):
+            try:
+                dias = parsear(bajar(u), anio)
+            except Exception as ex:
+                print("no se pudo leer", u, str(ex)[:100])
+                continue
+            if dias:
+                url = u
+                break
+        if not dias:
             continue
-        print(f"lección {n}: {len(dias)} días en {url}")
-        for f, en in sorted(dias.items()):
-            print(f"  {f}: {en}")
-            v = idx["fechas"].get(f)
-            if not v or v.get("dia") or v.get("leccion") != n or "--probar" in sys.argv:
+        print(f"lección {n} ({anio}T{q}): {len(dias)} días en {url}")
+        for p, f in items:
+            en = dias.get(f)
+            v = indices[p]["fechas"][f]
+            if not en or v.get("dia") or "--probar" in sys.argv:
                 continue
             try:
                 es = traducir(en)
@@ -88,13 +109,14 @@ def main():
                 print("  traducción falló:", str(ex)[:80])
                 continue
             v.update(dia=es, dia_en=en, fuente_dia=f"{url} (título oficial en inglés, traducido)")
-            cambios += 1
+            if url not in indices[p].setdefault("fuentes", []):
+                indices[p]["fuentes"].append(url)
+            cambios.add(p)
             print(f"+ {f} · {es}")
-        if url not in idx.get("fuentes", []):
-            idx.setdefault("fuentes", []).append(url)
-    if cambios and "--probar" not in sys.argv:
-        p.write_text(json.dumps(idx, ensure_ascii=False, indent=1))
-    print(f"OK {p.name}: {cambios} días completados desde ssnet.org")
+    if "--probar" not in sys.argv:
+        for p in cambios:
+            p.write_text(json.dumps(indices[p], ensure_ascii=False, indent=1))
+    print(f"OK: {len(cambios)} índice(s) actualizados desde ssnet.org")
 
 
 if __name__ == "__main__":

@@ -88,8 +88,14 @@ def main():
     idx = json.loads(p.read_text()) if p.exists() else {"trimestre": trimestre, "fuentes": [], "fechas": {}}
     if url not in idx["fuentes"]:
         idx["fuentes"].append(url)
+    otros = {}
+    for q in sorted((ROOT / "investigacion").glob("leccion_*.json")):
+        if q != p:
+            otros.update(json.loads(q.read_text()).get("fechas", {}))
     cambios = 0
     for f, (dia_sem, tema) in sorted(dias.items()):
+        if (otros.get(f) or {}).get("dia") and otros[f].get("leccion") == num:
+            continue  # ya verificado en otro índice: no se duplica ni se pisa
         if dia_sem == "Sábado":
             tema = f"{tema} (versículo para memorizar)"
         actual = idx["fechas"].get(f) or {}
