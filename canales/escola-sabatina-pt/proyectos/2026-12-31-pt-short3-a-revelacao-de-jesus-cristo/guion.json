@@ -44,7 +44,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-01T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The first words of Revelation change everything ✨ #shorts",
+        "description": "Revelation 1:1 opens with “The Revelation of Jesus Christ”: the book deals primarily with Christ, seen as the Lamb (5:6), the King of kings (19:16), and the One who is coming soon (22:20). Revelation 1:1; 5:6; 19:16; 22:20 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "الكلمات الأولى من سفر الرؤيا تغير كل شيء ✨ #shorts",
+        "description": "يبدأ سفر الرؤيا 1: 1 بعبارة \"إعلان يسوع المسيح\": يتناول الكتاب أولاً وقبل كل شيء المسيح، الذي يُنظر إليه على أنه الحمل (5: 6)، وملك الملوك (19: 16)، والآتي بلا تأخير (22: 20). سفر الرؤيا 1: 1؛ 5: 6؛ 19: 16؛ 22: 20 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "《启示录》的开篇之语改变了一切 ✨ #shorts",
+        "description": "启示录 1:1 以“耶稣基督的启示”开篇：这本书首先论述的是基督，祂被视为羔羊（5:6）、万王之王（19:16）和速速来临者（22:20）。启示录 1:1；5:6；19:16；22:20 订阅，1 分钟内获取更多安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "요한계시록의 첫 말씀이 모든 것을 바꿉니다 ✨ #shorts",
+        "description": "요한계시록 1:1은 \"예수 그리스도의 계시\"로 시작합니다. 이 책은 무엇보다도 어린 양(5:6), 만왕의 왕(19:16), 지체하지 않고 오시는 분(22:20)으로 여겨지는 그리스도에 관한 것입니다. 요한계시록 1:1; 5:6; 19:16; 22:20 1분 안식교 주일학교 더 보기를 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -55,7 +73,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "bright light rays through clouds heaven"
-      }
+      },
+      "texto_en": "What is the Apocalypse about? The first words already answer that.",
+      "texto_ar": "عن ماذا يدور سفر الرؤيا؟ الكلمات الأولى تجيب بالفعل.",
+      "texto_zh": "启示录是关于什么的？开篇的几句话已经给出了答案。",
+      "texto_ko": "요한계시록은 무엇에 관한 것입니까? 첫 몇 단어만으로도 이미 답이 나옵니다."
     },
     {
       "id": "mensaje",
@@ -65,7 +87,17 @@
       "emocion": "agil",
       "visual": {
         "query": "night sky stars timelapse"
-      }
+      },
+      "texto_en": "Revelation 1:1 begins as follows: The revelation of Jesus Christ. It is not, first and foremost, the revelation of beasts, wars, or dates. It is the revelation of a Person. In chapter 1, John sees Him in glory; in chapter 5, as the Lamb who was slain; in chapter 19, as King of kings; in chapter 22, He promises: I am coming soon. Today's theme: Christ-centered interpretation. If you read Revelation and don't see Jesus, go back to the first line. Tonight the year ends: start the next one by looking to Him. Comment on “Revelation.”",
+      "texto_ar": "يبدأ سفر الرؤيا 1: 1 على النحو التالي: إعلان يسوع المسيح. إنها ليست، قبل كل شيء، رؤيا عن الوحوش أو الحروب أو التواريخ. إنه إعلان عن شخص. في الإصحاح 1، يراه يوحنا مجيدًا؛ وفي الإصحاح 5، يراه كالحمل الذي ذُبح؛ وفي الإصحاح 19، يراه كملك الملوك؛ وفي الإصحاح 22، يعده قائلًا: \"هَا أَنَا آتِي سَرِيعًا\". موضوع اليوم: التفسير الذي يركز على المسيح. إذا قرأت سفر الرؤيا ولم ترَ يسوع، فارجع إلى السطر الأول. تنتهي هذه السنة الليلة: ابدأ السنة القادمة بالنظر إليه. علّق على \"الوحي\".",
+      "texto_zh": "启示录1:1的开头是这样的：耶稣基督的启示。首先，这不是对野兽、战争或日期的启示。这是对一个人的启示。在第1章中，约翰看到祂满有荣耀；在第5章中，祂是那被杀的羔羊；在第19章中，祂是万王之王；在第22章中，祂应许说：“我必快来。” 今天的主题：以基督为中心的诠释。如果您读了《启示录》却看不到耶稣，请回到第一行。 今晚，这一年即将结束：展望新的一年，将目光投向祂。请评论“启示”。",
+      "texto_ko": "요한계시록 1장 1절은 다음과 같이 시작합니다. 예수 그리스도의 계시. 무엇보다도 짐승이나 전쟁, 날짜에 대한 계시가 아닙니다. 한 분의 인격에 대한 계시입니다. 1장에서 요한은 그분을 영광스럽게 봅니다. 5장에서는 죽임을 당하신 어린 양으로, 19장에서는 만왕의 왕으로, 22장에서는 그분이 \"내가 속히 가겠다\"고 약속하십니다. 오늘의 주제: 그리스도 중심의 해석. 요한계시록을 읽고도 예수를 보지 못한다면 첫 줄로 돌아가십시오. 오늘 밤에 올해가 끝납니다. 그분을 바라보며 새해를 시작하십시오. '계시'에 대해 의견을 남겨주십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
