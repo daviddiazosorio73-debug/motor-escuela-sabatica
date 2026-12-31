@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-02T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "To whom does God give all the kingdoms of the world? 👑 #shorts",
+        "description": "Daniel 7:27, the memory verse for Lesson 2, announces that the dominion of all kingdoms will be given to the people of the saints of the Most High. Daniel 7:27 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "A quem Deus entrega todos os reinos do mundo? 👑 #shorts",
+        "description": "Daniel 7:27, o versículo para memorizar da lição 2, anuncia que o domínio de todos os reinos será dado ao povo dos santos do Altíssimo. Daniel 7:27 Inscreva-se para ver mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "لمن يعطي الله جميع ممالك العالم؟ 👑 #shorts",
+        "description": "يعلن سفر دانيال 7: 27، وهو الآية التي يجب حفظها من الدرس 2، أن سلطان جميع الممالك سيُعطى لشعب قديسي الله العلي. دانيال 7: 27 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "上帝将世上所有的王国赐予谁？👑 #shorts",
+        "description": "第 2 课的背诵经文《但以理书》7:27宣告，所有国的权柄都将赐给至高者的圣民。但以理书 7:27 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "하나님께서는 세상의 모든 나라를 누구에게 주십니까? 👑 #shorts",
+        "description": "2과 암기 성구인 다니엘 7장 27절은 모든 나라의 통치권이 지극히 높으신 분의 성도들에게 주어질 것이라고 선포합니다. 다니엘 7:27 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "ancient empire ruins at sunset"
-      }
+      },
+      "texto_en": "Entire empires have fallen. But the Bible says who will end up with everything in the end.",
+      "texto_pt": "Impérios inteiros caíram. Mas a Bíblia diz quem ficará com tudo no final.",
+      "texto_ar": "سقطت إمبراطوريات بأكملها. لكن الكتاب المقدس يقول من سيحصل على كل شيء في النهاية.",
+      "texto_zh": "整个帝国都垮台了。但圣经告诉我们，最终谁将拥有这一切。",
+      "texto_ko": "온 제국이 무너졌습니다. 그러나 성경은 결국 누가 모든 것을 차지할지 말해 줍니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "crown of light over open bible"
-      }
+      },
+      "texto_en": "Daniel 7:27 says it this way: And the kingdom and the dominion and the greatness of the kingdoms under the whole heaven shall be given to the people of the saints of the Most High, whose kingdom is an everlasting kingdom, and all dominions shall serve and obey him. Babylon, Persia, Greece, and Rome have passed away. No human empire lasted forever. But the kingdom of God does. And most astonishingly, it is not kept by an emperor; it is given to his people. This is the memory verse from Lesson 2, on Daniel 2 and 7. Will you learn it this week? Comment “Eternal Kingdom.”",
+      "texto_pt": "Daniel 7:27 diz o seguinte: E o reino, e o domínio, e a majestade dos reinos debaixo de todo o céu serão entregues ao povo dos santos do Altíssimo, cujo reino é um reino eterno, e todos os domínios o servirão e lhe obedecerão. Babilônia, Pérsia, Grécia e Roma passaram. Nenhum império humano durou para sempre. Mas o Reino de Deus sim. E o mais surpreendente: não fica com um imperador, é dado ao seu povo. É o versículo para memorizar da lição 2, sobre Daniel 2 e 7. Você vai aprendê-lo esta semana? Comente \"Reino eterno\".",
+      "texto_ar": "يقول سفر دانيال 7: 27 ما يلي: \"وأما الملك وال سلطان والعظمة في الممالك تحت كل السماء فتعطى لشعب قديسي العلي. ملكه ملك أبدي وكل السلاطين تخدمه وتطيعه\". لقد ولت بابل وفارس واليونان وروما. لم تدم أي إمبراطورية بشرية إلى الأبد. لكن ملكوت الله يدوم. والأمر الأكثر إثارة للدهشة: لا يحتفظ به إمبراطور، بل يُمنح لشعبه. إنها الآية التي يجب حفظها من الدرس 2، عن دانيال 2 و7. هل ستتعلمه هذا الأسبوع؟ علق بكلمة \"المملكة الأبدية\".",
+      "texto_zh": "《但以理书》7:27是这样说的：国度、权柄，和天下诸国的大能，都必赐给至高者的圣民。祂的国是永远的；一切掌权的都必事奉祂，顺从祂。巴比伦、波斯、希腊和罗马都已然消逝。没有哪个人类帝国能够永远存在。但神的国度却会永存。最令人惊讶的是：它不是由一位皇帝掌管，而是赐予祂的子民。 这是第 2 课关于但以理书第 2 章和第 7 章的背诵经文。您本周会背诵这节经文吗？请在“永恒的国度”下留言。",
+      "texto_ko": "다니엘 7장 27절은 이렇게 말합니다. \"나라와 권세와 온 천하 나라의 위대함이 지극히 높으신 이의 성도들의 백성에게 주어질 것이요 그 나라가 영원한 나라가 되며 모든 권세 있는 자들이 그들에게 경배하며 순종하리라.\" 바빌로니아, 페르시아, 그리스, 로마는 사라졌습니다. 어떤 인간 제국도 영원히 지속되지 않았습니다. 그러나 하나님의 나라는 영원합니다. 그리고 가장 놀라운 점은, 왕국이 한 황제에게 주어지는 것이 아니라 그의 백성에게 주어진다는 것입니다. 다니엘 2장과 7장에 대한 제2과 암기 성경 구절입니다. 이번 주에 암송해 보시겠어요? '영원한 왕국'이라고 댓글을 달아 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
