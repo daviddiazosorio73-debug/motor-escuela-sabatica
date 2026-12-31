@@ -44,7 +44,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-01T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Lesson 1 in 60 seconds: Great Apocalyptic Prophecies ⏱️ #shorts",
+        "description": "Summary of Sabbath School lesson 1 (first quarter of 2027), “Great Apocalyptic Prophecies”: God foretells history, Jesus took prophecy seriously, the Bible explains its symbols, and Christ is at the center. Daniel 2:38-44; Matthew 24:15; Revelation 12:9; 17:15; 1 Thessalonians 5:20-21; John 5:39 Subscribe for more 1-Minute Sabbath School. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "الدرس الأول في 60 ثانية: النبوءات الكبرى عن نهاية العالم ⏱️ #shorts",
+        "description": "ملخص الدرس الأول من مدرسة السبت (الربع الأول من عام 2027)، \"النبوءات الملحمية العظيمة\": يعلن الله التاريخ، وأخذ يسوع النبوءة على محمل الجد، ويوضح الكتاب المقدس رموزه، والمحور هو المسيح. دانيال 2: 38-44؛ متى 24: 15؛ رؤيا 12: 9؛ 17: 15؛ 1 تسالونيكي 5: 20-21؛ يوحنا 5: 39 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "60 秒学堂第 1 课：伟大的世界末日预言 ⏱️ #shorts",
+        "description": "安息日学第 1 课（2027 年第一季度）“伟大的启示录预言”摘要：上帝宣告历史，耶稣认真对待预言，圣经解释其象征，而核心是基督。但以理书 2:38-44；马太福音 24:15；启示录 12:9；17:15；帖撒罗尼迦前书 5:20-21；约翰福音 5:39 订阅，即可在 1 分钟内获得更多安息日学堂内容。合成语音旁白。#shorts"
+      },
+      "ko": {
+        "title": "60초 레슨 1: 주요 종말론적 예언 ⏱️ #shorts",
+        "description": "안식일학교 1과(2027년 1분기) 요약, «위대한 종말론적 예언»: 하나님께서 역사를 예고하시고, 예수님께서는 예언을 진지하게 받아들이셨으며, 성경은 그 상징을 설명하고 그 중심은 그리스도이십니다. 다니엘 2:38-44; 마태복음 24:15; 요한계시록 12:9; 17:15; 데살로니가전서 5:20-21; 요한복음 5:39 1분 안식일학교 더 보기를 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -55,7 +73,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "stopwatch countdown close up"
-      }
+      },
+      "texto_en": "Lesson one of the new quarter in 60 seconds.",
+      "texto_ar": "الدرس الأول من الربع الجديد في 60 ثانية.",
+      "texto_zh": "新学期第一课，60 秒速览。",
+      "texto_ko": "60초 만에 배우는 새 분기의 첫 번째 수업."
     },
     {
       "id": "mensaje",
@@ -65,7 +87,17 @@
       "emocion": "agil",
       "visual": {
         "query": "open bible with notes and pen"
-      }
+      },
+      "texto_en": "Title: Great Apocalyptic Prophecies. One: God announces history before it happens; Daniel 2 shows this in real empires. Two: Jesus took prophecy seriously, quoted Daniel, and said that the time had come. Three: The Bible explains its own symbols; for example, the waters are peoples and the dragon is Satan. Four: Paul asked that prophecy not be despised, but that everything be examined. Five: Christ is the center; the Scriptures testify of Him. Save this video to review and comment on which point helped you the most.",
+      "texto_ar": "العنوان: النبوءات الكبرى المتعلقة بنهاية العالم. أولاً: يعلن الله التاريخ قبل حدوثه؛ ويوضح سفر دانيال 2 ذلك في الإمبراطوريات الحقيقية. ثانيًا: أخذ يسوع النبوءة على محمل الجد، واستشهد بدانيال وقال إن الوقت قد حان. ثالثًا: يفسر الكتاب المقدس رموزه الخاصة؛ على سبيل المثال، المياه تمثل الشعوب والتنين يمثل الشيطان. رابعًا: طلب بولس ألا يُستهان بالنبوءة، بل أن يُفحص كل شيء. خامسًا: المسيح هو محور كل شيء؛ والكتاب المقدس يشهد له. احفظ هذا الفيديو لمراجعته وعلق على النقطة التي ساعدتك أكثر.",
+      "texto_zh": "标题：伟大的启示录预言。第一：神在历史发生之前就预告了历史；《但以理书》第2章通过真实的帝国展示了这一点。第二：耶稣认真对待预言，引用了但以理书，并说时候已经到了。第三：圣经解释了自己的象征；例如，水代表人民，龙代表撒但。四：保罗要求人们不要轻视预言，而是要仔细审查一切。 五：核心是基督；圣经为祂作见证。请保存本视频以供复习，并在评论区分享对您帮助最大的要点。",
+      "texto_ko": "제목: 위대한 종말론적 예언. 첫째: 하나님께서는 역사가 일어나기 전에 그 역사를 예고하십니다. 다니엘 2장은 실제 제국들을 통해 이를 보여줍니다. 둘째, 예수님께서는 예언을 진지하게 받아들이셨고, 다니엘을 인용하시며 때가 찼다고 말씀하셨습니다. 셋째, 성경은 자신의 상징을 설명합니다. 예를 들어, 물은 백성이고 용은 사탄입니다. 넷째, 바울은 예언을 멸시하지 말고 모든 것을 시험해 보라고 요청했습니다. 다섯째, 중심은 그리스도이시며 성경은 그분에 대해 증언합니다. 이 동영상을 저장하여 다시 보고 어떤 내용이 가장 도움이 되었는지 댓글을 달아주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
