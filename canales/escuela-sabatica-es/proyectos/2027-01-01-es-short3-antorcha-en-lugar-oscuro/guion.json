@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "tema": "Para el año que empieza: una luz en lugar oscuro 🔦",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 1,
+    "dia": "Para estudiar y meditar"
+  },
+  "miniatura": {
+    "linea1": "¿Una luz para 2027?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Para el año que empieza: una luz en lugar oscuro 🔦 #shorts",
+    "descripcion": "En 2 Pedro 1:19 la palabra profética es «más segura», como «una antorcha que alumbra en lugar oscuro»: una guía para el futuro hasta que el día esclarezca.\n\n2 Pedro 1:19-21\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "En 2 Pedro 1:19 la palabra profética es «más segura», como «una antorcha que alumbra en lugar oscuro»: una guía para el futuro hasta que el día esclarezca.",
+    "preguntas": [
+      "¿Qué dice 2 Pedro 1:19?",
+      "¿Para qué sirve la palabra profética?",
+      "¿Cómo enfrentar el futuro con fe?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "shorts",
+      "lección 1",
+      "2 pedro 1 19",
+      "palabra profética",
+      "año nuevo 2027",
+      "esperanza"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "El año empezó. Nadie sabe lo que trae. Pero Dios dejó una luz.",
+      "texto_pantalla": "¿Una luz para 2027?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "torch flame in dark cave"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Pedro escribió en su segunda carta, capítulo 1, versículo 19: tenemos también la palabra profética más segura, a la cual hacéis bien en estar atentos como a una antorcha que alumbra en lugar oscuro, hasta que el día esclarezca. No conocemos cada detalle del futuro, pero tenemos una palabra segura. El tema de hoy: para estudiar y meditar. La profecía no es para curiosos de fechas; es una antorcha para dar el siguiente paso con fe. Comenta «Luz» y comparte este Short con alguien que empieza el año con miedo.",
+      "texto_pantalla": "¿Una luz para 2027?",
+      "referencia": "2 Pedro 1:19-21",
+      "emocion": "agil",
+      "visual": {
+        "query": "path through forest at dawn light"
+      }
+    }
+  ]
+}

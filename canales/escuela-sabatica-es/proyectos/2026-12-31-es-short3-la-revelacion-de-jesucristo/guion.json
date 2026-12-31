@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2026-12-31",
+  "tema": "Las 4 primeras palabras del Apocalipsis cambian todo ✨",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 1,
+    "dia": "La interpretación centrada en Cristo (Luc. 24:27; Juan 5:39)"
+  },
+  "miniatura": {
+    "linea1": "¿De quién trata?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Las 4 primeras palabras del Apocalipsis cambian todo ✨ #shorts",
+    "descripcion": "Apocalipsis 1:1 abre con «La revelación de Jesucristo»: el libro trata ante todo de Cristo, visto como Cordero (5:6), Rey de reyes (19:16) y el que viene pronto (22:20).\n\nApocalipsis 1:1; 5:6; 19:16; 22:20\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "Apocalipsis 1:1 abre con «La revelación de Jesucristo»: el libro trata ante todo de Cristo, visto como Cordero (5:6), Rey de reyes (19:16) y el que viene pronto (22:20).",
+    "preguntas": [
+      "¿De qué trata el libro de Apocalipsis?",
+      "¿Qué dice Apocalipsis 1:1?",
+      "¿Cómo se presenta a Jesús en Apocalipsis?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "shorts",
+      "lección 1",
+      "apocalipsis 1 1",
+      "revelación de jesucristo",
+      "cordero",
+      "rey de reyes"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "¿De qué trata el Apocalipsis? Sus primeras palabras ya lo responden.",
+      "texto_pantalla": "¿De quién trata?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "bright light rays through clouds heaven"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Apocalipsis 1:1 empieza así: la revelación de Jesucristo. No es primero la revelación de bestias, guerras ni fechas. Es la revelación de una Persona. En el capítulo 1 Juan lo ve glorioso; en el 5, como el Cordero que fue inmolado; en el 19, como Rey de reyes; en el 22 promete: vengo pronto. El tema de hoy: la interpretación centrada en Cristo. Si lees el Apocalipsis y no ves a Jesús, vuelve a la primera línea. Esta noche termina el año: empieza el próximo mirando a Él. Comenta «Revelación».",
+      "texto_pantalla": "¿De quién trata?",
+      "referencia": "Apocalipsis 1:1; 5:6; 19:16; 22:20",
+      "emocion": "agil",
+      "visual": {
+        "query": "night sky stars timelapse"
+      }
+    }
+  ]
+}

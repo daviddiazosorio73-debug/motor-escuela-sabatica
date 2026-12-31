@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "tema": "La piedra que derriba todos los imperios: ¿qué significa? 🪨",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 2,
+    "dia": "Daniel 2 y 7: el abecé de las profecías apocalípticas (versículo para memorizar)"
+  },
+  "miniatura": {
+    "linea1": "¿Qué es la piedra?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "La piedra que derriba todos los imperios: ¿qué significa? 🪨 #shorts",
+    "descripcion": "En Daniel 2 una piedra cortada no con mano golpea la estatua y llena toda la tierra; Daniel 2:44 la explica como el reino que el Dios del cielo levantará y que no será jamás destruido.\n\nDaniel 2:34-35, 44\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "En Daniel 2 una piedra cortada no con mano golpea la estatua y llena toda la tierra; Daniel 2:44 la explica como el reino que el Dios del cielo levantará y que no será jamás destruido.",
+    "preguntas": [
+      "¿Qué significa la piedra de Daniel 2?",
+      "¿Qué dice Daniel 2:44?",
+      "¿Cuál es el reino que no será destruido?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "shorts",
+      "lección 2",
+      "daniel 7",
+      "daniel 2",
+      "profecía",
+      "daniel 2 44"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-03T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Una piedra pequeña derribó la estatua más poderosa del sueño. ¿Qué representa?",
+      "texto_pantalla": "¿Qué es la piedra?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "stone rolling down mountain dust"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En el sueño de Daniel 2, una piedra se desprende sin que la corte mano humana, golpea los pies de la estatua y todo queda hecho polvo. Luego la piedra crece y llena toda la tierra. Daniel lo explica en el versículo 44: en los días de esos reyes, el Dios del cielo levantará un reino que nunca será destruido. Ningún imperio lo construye, ningún ejército lo derriba. Viene de Dios. Y Daniel 7 confirma el mismo final: el reino se da al pueblo de los santos. La lección 2 empieza hoy. ¿Ya estás en ese reino? Comenta «Piedra».",
+      "texto_pantalla": "¿Qué es la piedra?",
+      "referencia": "Daniel 2:34-35, 44 (paráfrasis)",
+      "emocion": "agil",
+      "visual": {
+        "query": "mountain filling the earth golden light"
+      }
+    }
+  ]
+}

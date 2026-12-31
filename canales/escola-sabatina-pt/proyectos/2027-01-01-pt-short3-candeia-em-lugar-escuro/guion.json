@@ -1,0 +1,71 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "tema": "Para o ano que começa: uma luz em lugar escuro 🔦",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 1,
+    "dia": "Para estudiar y meditar"
+  },
+  "miniatura": {
+    "linea1": "Uma luz para 2027?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Para o ano que começa: uma luz em lugar escuro 🔦 #shorts",
+    "descripcion": "Em 2 Pedro 1:19 a palavra profética é comparada a uma candeia que brilha em lugar escuro: um guia para o futuro até que o dia clareie.\n\n2 Pedro 1:19-21\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Em 2 Pedro 1:19 a palavra profética é comparada a uma candeia que brilha em lugar escuro: um guia para o futuro até que o dia clareie.",
+    "preguntas": [
+      "O que diz 2 Pedro 1:19?",
+      "Para que serve a palavra profética?",
+      "Como enfrentar o futuro com fé?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "shorts",
+      "lição 1"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "O ano começou. Ninguém sabe o que ele traz. Mas Deus deixou uma luz.",
+      "texto_pantalla": "Uma luz para 2027?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "torch flame in dark cave"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Pedro escreveu na sua segunda carta, capítulo 1, verso 19, que temos a palavra profética ainda mais firme, e fazemos bem em prestar atenção a ela, como a uma candeia que brilha em lugar escuro, até que o dia clareie. Não conhecemos cada detalhe do futuro, mas temos uma palavra segura. O tema de hoje: para estudar e meditar. A profecia não é para curiosos de datas; é uma candeia para dar o próximo passo com fé. Comente «Luz» e compartilhe este Short com alguém que começa o ano com medo.",
+      "texto_pantalla": "Uma luz para 2027?",
+      "referencia": "2 Pedro 1:19-21",
+      "emocion": "agil",
+      "visual": {
+        "query": "path through forest at dawn light"
+      }
+    }
+  ]
+}

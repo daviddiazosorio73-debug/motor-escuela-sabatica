@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "tema": "Lección 1 en 60 segundos: grandes profecías apocalípticas ⏱️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 1,
+    "dia": "Para estudiar y meditar"
+  },
+  "miniatura": {
+    "linea1": "Lección 1 en 60",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Lección 1 en 60 segundos: grandes profecías apocalípticas ⏱️ #shorts",
+    "descripcion": "Resumen de la lección 1 de Escuela Sabática (primer trimestre de 2027), «Grandes profecías apocalípticas»: Dios anuncia la historia, Jesús tomó en serio la profecía, la Biblia explica sus símbolos y el centro es Cristo.\n\nDaniel 2:38-44; Mateo 24:15; Apocalipsis 12:9; 17:15; 1 Tesalonicenses 5:20-21; Juan 5:39\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "Resumen de la lección 1 de Escuela Sabática (primer trimestre de 2027), «Grandes profecías apocalípticas»: Dios anuncia la historia, Jesús tomó en serio la profecía, la Biblia explica sus símbolos y el centro es Cristo.",
+    "preguntas": [
+      "¿De qué trata la lección 1 de Escuela Sabática del primer trimestre de 2027?",
+      "¿Cómo interpretar las profecías apocalípticas?",
+      "¿Qué enseñan Daniel y Apocalipsis?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "shorts",
+      "lección 1",
+      "lección 1",
+      "primer trimestre 2027",
+      "grandes profecías apocalípticas",
+      "resumen lección"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Lección uno del nuevo trimestre en 60 segundos.",
+      "texto_pantalla": "Lección 1 en 60",
+      "emocion": "gancho",
+      "visual": {
+        "query": "stopwatch countdown close up"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Título: grandes profecías apocalípticas. Uno: Dios anuncia la historia antes de que ocurra; Daniel 2 lo muestra en imperios reales. Dos: Jesús tomó en serio la profecía, citó a Daniel y dijo que el tiempo se había cumplido. Tres: la Biblia explica sus propios símbolos; por ejemplo, las aguas son pueblos y el dragón es Satanás. Cuatro: Pablo pidió no menospreciar la profecía, sino examinarlo todo. Cinco: el centro es Cristo; las Escrituras dan testimonio de Él. Guarda este video para repasar y comenta qué punto te ayudó más.",
+      "texto_pantalla": "Lección 1 en 60",
+      "referencia": "Daniel 2:38-44; Mateo 24:15; Apocalipsis 12:9; 17:15; 1 Tesalonicenses 5:20-21; Juan 5:39",
+      "emocion": "agil",
+      "visual": {
+        "query": "open bible with notes and pen"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "tema": "Dos sueños, la misma historia: Daniel 2 y 7 en 60 segundos ⏱️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 2,
+    "dia": "Daniel 2 y 7: el abecé de las profecías apocalípticas (versículo para memorizar)"
+  },
+  "miniatura": {
+    "linea1": "¿2 sueños, 1 mensaje?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Dos sueños, la misma historia: Daniel 2 y 7 en 60 segundos ⏱️ #shorts",
+    "descripcion": "La lección 2 compara Daniel 2 y Daniel 7: una estatua de cuatro metales y cuatro bestias que recorren la misma secuencia de reinos y terminan en el reino eterno de Dios.\n\nDaniel 2:31-45; Daniel 7:1-14, 27\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "La lección 2 compara Daniel 2 y Daniel 7: una estatua de cuatro metales y cuatro bestias que recorren la misma secuencia de reinos y terminan en el reino eterno de Dios.",
+    "preguntas": [
+      "¿Qué relación hay entre Daniel 2 y Daniel 7?",
+      "¿Qué representan las cuatro bestias de Daniel 7?",
+      "¿De qué trata la lección 2 de Escuela Sabática?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "shorts",
+      "lección 2",
+      "daniel 7",
+      "daniel 2",
+      "profecía"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Un rey soñó con una estatua. Un profeta soñó con cuatro bestias. Era la misma historia.",
+      "texto_pantalla": "¿2 sueños, 1 mensaje?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "dramatic night sky dream clouds"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En Daniel 2, Nabucodonosor ve una estatua de oro, plata, bronce, hierro y hierro mezclado con barro. En Daniel 7, el profeta ve un león, un oso, un leopardo y una bestia terrible con diez cuernos. Dos visiones paralelas: cuatro reinos que se suceden, uno tras otro. Y las dos terminan igual: Dios establece un reino que no será destruido jamás. Eso es el abecé de la profecía apocalíptica: la historia no está fuera de control, tiene dirección y tiene final. Ese es el tema de la lección 2 esta semana. ¿Estudias con nosotros? Comenta «Daniel».",
+      "texto_pantalla": "¿2 sueños, 1 mensaje?",
+      "referencia": "Daniel 2:31-45; Daniel 7:1-14",
+      "emocion": "agil",
+      "visual": {
+        "query": "four ancient beasts silhouettes stormy sea"
+      }
+    }
+  ]
+}

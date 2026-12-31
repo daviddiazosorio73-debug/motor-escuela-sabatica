@@ -1,0 +1,75 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-02",
+  "tema": "¿A quién le entrega Dios todos los reinos del mundo? 👑",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 2,
+    "dia": "Daniel 2 y 7: el abecé de las profecías apocalípticas (versículo para memorizar)"
+  },
+  "miniatura": {
+    "linea1": "¿Quién se queda con todo?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿A quién le entrega Dios todos los reinos del mundo? 👑 #shorts",
+    "descripcion": "Daniel 7:27, el versículo para memorizar de la lección 2, anuncia que el dominio de todos los reinos será dado al pueblo de los santos del Altísimo.\n\nDaniel 7:27\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "Daniel 7:27, el versículo para memorizar de la lección 2, anuncia que el dominio de todos los reinos será dado al pueblo de los santos del Altísimo.",
+    "preguntas": [
+      "¿Qué dice Daniel 7:27?",
+      "¿Cuál es el versículo para memorizar de la lección 2?",
+      "¿Quién recibe el reino en Daniel 7?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "shorts",
+      "lección 2",
+      "daniel 7",
+      "daniel 2",
+      "profecía",
+      "versículo para memorizar"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-02T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Imperios enteros cayeron. Pero la Biblia dice quién se quedará con todo al final.",
+      "texto_pantalla": "¿Quién se queda con todo?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "ancient empire ruins at sunset"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Daniel 7:27 lo dice así: y que el reino, y el dominio y la majestad de los reinos debajo de todo el cielo, sea dado al pueblo de los santos del Altísimo, cuyo reino es reino eterno, y todos los dominios le servirán y obedecerán. Babilonia, Persia, Grecia y Roma pasaron. Ningún imperio humano duró para siempre. Pero el reino de Dios sí. Y lo más sorprendente: no se lo queda un emperador, se le da a su pueblo. Es el versículo para memorizar de la lección 2, sobre Daniel 2 y 7. ¿Lo aprendes esta semana? Comenta «Reino eterno».",
+      "texto_pantalla": "¿Quién se queda con todo?",
+      "referencia": "Daniel 7:27",
+      "emocion": "agil",
+      "visual": {
+        "query": "crown of light over open bible"
+      }
+    }
+  ]
+}

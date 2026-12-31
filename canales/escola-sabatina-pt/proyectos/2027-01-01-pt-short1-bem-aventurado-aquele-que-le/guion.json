@@ -1,0 +1,71 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2027-01-01",
+  "tema": "O único livro que promete uma bênção a quem o lê 📖",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 1,
+    "dia": "Para estudiar y meditar"
+  },
+  "miniatura": {
+    "linea1": "Bênção por ler?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "O único livro que promete uma bênção a quem o lê 📖 #shorts",
+    "descripcion": "Apocalipse 1:3 promete bem-aventurança a quem lê, ouve e guarda as palavras da profecia: o estudo profético busca uma vida transformada.\n\nApocalipse 1:3\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Apocalipse 1:3 promete bem-aventurança a quem lê, ouve e guarda as palavras da profecia: o estudo profético busca uma vida transformada.",
+    "preguntas": [
+      "O que diz Apocalipse 1:3?",
+      "Que livro da Bíblia promete bênção a quem o lê?",
+      "Como começar a estudar o Apocalipse?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "shorts",
+      "lição 1"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-01T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Existe um livro da Bíblia que promete bênção só por ser lido.",
+      "texto_pantalla": "Bênção por ler?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "new year sunrise over sea"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "É o Apocalipse. No capítulo 1, verso 3, ele diz: bem-aventurados aqueles que leem e aqueles que ouvem as palavras da profecia e guardam as coisas nela escritas, pois o tempo está próximo. Três verbos: ler, ouvir e guardar. Curiosidade não basta; a bênção chega quando a profecia muda a forma como vivemos. O tema de hoje na lição é: para estudar e meditar. Primeiro dia do ano: que tal começar lendo o Apocalipse com o coração disposto? Comente «Leio».",
+      "texto_pantalla": "Bênção por ler?",
+      "referencia": "Apocalipse 1:3",
+      "emocion": "agil",
+      "visual": {
+        "query": "hands holding open bible morning"
+      }
+    }
+  ]
+}

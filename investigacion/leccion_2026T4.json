@@ -5,7 +5,8 @@
   "https://www.sabbath.school/LessonBook?lang=2&year=2026&quarter=4",
   "https://escuelasabaticamaestros.com/2026/10/31/leccion-6-los-escritos-profeticos-para-el-7-de-noviembre-de-2026/",
   "https://escuelasabaticamaestros.com/",
-  "https://ssnet.org/lessons/26d/less10.html"
+  "https://ssnet.org/lessons/26d/less10.html",
+  "https://www.ssnet.org/lessons/27a/27aless02.html"
  ],
  "nota": "dia = tema del día verificado (null = falta verificar: NO escribir Shorts de ese día; pedirlo al Fundador). Sábado = versículo para memorizar de la lección que empieza. Títulos PT oficiales: sin verificar. Respaldo (orden del Fundador, 27-nov-2026): si escuelasabaticamaestros.com no trae un día, se toma de ssnet.org (título oficial en inglés, traducido al español; campos dia_en y fuente_dia).",
  "fechas": {
@@ -613,6 +614,62 @@
    "leccion": 1,
    "titulo": "Grandes profecías apocalípticas",
    "dia": "Para estudiar y meditar"
+  },
+  "2027-01-02": {
+   "leccion": 2,
+   "titulo": "Daniel 2 y 7: el abecé de las profecías apocalípticas",
+   "versiculo": "Daniel 7:27",
+   "dia": "Daniel 2 y 7: el abecé de las profecías apocalípticas (versículo para memorizar)",
+   "dia_en": "Daniel 2 And 7: The ABCs of Apocalyptic Prophecies (memory text)",
+   "fuente_dia": "https://www.ssnet.org/lessons/27a/27aless02.html (título oficial en inglés, traducido)"
+  },
+  "2027-01-03": {
+   "leccion": 2,
+   "titulo": "Daniel 2 y 7: el abecé de las profecías apocalípticas",
+   "versiculo": "Daniel 7:27",
+   "dia": "Dos visiones paralelas",
+   "dia_en": "Two Parallel Visions",
+   "fuente_dia": "https://www.ssnet.org/lessons/27a/27aless02.html (título oficial en inglés, traducido)"
+  },
+  "2027-01-04": {
+   "leccion": 2,
+   "titulo": "Daniel 2 y 7: el abecé de las profecías apocalípticas",
+   "versiculo": "Daniel 7:27",
+   "dia": "La cuarta bestia",
+   "dia_en": "The Fourth Beast",
+   "fuente_dia": "https://www.ssnet.org/lessons/27a/27aless02.html (título oficial en inglés, traducido)"
+  },
+  "2027-01-05": {
+   "leccion": 2,
+   "titulo": "Daniel 2 y 7: el abecé de las profecías apocalípticas",
+   "versiculo": "Daniel 7:27",
+   "dia": "El cuerno pequeño: parte 1",
+   "dia_en": "The Little Horn: Part 1",
+   "fuente_dia": "https://www.ssnet.org/lessons/27a/27aless02.html (título oficial en inglés, traducido)"
+  },
+  "2027-01-06": {
+   "leccion": 2,
+   "titulo": "Daniel 2 y 7: el abecé de las profecías apocalípticas",
+   "versiculo": "Daniel 7:27",
+   "dia": "El cuerno pequeño: parte 2",
+   "dia_en": "Little Horn: Part 2",
+   "fuente_dia": "https://www.ssnet.org/lessons/27a/27aless02.html (título oficial en inglés, traducido)"
+  },
+  "2027-01-07": {
+   "leccion": 2,
+   "titulo": "Daniel 2 y 7: el abecé de las profecías apocalípticas",
+   "versiculo": "Daniel 7:27",
+   "dia": "La primera profecía apocalíptica de tiempo",
+   "dia_en": "The First Apocalyptic Time Prophecy",
+   "fuente_dia": "https://www.ssnet.org/lessons/27a/27aless02.html (título oficial en inglés, traducido)"
+  },
+  "2027-01-08": {
+   "leccion": 2,
+   "titulo": "Daniel 2 y 7: el abecé de las profecías apocalípticas",
+   "versiculo": "Daniel 7:27",
+   "dia": "Para estudiar y meditar",
+   "dia_en": "Further Thought",
+   "fuente_dia": "https://www.ssnet.org/lessons/27a/27aless02.html (título oficial en inglés, traducido)"
   }
  }
 }
