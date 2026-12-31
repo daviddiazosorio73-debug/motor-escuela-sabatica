@@ -48,7 +48,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-01T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The only book that promises a blessing for reading it 📖 #shorts",
+        "description": "Revelation 1:3 promises blessedness to those who read, hear, and keep the words of this prophecy: the study of prophecy seeks a transformed life. Revelation 1:3 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "pt": {
+        "title": "O único livro que promete uma bênção por lê-lo 📖 #shorts",
+        "description": "Apocalipse 1:3 promete bem-aventurança àquele que lê, ouve e guarda as palavras desta profecia: o estudo profético busca uma vida transformada. Apocalipse 1:3 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "الكتاب الوحيد الذي يعد بالبركة عند قراءته 📖 #shorts",
+        "description": "يعد سفر الرؤيا 1: 3 بالطوبى لمن يقرأ ويسمع ويحفظ كلمات هذه النبوءة: تهدف الدراسة النبوية إلى حياة متحوِّلة. رؤيا يوحنا 1: 3 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "唯一一本承诺阅读即可获得祝福的书籍 📖 #shorts",
+        "description": "启示录 1:3 应许，凡读这书上预言的，和听见又遵守其中所记载的，就为有福：研究预言是为了追求生命的改变。启示录 1:3 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "읽으면 축복을 약속하는 유일한 책 📖 #shorts",
+        "description": "요한계시록 1장 3절은 이 예언의 말씀을 읽고 듣고 지키는 자에게 복이 있다고 약속합니다. 예언에 대한 연구는 변화된 삶을 추구합니다. 요한계시록 1:3 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -59,7 +81,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "new year sunrise over sea"
-      }
+      },
+      "texto_en": "There is a book in the Bible that promises blessings just for reading it.",
+      "texto_pt": "Há um livro da Bíblia que promete bênçãos apenas por lê-lo.",
+      "texto_ar": "هناك سفر من أسفار الكتاب المقدس يعد بالبركة لمجرد قراءته.",
+      "texto_zh": "圣经中有一卷书，单单阅读它就能得到祝福。",
+      "texto_ko": "성경에는 단지 읽기만 해도 축복을 약속하는 책이 있습니다."
     },
     {
       "id": "mensaje",
@@ -69,7 +96,19 @@
       "emocion": "agil",
       "visual": {
         "query": "hands holding open bible morning"
-      }
+      },
+      "texto_en": "It is the Book of Revelation. In chapter 1, verse 3, it says: Blessed is the one who reads aloud the words of this prophecy, and blessed are those who hear, and who keep what is written in it; for the time is near. Three verbs: read, hear and keep. Curiosity is not enough; the blessing comes when the prophecy changes how we live. Today's lesson topic is: to study and to meditate. First day of the year: How about starting it by reading the Book of Revelation with an open heart? Comment “I’m reading.”",
+      "texto_pt": "É o Apocalipse. No capítulo 1, versículo 3, diz: Bem-aventurado aquele que lê e os que ouvem as palavras desta profecia e guardam as coisas nela escritas; porque o tempo está próximo. Três verbos: ler, ouvir e guardar. Não basta ter curiosidade; a bênção vem quando a profecia muda a forma como vivemos. O tema da lição de hoje é: estudar e meditar. Primeiro dia do ano: que tal começar lendo o Apocalipse com um coração disposto? Comente \"Estou lendo\".",
+      "texto_ar": "إنه سفر الرؤيا. في الإصحاح 1، الآية 3، يقول: طوبى للذي يقرأ وللذين يسمعون أقوال هذه النبوة ويحفظون ما هو مكتوب فيها، لأن الوقت قريب. ثلاثة أفعال: قراءة، سماع، وحفظ. لا يكفي أن نكون فضوليين؛ فالبركة تأتي عندما تغير النبوءة طريقة عيشنا. موضوع درس اليوم هو: الدراسة والتأمل. اليوم الأول من العام: ماذا لو بدأت بقراءة سفر الرؤيا بقلب مستعد؟ اكتب في التعليقات \"أقرأ\".",
+      "texto_zh": "这是《启示录》。第1章第3节说：念这书上预言的，和听见又遵守其中所记载的，是有福的。因为日期近了。三个动词：读、听和遵守。仅仅好奇是不够的；当预言改变我们的生活方式时，祝福才会降临。今天课程的主题是：学习和默想。 新年的第一天：不妨带着一颗敞开的心来阅读《启示录》。请评论“我读”。",
+      "texto_ko": "이것은 요한계시록입니다. 1장 3절에 이렇게 말씀하십니다. 이 예언의 말씀을 읽는 자와 듣는 자들과 그 안에 기록된 것을 지키는 자는 복이 있나니 때가 가까움이라. 세 가지 동사: 읽고, 듣고, 지키다. 단순한 호기심으로는 충분하지 않습니다. 예언이 우리의 삶의 방식을 변화시킬 때 축복이 임합니다. 오늘 수업의 주제는 '공부하고 묵상하기'입니다. 새해 첫날: 기꺼운 마음으로 요한계시록을 읽으며 새해를 시작해보는 것은 어떨까요? '읽겠습니다'라고 댓글을 달아주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
