@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-04",
+  "tema": "La bestia con dientes de hierro que devoró al mundo 🐉",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 2,
+    "dia": "La cuarta bestia"
+  },
+  "miniatura": {
+    "linea1": "¿Dientes de hierro?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "La bestia con dientes de hierro que devoró al mundo 🐉 #shorts",
+    "descripcion": "La cuarta bestia de Daniel 7 tiene grandes dientes de hierro y corresponde a las piernas de hierro de Daniel 2: un cuarto reino fuerte que desmenuza y quebranta.\n\nDaniel 7:7, 19, 23; Daniel 2:40\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "La cuarta bestia de Daniel 7 tiene grandes dientes de hierro y corresponde a las piernas de hierro de Daniel 2: un cuarto reino fuerte que desmenuza y quebranta.",
+    "preguntas": [
+      "¿Qué representa la cuarta bestia de Daniel 7?",
+      "¿Qué significan los dientes de hierro?",
+      "¿Cuál es el cuarto reino de Daniel 2?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "shorts",
+      "lección 2",
+      "daniel 7",
+      "daniel 2",
+      "profecía"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-04T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Daniel no encontró ningún animal para compararla. Solo dijo: espantosa y terrible.",
+      "texto_pantalla": "¿Dientes de hierro?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "dark dragon iron teeth shadow"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Las tres primeras bestias se parecían a animales conocidos. La cuarta no. Daniel la describe espantosa, terrible y muy fuerte, con grandes dientes de hierro, que devoraba y desmenuzaba. El hierro conecta con Daniel 2: las piernas de hierro, el cuarto reino, fuerte como el hierro que todo lo rompe. La historia muestra al imperio que sucedió a Grecia y dominó con una fuerza nunca vista. Daniel quiso saber más de esta bestia que de ninguna otra. Es el tema de hoy: la cuarta bestia. Comenta «Hierro».",
+      "texto_pantalla": "¿Dientes de hierro?",
+      "referencia": "Daniel 7:7, 19; Daniel 2:40 (paráfrasis)",
+      "emocion": "agil",
+      "visual": {
+        "query": "iron legs ancient statue"
+      }
+    }
+  ]
+}

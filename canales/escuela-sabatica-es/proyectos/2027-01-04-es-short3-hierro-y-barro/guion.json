@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-04",
+  "tema": "¿Por qué nadie ha vuelto a unir Europa? Daniel lo dijo ⚔️",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 2,
+    "dia": "La cuarta bestia"
+  },
+  "miniatura": {
+    "linea1": "¿Hierro y barro?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿Por qué nadie ha vuelto a unir Europa? Daniel lo dijo ⚔️ #shorts",
+    "descripcion": "Daniel 2:43 anuncia que los reinos divididos intentarían unirse con alianzas humanas, pero no se pegarían, como el hierro no se mezcla con el barro.\n\nDaniel 2:41-44\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "Daniel 2:43 anuncia que los reinos divididos intentarían unirse con alianzas humanas, pero no se pegarían, como el hierro no se mezcla con el barro.",
+    "preguntas": [
+      "¿Qué significa el hierro mezclado con barro?",
+      "¿Qué dice Daniel 2:43?",
+      "¿Qué viene después de los pies de la estatua?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "shorts",
+      "lección 2",
+      "daniel 7",
+      "daniel 2",
+      "profecía"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-05T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Emperadores, reyes y guerras intentaron reunirlo todo otra vez. Ninguno lo logró.",
+      "texto_pantalla": "¿Hierro y barro?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "medieval kings map europe"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Daniel 2 dice que en los pies de la estatua el hierro estaría mezclado con barro, y que se unirían por alianzas humanas, pero no se pegarían, así como el hierro no se mezcla con el barro. Durante siglos hubo matrimonios entre casas reales, tratados y conquistas que buscaban reconstruir un solo imperio. Ninguno duró. ¿Por qué? Porque el siguiente reino de la profecía no es humano. Daniel 2:44 dice que Dios levantará un reino que nunca será destruido. Es el tema de hoy: la cuarta bestia. Comenta «Barro».",
+      "texto_pantalla": "¿Hierro y barro?",
+      "referencia": "Daniel 2:43-44 (paráfrasis)",
+      "emocion": "agil",
+      "visual": {
+        "query": "broken clay pottery iron"
+      }
+    }
+  ]
+}

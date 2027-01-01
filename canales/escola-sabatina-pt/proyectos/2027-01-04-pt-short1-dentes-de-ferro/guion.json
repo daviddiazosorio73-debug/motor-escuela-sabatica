@@ -1,0 +1,74 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2027-01-04",
+  "tema": "O animal com dentes de ferro que devorou o mundo 🐉",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 2,
+    "dia": "La cuarta bestia"
+  },
+  "miniatura": {
+    "linea1": "Dentes de ferro?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "O animal com dentes de ferro que devorou o mundo 🐉 #shorts",
+    "descripcion": "O quarto animal de Daniel 7 tem grandes dentes de ferro e corresponde às pernas de ferro de Daniel 2: um quarto reino forte que esmiúça e quebra.\n\nDaniel 7:7, 19, 23; Daniel 2:40\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "O quarto animal de Daniel 7 tem grandes dentes de ferro e corresponde às pernas de ferro de Daniel 2: um quarto reino forte que esmiúça e quebra.",
+    "preguntas": [
+      "O que representa o quarto animal de Daniel 7?",
+      "O que significam os dentes de ferro?",
+      "Qual é o quarto reino de Daniel 2?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "shorts",
+      "lição 2",
+      "daniel 7",
+      "daniel 2",
+      "profecia"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-04T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Daniel não achou nenhum animal para compará-lo. Só disse: terrível e espantoso.",
+      "texto_pantalla": "Dentes de ferro?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "dark dragon iron teeth shadow"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Os três primeiros animais pareciam com animais conhecidos. O quarto, não. Daniel o descreve terrível, espantoso e muito forte, com grandes dentes de ferro, que devorava e esmiuçava. O ferro liga com Daniel 2: as pernas de ferro, o quarto reino, forte como o ferro que tudo quebra. A história mostra o império que sucedeu a Grécia e dominou com uma força nunca vista. Daniel quis saber mais sobre esse animal do que sobre qualquer outro. É o tema de hoje: o quarto animal. Comente «Ferro».",
+      "texto_pantalla": "Dentes de ferro?",
+      "referencia": "Daniel 7:7, 19; Daniel 2:40 (paráfrase)",
+      "emocion": "agil",
+      "visual": {
+        "query": "iron legs ancient statue"
+      }
+    }
+  ]
+}

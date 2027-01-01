@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-03",
+  "tema": "Un leopardo con 4 alas y 4 cabezas: ¿qué significa? 🐆",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 2,
+    "dia": "Dos visiones paralelas"
+  },
+  "miniatura": {
+    "linea1": "¿4 cabezas?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Un leopardo con 4 alas y 4 cabezas: ¿qué significa? 🐆 #shorts",
+    "descripcion": "El leopardo de Daniel 7:6, veloz por sus cuatro alas y con cuatro cabezas, coincide con el tercer reino de Daniel 2: un imperio rápido que terminó dividido en cuatro.\n\nDaniel 7:6; Daniel 2:39\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "El leopardo de Daniel 7:6, veloz por sus cuatro alas y con cuatro cabezas, coincide con el tercer reino de Daniel 2: un imperio rápido que terminó dividido en cuatro.",
+    "preguntas": [
+      "¿Qué significa el leopardo de Daniel 7?",
+      "¿Por qué el leopardo tiene cuatro cabezas?",
+      "¿Qué reino es el bronce de Daniel 2?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "shorts",
+      "lección 2",
+      "daniel 7",
+      "daniel 2",
+      "profecía"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-03T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Un leopardo con cuatro alas y cuatro cabezas. Suena a fantasía, pero la historia lo confirma.",
+      "texto_pantalla": "¿4 cabezas?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "leopard running fast savanna"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "En Daniel 7, la tercera bestia es un leopardo con cuatro alas y cuatro cabezas. El leopardo ya es rápido; con alas, lo es aún más. Corresponde al bronce de Daniel 2, el tercer reino. La historia muestra un imperio que conquistó a una velocidad asombrosa y que, a la muerte de su fundador, quedó repartido en cuatro partes. La profecía no da todos los detalles, pero los rasgos encajan: rapidez y división. Dios conoce la historia antes de que ocurra. Tema de hoy: dos visiones paralelas. Comenta «Leopardo».",
+      "texto_pantalla": "¿4 cabezas?",
+      "referencia": "Daniel 7:6; Daniel 2:39 (paráfrasis)",
+      "emocion": "agil",
+      "visual": {
+        "query": "ancient greek map divided four"
+      }
+    }
+  ]
+}

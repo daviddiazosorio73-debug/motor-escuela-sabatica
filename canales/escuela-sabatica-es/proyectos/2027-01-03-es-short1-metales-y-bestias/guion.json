@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-03",
+  "tema": "¿Por qué Dios mostró la misma historia dos veces? 🦁",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 2,
+    "dia": "Dos visiones paralelas"
+  },
+  "miniatura": {
+    "linea1": "¿Misma historia 2 veces?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "¿Por qué Dios mostró la misma historia dos veces? 🦁 #shorts",
+    "descripcion": "Daniel 2 y Daniel 7 son visiones paralelas: el oro corresponde al león, la plata al oso, el bronce al leopardo y el hierro a la cuarta bestia; las dos terminan con el reino eterno de Dios.\n\nDaniel 2:31-45; Daniel 7:1-14\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "Daniel 2 y Daniel 7 son visiones paralelas: el oro corresponde al león, la plata al oso, el bronce al leopardo y el hierro a la cuarta bestia; las dos terminan con el reino eterno de Dios.",
+    "preguntas": [
+      "¿Por qué Daniel 2 y 7 son paralelos?",
+      "¿Qué representa el león de Daniel 7?",
+      "¿Qué reino es la cabeza de oro?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "shorts",
+      "lección 2",
+      "daniel 7",
+      "daniel 2",
+      "profecía"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-03T12:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Dios le mostró la misma historia a un rey y a un profeta. Con medio siglo de diferencia.",
+      "texto_pantalla": "¿Misma historia 2 veces?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "ancient babylon gate lion relief"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "El rey Nabucodonosor vio metales. Daniel, años después, vio bestias. Pero es la misma secuencia. El oro y el león son Babilonia: Daniel le dijo al rey, tú eres la cabeza de oro. La plata y el oso, el reino que siguió. El bronce y el leopardo, el tercero. El hierro y la bestia terrible, el cuarto. Un rey pagano vio imperios brillantes. El profeta vio lo que esos imperios eran por dentro: fieras. Y las dos visiones terminan igual: Dios toma el control. Es el tema de hoy: dos visiones paralelas. Comenta «Oro».",
+      "texto_pantalla": "¿Misma historia 2 veces?",
+      "referencia": "Daniel 2:38; Daniel 7:4-7 (paráfrasis)",
+      "emocion": "agil",
+      "visual": {
+        "query": "golden statue and lion silhouette"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2027-01-03",
+  "tema": "Um leopardo com 4 asas e 4 cabeças: o que significa? 🐆",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 2,
+    "dia": "Dos visiones paralelas"
+  },
+  "miniatura": {
+    "linea1": "4 cabeças?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Um leopardo com 4 asas e 4 cabeças: o que significa? 🐆 #shorts",
+    "descripcion": "O leopardo de Daniel 7:6, veloz por suas quatro asas e com quatro cabeças, corresponde ao terceiro reino de Daniel 2: um império rápido que terminou dividido em quatro.\n\nDaniel 7:6; Daniel 2:39\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "O leopardo de Daniel 7:6, veloz por suas quatro asas e com quatro cabeças, corresponde ao terceiro reino de Daniel 2: um império rápido que terminou dividido em quatro.",
+    "preguntas": [
+      "O que significa o leopardo de Daniel 7?",
+      "Por que o leopardo tem quatro cabeças?",
+      "Qual reino é o bronze de Daniel 2?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "shorts",
+      "lição 2",
+      "daniel 7",
+      "daniel 2",
+      "profecia"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-03T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Um leopardo com quatro asas e quatro cabeças. Parece fantasia, mas a história confirma.",
+      "texto_pantalla": "4 cabeças?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "leopard running fast savanna"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Em Daniel 7, o terceiro animal é um leopardo com quatro asas e quatro cabeças. O leopardo já é rápido; com asas, mais ainda. Ele corresponde ao bronze de Daniel 2, o terceiro reino. A história mostra um império que conquistou numa velocidade impressionante e que, com a morte do seu fundador, ficou repartido em quatro partes. A profecia não dá todos os detalhes, mas os traços se encaixam: rapidez e divisão. Deus conhece a história antes que ela aconteça. Tema de hoje: duas visões paralelas. Comente «Leopardo».",
+      "texto_pantalla": "4 cabeças?",
+      "referencia": "Daniel 7:6; Daniel 2:39 (paráfrase)",
+      "emocion": "agil",
+      "visual": {
+        "query": "ancient greek map divided four"
+      }
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2027-01-04",
+  "tema": "Por que ninguém voltou a unir a Europa? Daniel disse ⚔️",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 2,
+    "dia": "La cuarta bestia"
+  },
+  "miniatura": {
+    "linea1": "Ferro e barro?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Por que ninguém voltou a unir a Europa? Daniel disse ⚔️ #shorts",
+    "descripcion": "Daniel 2:43 anuncia que os reinos divididos tentariam se unir por alianças humanas, mas não se ligariam, assim como o ferro não se mistura com o barro.\n\nDaniel 2:41-44\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Daniel 2:43 anuncia que os reinos divididos tentariam se unir por alianças humanas, mas não se ligariam, assim como o ferro não se mistura com o barro.",
+    "preguntas": [
+      "O que significa o ferro misturado com barro?",
+      "O que diz Daniel 2:43?",
+      "O que vem depois dos pés da estátua?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "shorts",
+      "lição 2",
+      "daniel 7",
+      "daniel 2",
+      "profecia"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-05T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Imperadores, reis e guerras tentaram reunir tudo de novo. Nenhum conseguiu.",
+      "texto_pantalla": "Ferro e barro?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "medieval kings map europe"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Daniel 2 diz que nos pés da estátua o ferro estaria misturado com barro, e que se uniriam por alianças humanas, mas não se ligariam, assim como o ferro não se mistura com o barro. Durante séculos houve casamentos entre casas reais, tratados e conquistas que buscavam reconstruir um único império. Nenhum durou. Por quê? Porque o próximo reino da profecia não é humano. Daniel 2:44 diz que Deus levantará um reino que nunca será destruído. É o tema de hoje: o quarto animal. Comente «Barro».",
+      "texto_pantalla": "Ferro e barro?",
+      "referencia": "Daniel 2:43-44 (paráfrase)",
+      "emocion": "agil",
+      "visual": {
+        "query": "broken clay pottery iron"
+      }
+    }
+  ]
+}

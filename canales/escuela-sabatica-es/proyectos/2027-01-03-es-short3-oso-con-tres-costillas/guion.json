@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-03",
+  "tema": "Un oso con tres costillas en la boca: la profecía que pocos entienden 🐻",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 2,
+    "dia": "Dos visiones paralelas"
+  },
+  "miniatura": {
+    "linea1": "¿3 costillas?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Un oso con tres costillas en la boca: la profecía que pocos entienden 🐻 #shorts",
+    "descripcion": "La segunda bestia de Daniel 7:5 es un oso levantado de un costado, con tres costillas en la boca; corresponde a la plata de Daniel 2, el segundo reino.\n\nDaniel 7:5; Daniel 2:39\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "La segunda bestia de Daniel 7:5 es un oso levantado de un costado, con tres costillas en la boca; corresponde a la plata de Daniel 2, el segundo reino.",
+    "preguntas": [
+      "¿Qué significa el oso de Daniel 7?",
+      "¿Qué son las tres costillas del oso?",
+      "¿Qué reino es la plata de Daniel 2?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "shorts",
+      "lección 2",
+      "daniel 7",
+      "daniel 2",
+      "profecía"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-04T01:30:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "Un oso levantado de un solo lado, con tres costillas entre los dientes. ¿Qué quiso decir Dios?",
+      "texto_pantalla": "¿3 costillas?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "brown bear standing dramatic"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "Daniel 7 describe la segunda bestia como un oso que se alzaba de un costado más que del otro, con tres costillas en la boca. Corresponde al pecho de plata de Daniel 2, el reino que vino después de Babilonia. Muchos intérpretes ven en el costado más alto a una de las dos naciones que lo formaron, más fuerte que la otra, y en las costillas, las conquistas que devoró. Lo importante: ningún imperio es eterno, por fuerte que sea. Ese es el mensaje de las dos visiones paralelas. Comenta «Plata».",
+      "texto_pantalla": "¿3 costillas?",
+      "referencia": "Daniel 7:5; Daniel 2:39 (paráfrasis)",
+      "emocion": "agil",
+      "visual": {
+        "query": "silver chest armor ancient"
+      }
+    }
+  ]
+}

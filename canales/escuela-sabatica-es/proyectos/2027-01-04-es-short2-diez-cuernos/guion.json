@@ -1,0 +1,74 @@
+{
+  "lang": "es",
+  "tipo": "short",
+  "fecha": "2027-01-04",
+  "tema": "Diez cuernos y diez dedos: la misma profecía 🔟",
+  "version_biblica": "RVR1960",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 2,
+    "dia": "La cuarta bestia"
+  },
+  "miniatura": {
+    "linea1": "¿10 cuernos, 10 reyes?",
+    "linea2": "",
+    "etiqueta": "ESCUELA SABÁTICA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Diez cuernos y diez dedos: la misma profecía 🔟 #shorts",
+    "descripcion": "Daniel 7:24 explica que los diez cuernos de la cuarta bestia son reyes que saldrían de ese reino, y Daniel 2:41-43 describe ese reino como dividido, con pies de hierro y barro.\n\nDaniel 7:24; Daniel 2:41-43\n\nSuscríbete para más Escuela Sabática en 1 minuto. Narración con voz sintética. #shorts",
+    "resumen": "Daniel 7:24 explica que los diez cuernos de la cuarta bestia son reyes que saldrían de ese reino, y Daniel 2:41-43 describe ese reino como dividido, con pies de hierro y barro.",
+    "preguntas": [
+      "¿Qué significan los diez cuernos de Daniel 7?",
+      "¿Qué representan los pies de hierro y barro?",
+      "¿Qué relación hay entre Daniel 2 y Daniel 7?"
+    ],
+    "tags": [
+      "escuela sabática",
+      "lección escuela sabática",
+      "biblia",
+      "shorts",
+      "lección 2",
+      "daniel 7",
+      "daniel 2",
+      "profecía"
+    ],
+    "hashtags": [
+      "EscuelaSabatica",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-04T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "La estatua tenía diez dedos. La bestia, diez cuernos. No es casualidad.",
+      "texto_pantalla": "¿10 cuernos, 10 reyes?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "ten horns silhouette storm"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "La cuarta bestia de Daniel 7 tenía diez cuernos, y el ángel le explicó a Daniel que eran diez reyes que saldrían de ese reino. En Daniel 2, la estatua termina en pies de hierro mezclado con barro: un reino dividido, en parte fuerte y en parte frágil. Dos imágenes, un mismo mensaje. El gran imperio no sería reemplazado por otro igual, sino fragmentado en varios reinos. Y la historia lo cumplió: nadie volvió a unirlo todo. Es el tema de hoy: la cuarta bestia. Comenta «Diez».",
+      "texto_pantalla": "¿10 cuernos, 10 reyes?",
+      "referencia": "Daniel 7:24; Daniel 2:41-43 (paráfrasis)",
+      "emocion": "agil",
+      "visual": {
+        "query": "iron and clay feet cracked"
+      }
+    }
+  ]
+}

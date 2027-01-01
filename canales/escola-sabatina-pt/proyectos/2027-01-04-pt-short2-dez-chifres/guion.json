@@ -1,0 +1,74 @@
+{
+  "lang": "pt",
+  "tipo": "short",
+  "fecha": "2027-01-04",
+  "tema": "Dez chifres e dez dedos: a mesma profecia 🔟",
+  "version_biblica": "ARA",
+  "color_marca": [
+    212,
+    168,
+    83
+  ],
+  "contenido_sintetico": true,
+  "tema_leccion": {
+    "trimestre": "2027T1",
+    "leccion": 2,
+    "dia": "La cuarta bestia"
+  },
+  "miniatura": {
+    "linea1": "10 chifres, 10 reis?",
+    "linea2": "",
+    "etiqueta": "ESCOLA SABATINA",
+    "imagen": "gancho"
+  },
+  "seo": {
+    "titulo": "Dez chifres e dez dedos: a mesma profecia 🔟 #shorts",
+    "descripcion": "Daniel 7:24 explica que os dez chifres do quarto animal são reis que sairiam desse reino, e Daniel 2:41-43 descreve esse reino como dividido, com pés de ferro e barro.\n\nDaniel 7:24; Daniel 2:41-43\n\nInscreva-se para mais Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts",
+    "resumen": "Daniel 7:24 explica que os dez chifres do quarto animal são reis que sairiam desse reino, e Daniel 2:41-43 descreve esse reino como dividido, com pés de ferro e barro.",
+    "preguntas": [
+      "O que significam os dez chifres de Daniel 7?",
+      "O que representam os pés de ferro e barro?",
+      "Qual a relação entre Daniel 2 e Daniel 7?"
+    ],
+    "tags": [
+      "escola sabatina",
+      "lição da escola sabatina",
+      "bíblia",
+      "shorts",
+      "lição 2",
+      "daniel 7",
+      "daniel 2",
+      "profecia"
+    ],
+    "hashtags": [
+      "EscolaSabatina",
+      "shorts",
+      "Biblia"
+    ],
+    "privacidad": "private",
+    "publicar_en": "2027-01-04T18:00:00Z",
+    "lista_id": null
+  },
+  "escenas": [
+    {
+      "id": "gancho",
+      "capitulo": "Inicio",
+      "texto": "A estátua tinha dez dedos. O animal, dez chifres. Não é coincidência.",
+      "texto_pantalla": "10 chifres, 10 reis?",
+      "emocion": "gancho",
+      "visual": {
+        "query": "ten horns silhouette storm"
+      }
+    },
+    {
+      "id": "mensaje",
+      "texto": "O quarto animal de Daniel 7 tinha dez chifres, e o anjo explicou a Daniel que eram dez reis que sairiam desse reino. Em Daniel 2, a estátua termina em pés de ferro misturado com barro: um reino dividido, em parte forte e em parte frágil. Duas imagens, uma mesma mensagem. O grande império não seria substituído por outro igual, mas fragmentado em vários reinos. E a história cumpriu: ninguém voltou a unir tudo. É o tema de hoje: o quarto animal. Comente «Dez».",
+      "texto_pantalla": "10 chifres, 10 reis?",
+      "referencia": "Daniel 7:24; Daniel 2:41-43 (paráfrase)",
+      "emocion": "agil",
+      "visual": {
+        "query": "iron and clay feet cracked"
+      }
+    }
+  ]
+}
