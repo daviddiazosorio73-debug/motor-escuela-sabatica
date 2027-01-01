@@ -47,7 +47,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-04T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "The beast with iron teeth that devoured the world 🐉 #shorts",
+        "description": "The fourth beast of Daniel 7 has large iron teeth and corresponds to the iron legs of Daniel 2: a fourth strong kingdom that shatters and crushes. Daniel 7:7, 19, 23; Daniel 2:40 Subscribe for more 1-Minute Sabbath School. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "A fera com dentes de ferro que devorou o mundo 🐉 #shorts",
+        "description": "O quarto animal de Daniel 7 tem grandes dentes de ferro e corresponde às pernas de ferro de Daniel 2: um quarto reino forte que esmigalha e despedaça. Daniel 7:7, 19, 23; Daniel 2:40 Inscreva-se para mais vídeos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "الوحش ذو الأسنان الحديدية الذي التهم العالم 🐉 #shorts",
+        "description": "الوحش الرابع في دانيال 7 لديه أسنان حديدية كبيرة ويتوافق مع ساقي الحديد في دانيال 2: مملكة رابعة قوية تسحق وتحطم. دانيال 7: 7، 19، 23؛ دانيال 2: 40 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "吞噬世界的铁齿巨兽 🐉 #shorts",
+        "description": "但以理书第 7 章中的第四只兽有大铁牙，与但以理书第 2 章中的铁腿相对应：这是一个强大的第四帝国，能粉碎和摧毁一切。但以理书 7:7、19、23；但以理书 2:40 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "세상을 집어삼킨 쇠니를 가진 짐승 🐉 #shorts",
+        "description": "다니엘 7장의 네 번째 짐승은 큰 쇠 이빨을 가지고 있으며 다니엘 2장의 쇠 다리에 해당합니다. 즉, 부수고 꺾는 강한 네 번째 왕국입니다. 다니엘 7:7, 19, 23; 다니엘 2:40 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -58,7 +80,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "dark dragon iron teeth shadow"
-      }
+      },
+      "texto_en": "Daniel couldn't find any animal to compare her to. He only said: frightful and terrible.",
+      "texto_pt": "Daniel não encontrou nenhum animal para compará-la. Ele apenas disse: assustadora e terrível.",
+      "texto_ar": "لم يجد دانيال أي حيوان ليقارنها به. قال فقط: مخيفة ومرعبة.",
+      "texto_zh": "丹尼尔找不到任何动物可以与之相比。他只说了：可怕而骇人。",
+      "texto_ko": "다니엘은 그 여인을 비교할 동물을 찾지 못했습니다. 그는 단지 '끔찍하고 무시무시하다'고만 말했습니다."
     },
     {
       "id": "mensaje",
@@ -68,7 +95,19 @@
       "emocion": "agil",
       "visual": {
         "query": "iron legs ancient statue"
-      }
+      },
+      "texto_en": "The first three beasts resembled known animals. The fourth did not. Daniel describes it as fearsome, terrifying, and very strong, with large iron teeth, which devoured and crushed. Iron connects with Daniel 2: the legs of iron, the fourth kingdom, strong like iron that breaks everything. History shows the empire that succeeded Greece and ruled with unprecedented strength. Daniel wanted to know more about this beast than any other. Today's topic is the fourth beast. It mentions “iron.”",
+      "texto_pt": "Os três primeiros animais se assemelhavam a animais conhecidos. A quarta não. Daniel a descreve como assustadora, terrível e muito forte, com grandes dentes de ferro, que devorava e esmigalhava. O ferro se conecta com Daniel 2: as pernas de ferro, o quarto reino, forte como o ferro que quebra tudo. A história mostra o império que sucedeu à Grécia e dominou com uma força nunca vista. Daniel quis saber mais sobre este animal do que sobre qualquer outro. Esse é o tema de hoje: o quarto animal. Comenta \"Ferro\".",
+      "texto_ar": "تشبه الوحوش الثلاثة الأولى حيوانات معروفة. أما الوحش الرابع فلا. يصفه دانيال بأنه مروع ورهيب وقوي للغاية، وله أسنان حديدية كبيرة، وكان يلتهم ويسحق. يرتبط الحديد بإصحاح دانيال 2: الساقان من حديد، المملكة الرابعة، قوية مثل الحديد الذي يحطم كل شيء. تُظهر القصة الإمبراطورية التي خلفت اليونان وحكمت بقوة لم يسبق لها مثيل. أراد دانيال أن يعرف المزيد عن هذا الوحش أكثر من أي وحش آخر. هذا هو موضوع اليوم: الوحش الرابع. يعلق \"الحديد\".",
+      "texto_zh": "前三只兽看起来像我们熟悉的动物。第四只则不然。但以理描述它可怕、恐怖且非常强壮，有巨大的铁牙，能吞噬和粉碎一切。铁与但以理书第2章相呼应：铁腿、第四个王国，坚如铁，能粉碎一切。历史表明，这个帝国是希腊的继任者，以前所未有的力量统治着世界。丹尼尔想了解这只兽，胜过了解任何其他兽。 这就是今天的主题：第四只兽。它象征着“铁”。",
+      "texto_ko": "처음 세 짐승은 우리가 아는 동물과 비슷했습니다. 네 번째는 그렇지 않습니다. 다니엘은 이 짐승을 무섭고 끔찍하며 매우 강하고, 큰 쇠 이빨을 가지고 있으며, 모든 것을 삼키고 부숴 버리는 것으로 묘사합니다. 쇠는 다니엘 2장과 연결됩니다. 쇠로 된 다리, 네 번째 왕국, 모든 것을 부수는 쇠처럼 강합니다. 역사는 그리스를 계승하고 전례 없는 힘으로 지배한 제국을 보여줍니다. 다니엘은 다른 어떤 짐승보다 이 짐승에 대해 더 알고 싶어 했습니다. 오늘의 주제는 네 번째 짐승입니다. '철'에 대해 이야기해 보겠습니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
