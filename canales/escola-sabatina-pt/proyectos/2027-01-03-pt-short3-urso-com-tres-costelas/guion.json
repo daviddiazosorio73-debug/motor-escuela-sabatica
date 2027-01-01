@@ -47,7 +47,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-04T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A bear with three ribs in its mouth: the prophecy that few understand 🐻 #shorts",
+        "description": "The second beast in Daniel 7:5 is a bear raised up on one side, with three ribs in its mouth; it corresponds to the silver in Daniel 2, the second kingdom. Daniel 7:5; Daniel 2:39 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "دب يحمل ثلاث أضلاع في فمه: نبوءة لا يفهمها سوى القليلون 🐻 #shorts",
+        "description": "الوحش الثاني في دانيال 7: 5 هو دب مرفوع من أحد جوانبه، وفي فمه ثلاثة أضلاع؛ وهو يماثل الفضة في دانيال 2، المملكة الثانية. دانيال 7: 5؛ دانيال 2: 39 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一只嘴里叼着三根肋骨的熊：鲜有人理解的预言 🐻 #shorts",
+        "description": "但以理书 7:5 中的第二只兽是一只从一侧抬起的熊，嘴里叼着三根肋骨；它对应于但以理书 2 中的银子，即第二个王国。但以理书 7:5；但以理书 2:39 订阅，即可在 1 分钟内观看更多安息日学堂内容。合成语音旁白。#shorts"
+      },
+      "ko": {
+        "title": "입에 갈비뼈 세 개를 물고 있는 곰: 거의 아무도 이해하지 못하는 예언 🐻 #shorts",
+        "description": "다니엘 7장 5절의 두 번째 짐승은 한쪽으로 몸을 일으킨 곰으로, 입에 갈빗대 세 개를 물고 있습니다. 이는 다니엘 2장의 은, 즉 두 번째 왕국에 해당합니다. 다니엘 7:5; 다니엘 2:39 1분 안식일학교 더 보시려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -58,7 +76,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "brown bear standing dramatic"
-      }
+      },
+      "texto_en": "A bear standing up on one side, with three ribs between its teeth. What did God mean?",
+      "texto_ar": "دب مرفوع من جانب واحد، وثلاثة أضلاع بين أسنانه. ماذا قصد الله؟",
+      "texto_zh": "一只熊单侧站立，嘴里叼着三根肋骨。上帝想表达什么？",
+      "texto_ko": "한쪽으로 일어선 곰이 이 사이에 갈비뼈 세 개를 물고 있습니다. 하나님께서는 무슨 뜻이셨을까요?"
     },
     {
       "id": "mensaje",
@@ -68,7 +90,17 @@
       "emocion": "agil",
       "visual": {
         "query": "silver chest armor ancient"
-      }
+      },
+      "texto_en": "Daniel 7 describes the second beast as a bear that stood up more on one side than the other, with three ribs in its mouth. It corresponds to the chest of silver in Daniel 2, the kingdom that came after Babylon. Many interpreters see in the higher side one of the two nations that formed it, stronger than the other, and in the ribs, the conquests it devoured. The important thing: no empire is eternal, no matter how strong it may be. That is the message of the two parallel visions. Comment «Silver».",
+      "texto_ar": "يصف سفر دانيال 7 الحيوان الثاني بأنه دب يرتفع من جانب أكثر من الآخر، ولديه ثلاثة أضلاع في فمه. وهو يتوافق مع الصدر الفضي المذكور في سفر دانيال 2، أي المملكة التي جاءت بعد بابل. يرى العديد من المفسرين في الجانب الأعلى إحدى الدولتين اللتين شكلتاها، وهي الأقوى من الأخرى، ويرون في الأضلاع الغنائم التي التهمتها. الأهم من ذلك: لا توجد إمبراطورية أبدية، مهما كانت قوية. هذه هي الرسالة من الرؤيتين المتوازيتين. اكتبوا في التعليقات \"الفضة\".",
+      "texto_zh": "但以理书第7章将第二只兽描述为一只熊，它的一侧比另一侧高，嘴里有三根肋骨。它对应于但以理书第2章中的银胸，即巴比伦之后的王国。许多诠释者认为，较高的一侧代表组成该帝国的两个国家中较强的一个，而肋骨则代表它所吞噬的征服成果。重要的是：无论多么强大，任何帝国都不会永恒。 这就是两个平行景象所传达的信息。请评论“银色”。",
+      "texto_ko": "다니엘 7장은 두 번째 짐승을 한쪽이 다른 쪽보다 더 높이 솟아 있고 입에 갈빗대 세 개를 물고 있는 곰으로 묘사합니다. 이 짐승은 다니엘 2장의 은 가슴, 즉 바빌론 이후에 등장한 왕국에 해당합니다. 많은 해석자들은 더 높은 쪽에서 그것을 구성한 두 나라 중 하나가 다른 나라보다 더 강하다고 보고, 갈비뼈에서는 그것이 집어삼킨 정복을 봅니다. 중요한 점은 아무리 강하더라도 어떤 제국도 영원하지 않다는 것입니다. 이것이 두 가지 평행한 환상의 메시지입니다. '은'이라고 댓글을 달아 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
