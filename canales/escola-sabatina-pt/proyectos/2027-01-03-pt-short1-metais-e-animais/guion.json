@@ -47,7 +47,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-03T12:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Why did God show the same story twice? 🦁 #shorts",
+        "description": "Daniel 2 and Daniel 7 are parallel visions: gold corresponds to the lion, silver to the bear, bronze to the leopard, and iron to the fourth beast; both end with the eternal kingdom of God. Daniel 2:31-45; Daniel 7:1-14 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "لماذا عرض الله نفس القصة مرتين؟ 🦁 #shorts",
+        "description": "سفر دانيال 2 وسفر دانيال 7 هما رؤيتان متوازيتان: الذهب يقابل الأسد، والفضة يقابل الدب، والنحاس يقابل النمر، والحديد يقابل الحيوان الرابع؛ وتنتهي الرؤيتان بمملكة الله الأبدية. دانيال 2: 31-45؛ دانيال 7: 1-14 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "为什么上帝将同一个故事展示了两次？🦁 #shorts",
+        "description": "但以理书第 2 章和第 7 章是平行的异象：金子对应狮子，银子对应熊，铜对应豹，铁对应第四只兽；两个异象都以神的永恒国度告终。但以理书 2:31-45；但以理书 7:1-14 订阅，即可在 1 分钟内观看更多安息日学堂内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "하나님께서는 왜 같은 이야기를 두 번 보여주셨을까요? 🦁 #shorts",
+        "description": "다니엘 2장과 다니엘 7장은 평행한 환상입니다. 금은 사자, 은은 곰, 놋은 표범, 쇠는 네 번째 짐승에 해당하며, 두 환상 모두 하나님의 영원한 왕국으로 끝납니다. 다니엘 2:31-45; 다니엘 7:1-14 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -58,7 +76,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "ancient babylon gate lion relief"
-      }
+      },
+      "texto_en": "God showed the same story to a king and to a prophet. Half a century apart.",
+      "texto_ar": "أظهر الله نفس القصة لملك ولنبي. بفارق نصف قرن.",
+      "texto_zh": "上帝向一位国王和一位先知展示了同一个故事。相隔半个世纪。",
+      "texto_ko": "하나님께서는 한 왕과 한 선지자에게 같은 이야기를 보여주셨습니다. 반세기 간격을 두고 말입니다."
     },
     {
       "id": "mensaje",
@@ -68,7 +90,17 @@
       "emocion": "agil",
       "visual": {
         "query": "golden statue and lion silhouette"
-      }
+      },
+      "texto_en": "King Nebuchadnezzar saw metals. Years later, Daniel saw animals. But it's the same sequence. The gold and the lion are Babylon: Daniel said to the king, \"You are the head of gold.\" Silver and the bear, the next kingdom. The bronze and the leopard, the third. The iron and the terrible beast, the fourth. A pagan king saw glorious empires. The prophet saw what these empires were on the inside: beasts. And the two visions end the same way: God takes control. Today's theme: two parallel perspectives. Comment “Gold.”",
+      "texto_ar": "رأى الملك نبوخذ نصر معادن. بعد سنوات، رأى دانيال حيوانات. لكنها نفس التسلسل. الذهب والأسد هما بابل: قال دانيال للملك، أنت رأس الذهب. الفضة والدب، المملكة التالية. النحاس والنمر، الثالث. الحديد والوحش الرهيب، الرابع. رأى ملك وثني إمبراطوريات لامعة. رأى النبي ما كانت عليه هذه الإمبراطوريات من الداخل: وحوشًا. وتنتهي الرؤيتان بنفس الطريقة: الله يتولى زمام الأمور. هذا هو موضوع اليوم: رؤيتان متوازيتان. اكتب تعليقًا على كلمة \"الذهب\".",
+      "texto_zh": "尼布甲尼撒王看到了金属。多年后，但以理看到了动物。但顺序是一样的。金和狮子代表巴比伦：但以理对王说，你是金头。银和熊代表下一个王国。铜和豹子代表第三个帝国。铁和可怕的兽，是第四个。一位异教国王看到了辉煌的帝国。先知看到了这些帝国内在的本质：野兽。这两个异象的结局相同：上帝掌控一切。 这是今天的主题：两个平行的视角。请评论“黄金”。",
+      "texto_ko": "느부갓네살 왕은 금속을 보았습니다. 다니엘은 몇 년 후 짐승들을 보았습니다. 하지만 순서는 같습니다. 금과 사자는 바빌로니아입니다. 다니엘이 왕에게 말하기를, 왕은 금 머리라고 했습니다. 은과 곰은 다음 왕국입니다. 놋쇠와 표범은 세 번째입니다. 쇠와 흉악한 짐승은 네 번째입니다. 한 이방 왕은 찬란한 제국들을 보았습니다. 선지자는 이 제국들이 내면적으로 무엇이었는지 보았습니다. 바로 짐승들이었습니다. 그리고 두 가지 시각은 동일하게 끝납니다. 하나님께서 통제권을 잡으십니다. 오늘의 주제는 '두 가지 평행적인 관점'입니다. '금'에 대해 의견을 남겨 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
