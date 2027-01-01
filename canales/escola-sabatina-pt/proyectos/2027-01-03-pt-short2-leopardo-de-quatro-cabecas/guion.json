@@ -47,7 +47,25 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-03T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "A leopard with 4 wings and 4 heads: what does it mean? 🐆 #shorts",
+        "description": "The leopard of Daniel 7:6, swift because of its four wings and with four heads, corresponds to the third kingdom of Daniel 2: a fast-moving empire that ended up divided into four. Daniel 7:6; Daniel 2:39 Subscribe for more Sabbath School in 1 minute. Narration with synthesized voice. #shorts"
+      },
+      "ar": {
+        "title": "نمر برباع أجنحة وأربعة رؤوس: ماذا يعني ذلك؟ 🐆 #shorts",
+        "description": "النمر المذكور في دانيال 7: 6، السريع بأجنحته الأربعة وذو الرؤوس الأربعة، يمثل المملكة الثالثة في دانيال 2: وهي إمبراطورية سريعة انتهى بها الأمر منقسمة إلى أربعة أجزاء. دانيال 7: 6؛ دانيال 2: 39 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "一只长有4只翅膀和4个头的豹子：这代表什么？🐆 #shorts",
+        "description": "但以理书 7:6 中的豹子，因其四翼而迅捷，并有四个头，对应于但以理书 2 中的第三个王国：一个迅捷的帝国，最终分裂为四个。但以理书 7:6；但以理书 2:39 订阅，即可在 1 分钟内获得更多安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "날개 4개와 머리 4개를 가진 표범: 이것은 무엇을 의미하나요? 🐆 #shorts",
+        "description": "다니엘 7장 6절의 표범은 네 개의 날개로 빠르고 네 개의 머리를 가졌는데, 이는 다니엘 2장의 세 번째 왕국, 즉 빠르게 성장하다가 네 부분으로 분열된 제국에 해당합니다. 다니엘 7:6; 다니엘 2:39 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -58,7 +76,11 @@
       "emocion": "gancho",
       "visual": {
         "query": "leopard running fast savanna"
-      }
+      },
+      "texto_en": "A leopard with four wings and four heads. It sounds like fantasy, but history confirms it.",
+      "texto_ar": "نمر بري بأربعة أجنحة وأربعة رؤوس. يبدو الأمر خياليًا، لكن التاريخ يؤكده.",
+      "texto_zh": "一只长有四只翅膀和四个头的豹子。听起来像是虚构，但历史却证实了这一点。",
+      "texto_ko": "날개가 넷이고 머리가 넷인 표범. 환상처럼 보이지만 역사가 이를 뒷받침합니다."
     },
     {
       "id": "mensaje",
@@ -68,7 +90,17 @@
       "emocion": "agil",
       "visual": {
         "query": "ancient greek map divided four"
-      }
+      },
+      "texto_en": "In Daniel 7, the third beast is a leopard with four wings and four heads. The leopard is already fast; with wings, even more so. It corresponds to the bronze of Daniel 2, the third kingdom. History shows an empire that conquered at an astonishing speed and that, with the death of its founder, was divided into four parts. The prophecy does not give all the details, but the characteristics fit: speed and division. God knows history before it happens. Today's topic: two parallel visions. Comment \"Leopard.\"",
+      "texto_ar": "في سفر دانيال 7، الحيوان الثالث هو نمر له أربعة أجنحة وأربعة رؤوس. الفهد سريع بطبيعته؛ ومع الأجنحة، يصبح أسرع. وهو يمثل النحاس المذكور في سفر دانيال 2، أي المملكة الثالثة. يوضح التاريخ إمبراطورية غزت بسرعة مذهلة، ومع وفاة مؤسسها، انقسمت إلى أربعة أجزاء. لا تقدم النبوءة كل التفاصيل، لكن السمات تتطابق: السرعة والانقسام. يعرف الله التاريخ قبل أن يحدث. موضوع اليوم: رؤيتان متوازيتان. علق على \"الفهد\".",
+      "texto_zh": "在《但以理书》第7章中，第三只兽是一只长有四翼和四个头的豹子。豹本来就跑得快；长了翅膀，就更快了。它对应于但以理书第2章中的铜，即第三个王国。历史表明，有一个帝国以惊人的速度征服了世界，但在其创始人的去世后，却被分裂成了四个部分。预言并未提供所有细节，但其特征是吻合的：迅捷和分裂。 上帝在历史发生之前就已经知道它。今天的主题：两个平行的异象。请评论“豹”。",
+      "texto_ko": "다니엘 7장에서는 세 번째 짐승이 네 날개와 네 머리를 가진 표범입니다. 표범은 이미 빠르지만, 날개가 있으면 더욱 빠릅니다. 이 짐승은 다니엘 2장의 놋쇠, 즉 세 번째 왕국에 해당합니다. 역사는 놀라운 속도로 정복한 제국이 창립자의 죽음으로 네 부분으로 분열되었음을 보여줍니다. 예언은 모든 세부 사항을 알려주지는 않지만 특징이 일치합니다. 속도와 분열. 하나님께서는 역사가 일어나기 전에 그 역사를 알고 계십니다. 오늘의 주제: 두 개의 평행한 시각. «표범»에 대해 댓글을 달아 주세요."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
