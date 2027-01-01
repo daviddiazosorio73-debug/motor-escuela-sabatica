@@ -47,7 +47,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-04T18:00:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Ten horns and ten toes: the same prophecy 🔟 #shorts",
+        "description": "Daniel 7:24 explains that the ten horns of the fourth beast are kings who would arise from that kingdom, and Daniel 2:41–43 describes that kingdom as divided, with feet of iron and clay. Daniel 7:24; Daniel 2:41–43 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Dez chifres e dez dedos: a mesma profecia 🔟 #shorts",
+        "description": "Daniel 7:24 explica que os dez chifres do quarto animal são reis que surgiriam desse reino, e Daniel 2:41-43 descreve esse reino como dividido, com pés de ferro e barro. Daniel 7:24; Daniel 2:41-43 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "عشرة قرون وعشرة أصابع: نفس النبوءة 🔟 #shorts",
+        "description": "يشرح سفر دانيال 7: 24 أن القرون العشرة للوحش الرابع هي ملوك سينشأون من تلك المملكة، ويصف سفر دانيال 2: 41-43 تلك المملكة بأنها منقسمة، بأقدام من حديد وطين. دانيال 7: 24؛ دانيال 2: 41-43 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "十只角和十根手指：同样的预言🔟 #shorts",
+        "description": "但以理书 7:24 解释说，第四只兽的十角是从该国出来的君王，而但以理书 2:41-43 将该国描述为分裂的，有铁和泥的脚。但以理书 7:24；但以理书 2:41-43 订阅以获取更多 1 分钟安息日学内容。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "열 개의 뿔과 열 개의 손가락: 동일한 예언 🔟 #shorts",
+        "description": "다니엘 7장 24절은 넷째 짐승의 열 뿔이 그 나라에서 나올 왕들이라고 설명하고, 다니엘 2장 41~43절은 그 나라가 철과 진흙으로 된 발을 가진, 분열된 나라라고 묘사합니다. 다니엘 7:24; 다니엘 2:41-43 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #shorts"
+      }
+    }
   },
   "escenas": [
     {
@@ -58,7 +80,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "ten horns silhouette storm"
-      }
+      },
+      "texto_en": "The statue had ten fingers. The beast, ten horns. It's no coincidence.",
+      "texto_pt": "A estátua tinha dez dedos. A besta, dez chifres. Não é coincidência.",
+      "texto_ar": "كان للتمثال عشرة أصابع. الوحش، عشرة قرون. هذا ليس من قبيل الصدفة.",
+      "texto_zh": "雕像有十根手指。野兽有十只角。这不是巧合。",
+      "texto_ko": "상에는 손가락이 열 개 있었습니다. 짐승은 뿔이 열 개였습니다. 우연이 아닙니다."
     },
     {
       "id": "mensaje",
@@ -68,7 +95,19 @@
       "emocion": "agil",
       "visual": {
         "query": "iron and clay feet cracked"
-      }
+      },
+      "texto_en": "The fourth beast of Daniel 7 had ten horns, and the angel explained to Daniel that they were ten kings who would come out of that kingdom. In Daniel 2, the statue ends with feet of iron mixed with clay: a divided kingdom, partly strong and partly fragile. Two images, the same message. The great empire would not be replaced by another like it, but rather fragmented into several kingdoms. And history fulfilled this: no one ever brought it all back together again. That's today's topic: the fourth beast. Comment “Ten.”",
+      "texto_pt": "O quarto animal de Daniel 7 tinha dez chifres, e o anjo explicou a Daniel que eram dez reis que surgiriam desse reino. Em Daniel 2, a estátua termina com pés de ferro misturado com barro: um reino dividido, em parte forte e em parte frágil. Duas imagens, a mesma mensagem. O grande império não seria substituído por outro igual, mas sim fragmentado em vários reinos. E a história cumpriu isso: ninguém mais conseguiu unir tudo novamente. Esse é o tema de hoje: a quarta besta. Comente \"Dez\".",
+      "texto_ar": "كان للوحش الرابع في دانيال 7 عشرة قرون، وأوضح الملاك لدانيال أنها كانت عشرة ملوك سينبعون من تلك المملكة. في سفر دانيال 2، ينتهي التمثال بأقدام من حديد ممزوج بالطين: مملكة منقسمة، قوية جزئيًا وهشة جزئيًا. صورتان، رسالة واحدة. لن تحل إمبراطورية أخرى مماثلة محل الإمبراطورية العظيمة، بل ستُقسَّم إلى عدة ممالك. وقد تحقق ذلك في التاريخ: لم يعد أحد يجمع كل شيء معًا. هذا هو موضوع اليوم: الوحش الرابع. علق على \"عشرة\".",
+      "texto_zh": "但以理书第7章中的第四只兽有十只角，天使向但以理解释说，它们是从该国出现的十个王。在《但以理书》第2章中，这尊像的脚是铁和泥土掺杂而成：一个分裂的王国，部分坚固，部分脆弱。两个意象，同一个信息。这个大帝国不会被另一个类似的帝国所取代，而是会分裂成几个王国。历史印证了这一点：再也没有人能够将这一切重新统一。 这就是今天的主题：第四只兽。请评论“十”。",
+      "texto_ko": "다니엘 7장의 네 번째 짐승은 열 개의 뿔을 가지고 있었고, 천사는 다니엘에게 그 뿔들이 그 왕국에서 나올 열 명의 왕이라고 설명했습니다. 다니엘 2장에서는 이 우상이 진흙과 섞인 쇠로 된 발로 끝납니다. 이는 분열된 왕국, 즉 한 부분은 강하고 한 부분은 약한 왕국을 의미합니다. 두 가지 이미지, 하나의 메시지. 위대한 제국은 또 다른 동일한 제국으로 대체되는 것이 아니라 여러 왕국으로 분열될 것입니다. 그리고 역사는 이를 실현했습니다. 그 후로 아무도 모든 것을 다시 하나로 합치지 못했습니다. 오늘의 주제는 네 번째 짐승입니다. \"열\"에 대해 말씀해 주십시오."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
