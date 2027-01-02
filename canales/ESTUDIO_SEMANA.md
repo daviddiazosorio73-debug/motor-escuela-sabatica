@@ -1,4 +1,4 @@
-# Rutina semanal en YouTube Studio — 2027-01-01 20:19 (Lima)
+# Rutina semanal en YouTube Studio — 2027-01-01 21:28 (Lima)
 
 Orden por video: ① fijar comentario → ② pantalla final → ③ subtítulos (1 por canal) → ④ 4K si dice «sí».
 Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajustar.
@@ -7,11 +7,11 @@ Escuchar: 1 largo y 1 Short por canal; anota en el chat qué voz o emoción ajus
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Lección 1 en 60 segundos: grandes profecías apocalípticas ⏱️](https://youtube.com/shorts/tupteJ1iYPc)
+**Escuchar:** [Short: Para el año que empieza: una luz en lugar oscuro 🔦 #shorts](https://youtube.com/shorts/CNZbUqbLrVs)
 
 ## A Escola Sabatina (PT)
 
 Sin videos largos publicados esta semana.
 
-**Escuchar:** [Short: Lição 1 em 60 segundos: grandes profecias apocalípticas ⏱️ #](https://youtube.com/shorts/2thx0xaIqQg)
+**Escuchar:** [Short: Para o ano que começa: uma luz em lugar escuro 🔦 #shorts](https://youtube.com/shorts/0Wn0Jw6f8Gc)
 
