@@ -47,7 +47,29 @@
     ],
     "privacidad": "private",
     "publicar_en": "2027-01-05T01:30:00Z",
-    "lista_id": null
+    "lista_id": null,
+    "localizaciones": {
+      "en": {
+        "title": "Why hasn't anyone reunited Europe? Daniel said it ⚔️ #shorts",
+        "description": "Daniel 2:43 foretells that the divided kingdoms would attempt to unite through human alliances, but they would not stick together, just as iron does not mix with clay. Daniel 2:41–44 Subscribe for more Sabbath School in 1 minute. Narration with synthetic voice. #shorts"
+      },
+      "pt": {
+        "title": "Por que ninguém voltou a unir a Europa? Daniel disse ⚔️ #shorts",
+        "description": "Daniel 2:43 anuncia que os reinos divididos tentariam se unir por meio de alianças humanas, mas não se uniriam, assim como o ferro não se mistura com o barro. Daniel 2:41-44 Inscreva-se para mais conteúdos da Escola Sabatina em 1 minuto. Narração com voz sintética. #shorts"
+      },
+      "ar": {
+        "title": "لماذا لم يعد أحد يوحد أوروبا؟ قال دانيال ⚔️ #shorts",
+        "description": "يعلن سفر دانيال 2: 43 أن الممالك المنقسمة ستحاول الاتحاد من خلال تحالفات بشرية، لكنها لن تلتصق ببعضها، تمامًا كما لا يمتزج الحديد بالطين. دانيال 2: 41-44 اشترك للحصول على المزيد من دروس مدرسة السبت في دقيقة واحدة. سرد بصوت اصطناعي. #shorts"
+      },
+      "zh-Hans": {
+        "title": "为什么没有人再次统一欧洲？丹尼尔说过了⚔️ #shorts",
+        "description": "但以理书2:43宣告，分裂的王国将试图通过人类联盟联合起来，但它们不会粘合在一起，就像铁不能与泥土混合一样。但以理书 2:41-44 订阅以获取更多 1 分钟安息日学课程。合成语音旁白。#短片"
+      },
+      "ko": {
+        "title": "왜 아무도 다시 유럽을 통일시키지 않았을까요? 다니엘이 말했습니다 ⚔️ #shorts",
+        "description": "다니엘 2장 43절은 분열된 왕국들이 인간의 동맹으로 연합하려고 시도할 것이지만, 쇠가 진흙과 섞이지 않는 것처럼 서로 결합되지 않을 것이라고 예고합니다. 다니엘 2:41-44 1분 안식일학교를 더 보시려면 구독하세요. 인공 음성 내레이션. #쇼츠"
+      }
+    }
   },
   "escenas": [
     {
@@ -58,7 +80,12 @@
       "emocion": "gancho",
       "visual": {
         "query": "medieval kings map europe"
-      }
+      },
+      "texto_en": "Emperors, kings, and wars tried to bring it all back together again. None succeeded.",
+      "texto_pt": "Imperadores, reis e guerras tentaram reunir tudo novamente. Nenhum deles conseguiu.",
+      "texto_ar": "حاول الأباطرة والملوك والحروب جمع كل شيء مرة أخرى. ولم ينجح أي منهم.",
+      "texto_zh": "皇帝、国王和战争都曾试图将这一切重新统一起来。但没有人成功。",
+      "texto_ko": "황제들과 왕들, 그리고 전쟁들이 다시 모든 것을 하나로 모으려고 시도했습니다. 하지만 그 누구도 성공하지 못했습니다."
     },
     {
       "id": "mensaje",
@@ -68,7 +95,19 @@
       "emocion": "agil",
       "visual": {
         "query": "broken clay pottery iron"
-      }
+      },
+      "texto_en": "Daniel 2 says that in the feet of the statue, iron would be mixed with clay, and that they would be joined by human alliances, but they would not stick together, just as iron does not mix with clay. For centuries, there were marriages between royal houses, treaties, and conquests that sought to rebuild a single empire. None of them lasted. Why? Because the next kingdom of the prophecy is not human. Daniel 2:44 says that God will set up a kingdom that will never be destroyed. It is today's topic: the fourth beast. Comment on \"Clay.\"",
+      "texto_pt": "Daniel 2 diz que, nos pés da estátua, o ferro estaria misturado com barro e que eles se uniriam por alianças humanas, mas não se prenderiam, assim como o ferro não se mistura com o barro. Durante séculos, houve casamentos entre famílias reais, tratados e conquistas que buscavam reconstruir um único império. Nenhum durou. Por quê? Porque o próximo reino da profecia não é humano. Daniel 2:44 diz que Deus estabelecerá um reino que nunca será destruído. É o tema de hoje: o quarto animal. Comente \"Barro\".",
+      "texto_ar": "يقول سفر دانيال 2 إنه في قدمي التمثال سيكون الحديد ممزوجًا بالطين، وأنهما سيتحدان من خلال تحالفات بشرية، لكنهما لن يلتصقا، تمامًا كما لا يمتزج الحديد بالطين. على مدى قرون، كانت هناك زيجات بين العائلات المالكة ومعاهدات وغزوات سعت إلى إعادة بناء إمبراطورية واحدة. لم يستمر أي منها. لماذا؟ لأن المملكة التالية في النبوءة ليست بشرية. يقول سفر دانيال 2: 44 إن الله سيقيم مملكة لن تُهدم أبدًا. إنه موضوع اليوم: الوحش الرابع. علّق على \"الطين\".",
+      "texto_zh": "《但以理书》第2章说，像的脚是铁和泥土掺杂的，它们将通过人类的联盟结合在一起，但不会粘合，就像铁不会与泥土混合一样。几个世纪以来，王室之间缔结姻亲，签订条约，发动征服，试图重建一个统一的帝国。但没有一个能持久。为什么？因为预言中的下一个王国不是人类的王国。 但以理书 2:44 说，神将建立一个永不被毁灭的国。这就是今天的主题：第四只兽。请谈谈“陶土”一词。",
+      "texto_ko": "다니엘 2장은 우상의 발이 쇠와 진흙이 섞인 것이며, 인간의 동맹으로 결합되지만 쇠가 진흙과 섞이지 않는 것처럼 서로 달라붙지 않을 것이라고 말합니다. 수세기 동안 왕실 간의 혼인, 조약, 정복을 통해 단일 제국을 재건하려는 시도가 있었습니다. 그 어떤 것도 오래가지 못했습니다. 왜일까요? 왜냐하면 예언의 다음 왕국은 인간의 것이 아니기 때문입니다. 다니엘 2장 44절은 하나님께서 결코 멸망하지 않을 나라를 세우실 것이라고 말씀합니다. 오늘의 주제는 넷째 짐승입니다. '진흙'에 대해 이야기해 보겠습니다."
     }
-  ]
+  ],
+  "audios_extra": {
+    "en": "en-US-AndrewNeural",
+    "pt": "pt-BR-AntonioNeural",
+    "ar": "ar-SA-HamedNeural",
+    "zh": "zh-CN-YunxiNeural",
+    "ko": "ko-KR-InJoonNeural"
+  }
 }
